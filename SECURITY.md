@@ -9,7 +9,7 @@ updates, and reads files and pictures it did not make. We take reports of weakne
 
 Report it privately instead, with GitHub's private vulnerability reporting:
 
-1. Go to <https://github.com/ennuiLife/SoundEra-releases/security/advisories/new>
+1. Go to <https://github.com/ennuiLife/SoundEra/security/advisories/new>
    (the **Security** tab of the repository, then **Report a vulnerability**).
 2. Say what you found, how to trigger it, and what it lets someone do. A short description is enough to start;
    a small file, a command or steps that reproduce it make it much faster to fix.

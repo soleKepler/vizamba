@@ -1,37 +1,65 @@
 <h1 align="center">SoundEra</h1>
 
 <p align="center">
-  <b>A desktop music player for your own music server, built around the music you actually play.</b><br>
-  Dark, fast, synced lyrics with karaoke, offline listening, and a window you can rebuild piece by piece.
+  <b>A music player for your own music server, on your computer and your phone.</b><br>
+  Many themes, synced lyrics with karaoke, offline listening, and listening together with friends.
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download</b></a> ·
-  <a href="#what-makes-it-different">Features</a> ·
-  <a href="#first-start">First start</a> ·
+  <a href="../../releases/latest"><img alt="Download for computer: Linux and Windows" src="https://img.shields.io/badge/Download_for_computer-Linux_%C2%B7_Windows-CC57E8?style=for-the-badge&labelColor=111111"></a>
+  &nbsp;
+  <a href="../../releases/download/android/SoundEra-for-Android.apk"><img alt="Download for Android" src="https://img.shields.io/badge/Download_for_Android-APK-3FC1D9?style=for-the-badge&labelColor=111111"></a>
+</p>
+
+<p align="center">
+  <a href="#themes">Themes</a> ·
+  <a href="#listen-together">Listen together</a> ·
+  <a href="#your-library">Library</a> ·
+  <a href="#download">Download</a> ·
   <a href="#privacy-and-security">Privacy and security</a>
 </p>
 
-![SoundEra Home: most played albums with a glow in the colour of the cover, one-click shuffles, the queue and the player bar](screenshots/home.png)
+![SoundEra on the computer and the phone](screenshots/hero.png)
 
-SoundEra connects to any **OpenSubsonic-compatible server** (Navidrome, for example) and turns it into a player that
-feels like one piece: the colour of the song that is playing runs through the whole window, the lyrics follow the
-singer, and every part of the layout is yours to move, resize or throw away. It is for people who keep their own
-music and want a player that is as careful as their library.
+SoundEra connects to any **OpenSubsonic-compatible server** (Navidrome, for example). It is for people who keep their
+own music and want a player that is as careful as their library.
 
 *Every picture on this page comes from SoundEra itself, running against a made-up demo library (invented artists,
-generated covers, synthesised audio). No real music or artwork is shown.*
+people and messages, generated covers, synthesised audio). No real music or artwork is shown.*
+
+## Themes
+
+![The same album page cut into six themes (SoundEra, Ocean, Forest, Sunset, Neon, Elegant), and the theme studio](screenshots/themes.png)
+
+Nine built-in themes, each dark and light: SoundEra, Elegant, Playful, Minimalist, Brutalist, Ocean, Forest, Sunset
+and Neon. A theme brings its colours, fonts, corners and borders. In the **theme studio** (Settings > Appearance >
+Themes) you try one in a live preview, filter by style, or make your own themes from three colours, as many as you
+like. The colour of the playing cover can lead the way instead, if you prefer.
+
+## Listen together
+
+![A party: the DJ's queue, your suggestions and the chat beside the library](screenshots/party.png)
+
+![The party chat, who is listening, and the DJ's queue](screenshots/chat.png)
+
+Start a **party** of up to five people: one is the DJ, and everyone hears the same song at the same moment. Listeners
+can pause for themselves and rejoin, and suggest songs; the DJ decides who may add to the queue. There is a chat with
+replies and emoji reactions, a list of who is listening to what, follows and profiles.
+
+Parties and chat need **[SoundEra Activity](https://github.com/ennuiLife/SoundEra-Activity)**, a small free service
+that runs beside your music server. Set its address in **Settings > Online**.
+
+## Your library
+
+![The albums grid and full screen lyrics](screenshots/library.png)
 
 ## What makes it different
 
 ### Your window, your layout
 
-Every part of SoundEra is a **widget**: Navigation, Page, Queue, Lyrics, Player bar, Visualizer, Equalizer, Online
-activity. In **Edit Mode** you drag them where you want them, resize them, pin them, stack two in one column and delete
+Every part of SoundEra is a **widget**: Navigation, Page, Queue, Lyrics, Player bar, Visualizer, Equalizer, Party. In **Edit Mode** you drag them where you want them, resize them, pin them, stack two in one column and delete
 the ones you don't need. While you drag, a single box shows exactly where the widget will land, and everything
 slides smoothly into place. Undo and redo cover every change, and you can keep several layouts.
-
-![Queue and lyrics stacked in one column, with the Online activity widget beside them](screenshots/widgets.png)
 
 ### Lyrics that follow the singer
 
@@ -40,8 +68,6 @@ accent colour as it is sung, word by word when the lyrics carry word times. For 
 **SoundEra Karaoke** listens to the song itself and estimates where the voice is, so the highlight does not race
 ahead during an instrumental break. Click any line to jump there. Open the lyrics full screen, with the queue beside
 them if you like, or in a small always-on-top window that shrinks down to just the song and its buttons.
-
-![Full screen lyrics with the current line in the accent colour](screenshots/lyrics-fullscreen.png)
 
 Lyrics your server doesn't have can be fetched from [LRCLIB](https://lrclib.net) (off until you switch it on), and
 you can **search inside lyrics**: find the song by a line you remember, and a click plays it from that line.
@@ -54,22 +80,14 @@ never want suggested can be **avoided**: they stay in your library but never sho
 
 ### Made for big libraries
 
-![Albums as a grid of covers, with play, shuffle, keep offline and pin on every tile](screenshots/albums.png)
-
 - Search that works in every language and script: accents, case, Arabic marks, Hebrew points, Chinese, Japanese and
   Thai are all handled, and results are ranked, not just listed.
 - **Drag a song onto a playlist** from any list, the queue or the player bar. Drop it on an empty part of Home to
   start a new playlist with it. Playlists get a mosaic cover made from their songs, or a picture you choose.
-![Playlists with generated mosaic covers](screenshots/playlists.png)
-
 - Artists with several credits link to every artist separately. Back, forward and Esc take you through the pages you
   visited, with scroll position and search restored.
 - Rate songs from one to five stars, star favourites, see the full song info (format, bit rate, plays here, which
   playlists hold it).
-
-![An album page with its songs](screenshots/album.png)
-
-![An artist page with a short biography and the albums](screenshots/artist.png)
 
 ### Offline when you want it
 
@@ -88,21 +106,14 @@ after everything else, and what you keep is never thrown out.
 
 ### Profile and online activity
 
-![The profile page: most played artists and genres as ten-block graphs, and what is playing now](screenshots/profile.png)
-
-Your **Profile** shows your plays, your liked songs and your most played artists and genres. If you switch on
-**Online activity** (on by default, and one switch to turn it off), other people on your server can see what you are
-listening to, and you can see what they play and play along. It uses only what a stock OpenSubsonic server already
-offers, so nothing new has to be installed on the server.
+Your **Profile** shows your plays, your liked songs and your most played artists and genres. With **Online activity**
+(on by default, and one switch to turn it off), other people on your server can see what you are listening to, and you
+can see what they play.
 
 ### In your language
 
-English, Türkçe, Deutsch, Español, Français, Português, Русский, العربية and Azərbaycanca are translated through the
-whole program, and more Turkic languages are on the way (Kazakh, Uzbek, Turkmen, Kyrgyz, Tatar, Uyghur and others are
-partly filled in). Right-to-left languages mirror the whole window. The language list shows how much of the program
-each language covers.
-
-![Settings with the language list showing how complete each translation is](screenshots/settings.png)
+English, Türkçe and Español are kept complete. Many other languages are translated in large part or partly, and the
+language list shows how much of the program each one covers. Right-to-left languages mirror the whole window.
 
 ### The small things
 
@@ -113,6 +124,14 @@ each language covers.
 - **Every shortcut can be changed**, several keys can do the same thing, and a clash is shown instead of silently
   overwritten.
 - It works **without a server** too: choose "I'll add a server later" and play your local music.
+
+## On your phone
+
+![SoundEra for Android: the Sunset theme, an album, an artist and a party chat](screenshots/phone.png)
+
+SoundEra for Android (Android 10 or newer) has the same themes, lyrics and karaoke, offline listening, local music,
+an equalizer and visualizer, parties and chat, home-screen widgets and Android Auto. It can sign in by scanning a code
+shown on your computer, and music can move between your devices.
 
 ## Privacy and security
 
@@ -134,13 +153,14 @@ Found a weakness? Please read the [security policy](SECURITY.md) and report it p
 
 ## Download
 
-Get the newest version from the [Releases](../../releases/latest) page.
-
 | System | File | How |
 |---|---|---|
+| Android 10 or newer | [`SoundEra-for-Android.apk`](../../releases/download/android/SoundEra-for-Android.apk) | Open the file on your phone and allow your browser to install it. The app then offers its own updates. [Release notes](../../releases/tag/android). |
 | Linux (x86_64) | `SoundEra-<version>-x86_64.AppImage` | Make it executable (`chmod +x SoundEra-*.AppImage`) and run it. Without FUSE, run it with `--appimage-extract-and-run`. |
 | Linux (x86_64) | `SoundEra-<version>-linux-x86_64.tar.gz` | Unpack it and run `install.sh` (for your user, in `~/.local`) or `install.sh --system`. `uninstall.sh` removes it. |
 | Windows 10 / 11 (64-bit) | `SoundEra-<version>-Setup.exe` | Run the installer. It installs for your user only and needs no administrator rights. |
+
+Computer files are on the [latest release](../../releases/latest) page.
 
 The Windows version has had less testing than the Linux one.
 
