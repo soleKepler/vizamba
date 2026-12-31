@@ -1,4 +1,4 @@
-## Next release
+## 1.0.160 · 31 December 2026
 
 ### Nuevo
 - SoundEra ahora se llama Vizamba y se instala como una app nueva: vuelve a iniciar sesión, descarga otra vez las canciones guardadas y después desinstala la antigua SoundEra. Lo de tu servidor sigue ahí; lo que solo estaba en el teléfono (ajustes, temas propios, listas de archivos del teléfono, reproducciones) no pasa. La app antigua puede seguir ofreciendo esta actualización hasta que la desinstales.

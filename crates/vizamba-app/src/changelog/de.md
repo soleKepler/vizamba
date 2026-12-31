@@ -1,4 +1,4 @@
-## Next release
+## 0.45.10m.65 · 31 December 2026
 
 ### Verbessert
 - Eine kürzere Sprachliste, dafür vollständig: Deutsch, Französisch, Portugiesisch, Russisch, Arabisch, Chinesisch, Japanisch und Hindi decken jetzt das ganze Programm ab, neben Englisch, Türkisch und Spanisch. Aserbaidschanisch, Baschkirisch, Gagausisch, Hebräisch, Jakutisch, Karakalpakisch, Kasachisch, Kirgisisch, Krimtatarisch, Tatarisch, Tschuwaschisch, Turkmenisch, Uigurisch und Usbekisch wurden entfernt. Wer eine davon nutzte, bekommt die Systemsprache oder Englisch; eine andere wählst du unter Einstellungen > Darstellung > Sprache.

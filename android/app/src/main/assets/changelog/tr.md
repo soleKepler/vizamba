@@ -1,4 +1,4 @@
-## Next release
+## 1.0.160 · 31 December 2026
 
 ### Yeni
 - SoundEra’nın adı artık Vizamba ve yeni bir uygulama olarak kurulur: yeniden giriş yap, saklanan şarkıları yeniden indir, sonra eski SoundEra uygulamasını kaldır. Sunucundaki her şey yerinde; yalnızca telefonda tutulanlar (ayarlar, kendi temaların, telefondaki dosyaların çalma listeleri, çalma sayıları) taşınmaz. Eski uygulama, kaldırana kadar bu güncellemeyi önermeyi sürdürebilir.

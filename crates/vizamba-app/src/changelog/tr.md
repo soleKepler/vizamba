@@ -1,4 +1,4 @@
-## Next release
+## 0.45.10m.65 · 31 December 2026
 
 ### Yeni
 - SoundEra’nın adı artık Vizamba. Kitaplığın, ayarların, çalma sayıların, saklanan şarkılar ve kayıtlı parolan kendiliğinden taşınır. Telefonu kodla bağlamak için önce telefonu Vizamba’ya güncelle. Linux’ta KRunner’daki !se artık !vz (eskisi de çalışır). Windows ve Linux’ta SoundEra’yı görev çubuğuna sabitlediysen Vizamba’yı yeniden sabitle.

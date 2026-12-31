@@ -13,7 +13,8 @@ SetupIconFile=vizamba.ico
 UninstallDisplayIcon={app}\Vizamba.exe
 Compression=lzma2
 SolidCompression=yes
-CloseApplications=yes
+; A program updating itself starts this installer and quits. Caught still closing, "yes" would give up without a word.
+CloseApplications=force
 RestartApplications=yes
 WizardStyle=modern
 

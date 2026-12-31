@@ -2,7 +2,7 @@
 
 Newest first. Each version has short groups: New, Improved, Fixed. The first entry is what the release notes show, and the Changelog list in Settings > Updates shows all of them.
 
-## Next release
+## 0.45.10m.65 · 31 December 2026
 
 ### New
 - SoundEra is now called Vizamba. Your library, settings, play counts, kept songs and saved password carry over by themselves. To sign a phone in with a code, update the phone to Vizamba first. On Linux, KRunner’s !se is now !vz (the old one still works). On Windows and Linux, pin Vizamba again if you had pinned SoundEra to the taskbar.

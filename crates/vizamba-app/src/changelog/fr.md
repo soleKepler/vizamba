@@ -1,4 +1,4 @@
-## Next release
+## 0.45.10m.65 · 31 December 2026
 
 ### Amélioré
 - Une liste de langues plus courte, mais complète : le français, l’allemand, le portugais, le russe, l’arabe, le chinois, le japonais et le hindi couvrent maintenant tout le programme, à côté de l’anglais, du turc et de l’espagnol. L’azerbaïdjanais, le bachkir, le gagaouze, l’hébreu, le iakoute, le karakalpak, le kazakh, le kirghiz, l’ouïghour, l’ouzbek, le tatar, le tatar de Crimée, le tchouvache et le turkmène ont été retirés. Si vous utilisiez l’une d’elles, Vizamba prend la langue du système ou l’anglais ; pour en choisir une autre : Réglages > Apparence > Langue.

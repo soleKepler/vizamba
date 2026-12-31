@@ -1,10 +1,7 @@
 name: checks
-# Tests on Linux, Windows and Android. It publishes nothing and is given no secrets (releases are release.yml and
-# android.yml, run by hand).
+# Tests on Linux, Windows and Android, run by hand only (releases are built and tested on the maintainer's computer). It
+# publishes nothing and is given no secrets.
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 permissions:
   contents: read

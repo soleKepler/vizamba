@@ -1,4 +1,4 @@
-## Next release
+## 0.45.10m.65 · 31 December 2026
 
 ### Nuevo
 - SoundEra ahora se llama Vizamba. Tu biblioteca, ajustes, reproducciones, canciones guardadas y contraseña pasan solos. Para conectar un teléfono con un código, actualiza antes el teléfono a Vizamba. En Linux, !se de KRunner es ahora !vz (el antiguo sigue funcionando). En Windows y Linux, vuelve a anclar Vizamba si tenías SoundEra anclado a la barra de tareas.

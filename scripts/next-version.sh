@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The version of the commit that is checked out (used by the release workflow).
+# The version of the commit that is checked out (used by release-desktop.sh).
 #
 #   MAJOR.MINOR.PATCH<letter>.<build>   for example 0.3.1f.42
 #
@@ -9,8 +9,8 @@
 #   f: / s: a fix           -> PATCH + 1
 #   x!: (any letter + "!")  -> MAJOR + 1, MINOR = 0, PATCH = 0   (a breaking change)
 #   d: / c: / m: / anything else -> the numbers stay (only the build number moves)
-# The letter is the kind of the checked-out commit itself; the build number is the workflow
-# run number and only ever goes up, so the updater can always tell which release is newer.
+# The letter is the kind of the checked-out commit itself; the build number comes from
+# the caller and only ever goes up, so the updater can always tell which release is newer.
 # Nothing is stored: the same commits always give the same version. Usage: next-version.sh RUN
 set -euo pipefail
 run="${1:?usage: next-version.sh RUN_NUMBER}"

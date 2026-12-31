@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-# The workflows build with this version; raise it here and in .github/workflows/ together.
+# Releases and the checks on GitHub build with this version; raise it here, in .github/workflows/ and in packaging/build-image together.
 pinned=1.100.1
 if [ "$(rustc --version | cut -d' ' -f2)" != "$pinned" ]; then
   echo "Note: GitHub checks with Rust $pinned, this is $(rustc --version | cut -d' ' -f2)." >&2

@@ -2,7 +2,7 @@
 
 Newest first. The first entry is what the update notes show. The Android app has its own version line, apart from the desktop's.
 
-## Next release
+## 1.0.160 · 31 December 2026
 
 ### New
 - SoundEra is now called Vizamba and installs as a new app: sign in again, download your kept songs again, then remove the old SoundEra app. Everything on your server is still there; what was kept only on the phone (settings, own themes, playlists of the phone’s files, play counts) does not carry over. The old app may go on offering this update until you remove it.

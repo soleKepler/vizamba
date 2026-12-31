@@ -1,4 +1,4 @@
-## Next release
+## 0.45.10m.65 · 31 December 2026
 
 ### Melhorado
 - Uma lista de idiomas mais curta, mas completa: português, alemão, francês, russo, árabe, chinês, japonês e hindi agora cobrem o programa inteiro, ao lado de inglês, turco e espanhol. Azerbaijano, bashkir, cazaque, chuvache, gagauz, hebraico, iacuto, karakalpak, quirguiz, tártaro, tártaro da Crimeia, turcomeno, uigur e uzbeque foram removidos. Se você usava um deles, o Vizamba passa para o idioma do sistema ou para o inglês; escolha outro em Configurações > Aparência > Idioma.
