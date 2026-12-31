@@ -1,0 +1,1083 @@
+1 hour	1 hora
+15 minutes	15 minutos
+30 minutes	30 minutos
+45 minutes	45 minutos
+A button over the page that opens the queue, lyrics, visualizer, equalizer or party.	Un botón sobre la página que abre la cola, la letra, el visualizador, el ecualizador o la fiesta.
+Accent	Acento
+Accept	Aceptar
+Acoustic	Acústico
+Activity service	Servicio de actividad
+Add to favourites	Añadir a favoritos
+Add to the queue	Añadir a la cola
+Address	Dirección
+Albums	Álbumes
+Apply	Aplicar
+Artists	Artistas
+Back	Atrás
+Background: {0}	Fondo: {0}
+Bass boost	Más graves
+Block	Bloquear
+Block {0}	Bloquear a {0}
+Block {0}?	¿Bloquear a {0}?
+Blocked people	Personas bloqueadas
+Cancel	Cancelar
+Change folder	Cambiar carpeta
+Check for updates	Buscar actualizaciones
+Checking…	Comprobando…
+Choose folder	Elegir carpeta
+Clear	Vaciar
+Clear the queue	Vaciar la cola
+Clear the queue?	¿Vaciar la cola?
+Playback stops and every song leaves the queue.	Se detiene la reproducción y todas las canciones salen de la cola.
+Clear the search	Borrar la búsqueda
+Close the player	Cerrar el reproductor
+Connect	Conectar
+Connect a server	Conectar un servidor
+Connected.	Conectado.
+Could not play “{0}”. Is it kept offline, and is the server reachable?	No se pudo reproducir «{0}». ¿Está guardada sin conexión y se llega al servidor?
+Could not play “{0}”: {1}	No se pudo reproducir «{0}»: {1}
+Custom	Personalizado
+Decline	Rechazar
+Default	Predeterminado
+Disconnect	Desconectar
+Disconnect from this server?	¿Desconectar de este servidor?
+Downloading…	Descargando…
+Downloads on Wi-Fi only	Descargas solo con Wi-Fi
+Electronic	Electrónica
+End of this song	Al final de esta canción
+Equalizer	Ecualizador
+Equalizer · {0}	Ecualizador · {0}
+Favourite	Favorita
+Favourites	Favoritos
+Flat	Plano
+Follow	Seguir
+Follow someone in Listening first.	Primero sigue a alguien en Escuchando.
+Following {0} (the DJ)	Siguiendo a {0} (el DJ)
+Go to the album	Ir al álbum
+Go to the artist	Ir al artista
+Hide the shortcut	Ocultar el atajo
+Home	Inicio
+I'll add a server later	Añadiré un servidor luego
+Installing…	Instalando…
+Invite someone you follow	Invitar a alguien a quien sigues
+Keep offline	Guardar sin conexión
+Kept offline	Guardado sin conexión
+Kept songs and covers wait for Wi-Fi instead of using mobile data.	Las canciones y portadas guardadas esperan al Wi-Fi en vez de usar datos móviles.
+LYRICS	LETRA
+Large	Grande
+Leave the party	Salir de la fiesta
+Let go	Soltar
+Let go of the offline copy	Soltar la copia sin conexión
+Library	Biblioteca
+Library updated.	Biblioteca actualizada.
+Listening	Escuchando
+Local	Local
+Looking for a newer version…	Buscando una versión más reciente…
+Looking for lyrics…	Buscando la letra…
+Loudness	Sonoridad
+Lyrics	Letra
+Lyrics from LRCLIB	Letras de LRCLIB
+Make the DJ	Hacer DJ
+Medium	Mediano
+More	Más
+Most played artists	Artistas más reproducidos
+Most played genres	Géneros más reproducidos
+Music on this phone	Música de este teléfono
+NOW PLAYING	SONANDO AHORA
+Next	Siguiente
+No lyrics for this song.	Esta canción no tiene letra.
+No lyrics from your server. Switch on Lyrics from LRCLIB in Settings > Online to look online.	Tu servidor no tiene letra. Activa Letras de LRCLIB en Ajustes > En línea para buscarla en internet.
+No lyrics for this file. Switch on Lyrics from LRCLIB in Settings > Online to look online.	Este archivo no tiene letra. Activa Letras de LRCLIB en Ajustes > En línea para buscarla en internet.
+No server is connected. Music files on this phone play without one.	No hay servidor conectado. Los archivos de música de este teléfono suenan sin él.
+Nobody is listening right now.	Nadie escucha ahora mismo.
+Nothing shared. Their liked songs and playlists stay private.	No comparte nada. Sus canciones favoritas y listas siguen privadas.
+Online activity	Actividad en línea
+Open profile	Abrir perfil
+Open {0}	Abrir {0}
+PARTY	FIESTA
+Party	Fiesta
+Password	Contraseña
+Pause	Pausa
+Paused · {0}	En pausa · {0}
+Pick the folder your music files are in. Vizamba reads them where they are and plays them without a server.	Elige la carpeta donde están tus archivos de música. Vizamba los lee donde están y los reproduce sin servidor.
+Play	Reproducir
+Play next	Reproducir a continuación
+Playback stops in {0}.	La reproducción se detiene en {0}.
+Playback stops when this song ends.	La reproducción se detiene al acabar esta canción.
+Playlists	Listas
+Popup size: {0}	Tamaño de la ventana: {0}
+Previous	Anterior
+Profile	Perfil
+QUEUE	COLA
+Queue	Cola
+React	Reaccionar
+Reading the folder…	Leyendo la carpeta…
+Reading your library	Leyendo tu biblioteca
+Reading your library…	Leyendo tu biblioteca…
+Remove from favourites	Quitar de favoritos
+Remove from the party	Quitar de la fiesta
+Remove from the queue	Quitar de la cola
+Removed “{0}”	«{0}» quitada
+Repeat	Repetir
+Reset	Restablecer
+Rock	Rock
+Scan again	Buscar de nuevo
+Search	Buscar
+Send	Enviar
+Shortcut options	Opciones del atajo
+Show the cover	Mostrar la portada
+Show the lyrics	Mostrar la letra
+Show the queue	Mostrar la cola
+Show the visualizer	Mostrar el visualizador
+Shrink to the shortcut	Reducir al atajo
+Shuffle	Aleatorio
+Sleep timer	Temporizador de sueño
+Small	Pequeño
+Songs	Canciones
+Songs on this phone: {0} MB	Canciones en este teléfono: {0} MB
+Songs that are not kept were removed.	Se quitaron las canciones que no están guardadas.
+Songs you star appear here.	Las canciones que marques con estrella aparecen aquí.
+Vizamba is up to date.	Vizamba está al día.
+Vizamba {0}	Vizamba {0}
+Start a party	Empezar una fiesta
+Stop following	Dejar de seguir
+Switched off.	Desactivado.
+Sync library	Sincronizar biblioteca
+Tell the service what you play, so others can see it.	Dile al servicio lo que reproduces para que otros lo vean.
+The Activity service	El servicio de actividad
+Treble boost	Más agudos
+Turn off	Desactivar
+Unblock	Desbloquear
+Undo	Deshacer
+Updates	Actualizaciones
+User name	Nombre de usuario
+Version {0} is out.	Ya está la versión {0}.
+Visualizer	Visualizador
+Vocal	Vocal
+Waiting for Wi-Fi to download it.	Esperando Wi-Fi para descargarlo.
+When the server has none, or none with times. Sends the title and artist to lrclib.net.	Cuando el servidor no la tiene, o no con tiempos. Envía el título y el artista a lrclib.net.
+Widget shortcut	Atajo del widget
+album	álbum
+albums	álbumes
+artist	artista
+artists	artistas
+now	ahora
+song	canción
+songs	canciones
+this song	esta canción
+{0} invites you to a party	{0} te invita a una fiesta
+{0} is blocked. Unblock in Profile.	{0} está bloqueado. Desbloquéalo en Perfil.
+Added to the queue	Añadida a la cola
+Playing next	Suena a continuación
+Appearance	Apariencia
+Following	Siguiendo
+Open Settings	Abrir Ajustes
+Server	Servidor
+Settings	Ajustes
+Vizamba	Vizamba
+The shortcut is hidden. Switch it on in Settings.	El acceso directo está oculto. Actívalo en Ajustes.
+This phone	Este teléfono
+VISUALIZER	VISUALIZADOR
+Your library is empty. Connect a server in Settings, or play music files from Library > Local.	Tu biblioteca está vacía. Conecta un servidor en Ajustes, o reproduce archivos de música desde Biblioteca > Local.
+{0} d	{0} d
+{0} h	{0} h
+{0} min	{0} min
+A random album	Un álbum al azar
+All songs	Todas las canciones
+Gradients	Degradados
+Keep these songs offline	Guardar estas canciones sin conexión
+Most played albums	Álbumes más reproducidos
+Most played songs	Canciones más reproducidas
+Play these songs	Reproducir estas canciones
+Recently added	Añadidos recientemente
+Show all	Ver todo
+Shuffle these songs	Mezclar estas canciones
+Surprise me	Sorpréndeme
+{0} plays	{0} reproducciones
+Set the service's address first.	Indica primero la dirección del servicio.
+Downloading {0} of {1}	Descargando {0} de {1}
+Waiting for Wi-Fi	Esperando Wi-Fi
+{0} of {1}	{0} de {1}
+{0} of {1} · waiting for Wi-Fi	{0} de {1} · esperando Wi-Fi
+Artists, albums, songs, lyrics	Artistas, álbumes, canciones, letras
+Nothing found	No se encontró nada
+Try fewer words, or a line from the song's lyrics.	Prueba con menos palabras o con una línea de la letra.
+All	Todo
+Recent searches	Búsquedas recientes
+Remove	Quitar
+Lyrics are not gathered. Switch it on in Settings to search them.	No se recogen las letras. Actívalo en Ajustes para buscarlas.
+Lyrics are still being gathered: {0} of {1} songs.	Aún se recogen las letras: {0} de {1} canciones.
+{0} matches	{0} coincidencias
+{0}	{0}
+Plays	Reproducciones
+Liked songs	Canciones favoritas
+Play some songs and what you listen to most appears here.	Reproduce algunas canciones y lo que más escuchas aparecerá aquí.
+Search in lyrics	Buscar en las letras
+Asks your server for the lyrics of your songs, a few at a time in the background, and keeps them on the phone so a line of a song finds it. Lyrics wait for Wi-Fi when downloads do.	Pide a tu servidor las letras de tus canciones, unas pocas cada vez en segundo plano, y las guarda en el teléfono para que una línea de la canción la encuentre. Las letras esperan al Wi-Fi cuando lo hacen las descargas.
+From the activity service	Del servicio de actividad
+Counted on this phone	Contado en este teléfono
+Play liked songs	Reproducir canciones favoritas
+Shuffle liked songs	Mezclar canciones favoritas
+Online activity is on	La actividad en línea está activada
+Set the activity service's address in Settings first.	Primero indica en Ajustes la dirección del servicio de actividad.
+Top artists	Artistas más escuchados
+On this server	En este servidor
+Not listening	No está escuchando
+Now playing	Sonando ahora
+Edit mode	Modo de edición
+Open	Abrir
+{0} invites you to a party.	{0} te invita a una fiesta.
+Later	Más tarde
+Artist	Artista
+Album	Álbum
+Playlist	Lista
+Show fewer	Mostrar menos
+Nothing here yet	Aún no hay nada aquí
+This artist has no albums or songs in your library.	Este artista no tiene álbumes ni canciones en tu biblioteca.
+Add	Añadir
+Done	Listo
+Add a place to the bar	Añadir un lugar a la barra
+Place {0} of {1}	Lugar {0} de {1}
+In the bar	En la barra
+Swap	Intercambiar
+Move left	Mover a la izquierda
+Move right	Mover a la derecha
+Remove from the bar	Quitar de la barra
+The bar keeps at least {0} places.	La barra mantiene al menos {0} lugares.
+Pick something to play	Elige algo para reproducir
+Shuffle all songs	Mezclar todas las canciones
+Liked	Favoritas
+Equalizer off	Ecualizador desactivado
+{0} in the party	{0} en la fiesta
+{0} listening now	{0} escuchando ahora
+Nobody is listening	Nadie está escuchando
+DJ: {0}	DJ: {0}
+Not connected	Sin conectar
+Open the app to connect to the Activity service	Abre la app para conectar con el servicio de actividad
+Nothing to play yet. Connect a server in the app.	Aún no hay nada que reproducir. Conecta un servidor en la app.
+The camera is needed to read the code	Se necesita la cámara para leer el código
+Vizamba uses it only on this screen to read the code from your computer. Nothing it sees is kept or sent.	Vizamba la usa solo en esta pantalla para leer el código de tu equipo. Nada de lo que ve se guarda ni se envía.
+Ask again	Pedir otra vez
+Scan the code	Escanea el código
+That code is not a Vizamba login. On your computer: Settings > Server > QR code for your phone.	Ese código no es un inicio de sesión de Vizamba. En tu equipo: Ajustes > Servidor > Código QR para tu teléfono.
+On your computer open Settings > Server and press QR CODE FOR YOUR PHONE, then hold this camera over it.	En tu equipo abre Ajustes > Servidor y pulsa CÓDIGO QR PARA TU TELÉFONO; luego acerca la cámara.
+A server is already connected. Disconnect in Settings first to sign in with a code.	Ya hay un servidor conectado. Desconecta primero en Ajustes para entrar con un código.
+Allow the camera	Permitir la cámara
+Sign in a computer	Conectar un equipo
+That code is a login for this phone. Scan the one a computer shows when it asks to sign in.	Ese código es un inicio de sesión para este teléfono. Escanea el que muestra un equipo al pedir iniciar sesión.
+That code uses another Activity service ({0}); this phone uses {1}.	Ese código usa otro servicio de actividad ({0}); este teléfono usa {1}.
+The computer will be signed in to {0} as {1}. It gets your password, through the Activity service, sealed so that only that computer can read it.	El equipo entrará en {0} como {1}. Recibe tu contraseña a través del servicio de actividad, sellada para que solo ese equipo pueda leerla.
+That code signs a computer in. Sign in on this phone first, then scan it from Profile > Settings > Server.	Ese código inicia sesión en un equipo. Entra primero en este teléfono y escanéalo desde Perfil > Ajustes > Servidor.
+Scan the code the computer shows when it asks to sign in with a phone.	Escanea el código que muestra el equipo al pedir iniciar sesión con un teléfono.
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	Cuidado: esta dirección es http, no https. Todo, incluido el token de inicio de sesión, puede leerse por el camino. Usa https salvo que el servidor esté en tu propia red.
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your phone's encrypted storage, not in a file.	Funciona con Navidrome, otros servidores OpenSubsonic y Jellyfin. La contraseña se guarda en el almacenamiento cifrado del teléfono, no en un archivo.
+Phone's language	Idioma del teléfono
+Connect to your music server to get started.	Conecta con tu servidor de música para empezar.
+Language	Idioma
+Sign in with a code	Iniciar sesión con un código
+Scan the code a computer shows: your phone sends it this login, so nothing is typed there.	Escanea el código que muestra un equipo: tu teléfono le envía este inicio de sesión y allí no se escribe nada.
+Computer	Equipo
+Phone	Teléfono
+Your other device	Tu otro dispositivo
+{0} is not there any more.	{0} ya no está.
+Could not reach your other device: {0}	No se pudo contactar con tu otro dispositivo: {0}
+Asked {0} for its music.	Se ha pedido la música a {0}.
+{0} sent its music here.	{0} ha enviado aquí su música.
+Play “{0}” on	Reproducir «{0}» en
+Play on another device	Reproducir en otro dispositivo
+The Activity service needs version 0.4.0 or newer for this.	Para esto el servicio de actividad debe ser la versión 0.4.0 o posterior.
+No other device is here. Open Vizamba on your computer, signed in as you.	No hay otro dispositivo. Abre Vizamba en tu equipo con tu cuenta.
+Nothing playing	No suena nada
+Paused: {0}	En pausa: {0}
+Play there	Reproducir allí
+Play here	Reproducir aquí
+Your devices	Tus dispositivos
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	Pasa la música entre tu equipo y tu teléfono. Envía a tu servicio de actividad el nombre de este dispositivo y la canción que suena, también con la actividad en línea desactivada; solo lo ve tu cuenta.
+Show this device to my other devices	Mostrar este dispositivo a mis otros dispositivos
+Name of this device	Nombre de este dispositivo
+Play on…	Reproducir en…
+Nothing is playing here.	Aquí no suena nada.
+Music files on this phone cannot move to another device.	Los archivos de música de este teléfono no pueden pasar a otro dispositivo.
+Sent your music to {0}.	Tu música se ha enviado a {0}.
+If it does not start, open Vizamba there.	Si no empieza, abre Vizamba allí.
+{0} songs stayed here (music files, or over 200).	{0} canciones se han quedado aquí (archivos de música, o más de 200).
+Nothing came from {0}.	No ha llegado nada de {0}.
+Looking for your devices…	Buscando tus dispositivos…
+Sent. Press Connect on the computer.	Enviado. Pulsa Conectar en el equipo.
+Sent “{0}” to {1}.	«{0}» se ha enviado a {1}.
+Tap to play it.	Toca para reproducirla.
+Player bar animation	Animación de la barra del reproductor
+Aurora	Aurora
+Orbit	Órbita
+Waves	Olas
+Breathe	Respiración
+Activity	Actividad
+Activity and lookups on the internet	Actividad y consultas en internet
+Bottom bar places	Sitios de la barra inferior
+Changelog	Registro de cambios
+Choose a folder of music files on this phone and play them without a server.	Elige una carpeta de música de este teléfono y reprodúcela sin servidor.
+Choose which pages the bar at the bottom leads to.	Elige a qué páginas lleva la barra de abajo.
+Colour and motion	Color y movimiento
+Colour behind the mini player.	Color detrás del minirreproductor.
+Connect to a server first.	Conéctate primero a un servidor.
+Connection	Conexión
+Connection, sign-in codes and your devices	Conexión, códigos de acceso y tus dispositivos
+Defaults restored.	Valores predeterminados restablecidos.
+Downloads	Descargas
+Edit the bar	Editar la barra
+Fetching your library from the server	Traer tu biblioteca del servidor
+Glow strength	Intensidad del resplandor
+Glows, the player bar and the widget shortcut	Resplandores, barra del reproductor y atajo del widget
+How strong the player bar's colour is.	La fuerza del color de la barra del reproductor.
+How the colour behind the player bar moves.	Cómo se mueve el color detrás de la barra del reproductor.
+Include the Activity service	Incluir el servicio de actividad
+Information lookups	Consultas de información
+Keep the screen on in the player	Mantener la pantalla encendida en el reproductor
+Library sync	Sincronizar biblioteca
+Library sync, offline files and music on this phone	Sincronización, archivos sin conexión y música del teléfono
+Local music	Música local
+Move music between your own devices	Mueve la música entre tus dispositivos
+Moving colour	Color en movimiento
+Animations	Animaciones
+Things move to their new place instead of jumping.	Las cosas se desplazan a su nuevo sitio en lugar de saltar.
+Music files on this phone	Archivos de música en este teléfono
+Music sources	Fuentes de música
+Needs the Activity service: set its address under Online > Activity.	Requiere el servicio de actividad: pon su dirección en En línea > Actividad.
+New versions of Vizamba	Nuevas versiones de Vizamba
+Offline files	Archivos sin conexión
+Online	En línea
+Open Local music	Abrir música local
+Page glows	Resplandores de página
+Pass a login between your computer and phone	Pasa un inicio de sesión entre tu equipo y tu teléfono
+Playback	Reproducción
+Player bar glow	Resplandor de la barra
+Previous versions	Versiones anteriores
+Restore defaults	Restablecer valores
+Room for songs and how they are downloaded	Espacio para canciones y cómo se descargan
+Screen	Pantalla
+Searching in lyrics	Búsqueda en las letras
+Signed in as {0}	Sesión iniciada como {0}
+Sound and what happens by itself	Sonido y lo que ocurre solo
+Sound quality	Calidad de sonido
+Storage	Almacenamiento
+Switch Moving colour on to choose one.	Activa «Color en movimiento» para elegir una.
+Switch Player bar glow on to choose one.	Activa «Resplandor de la barra» para elegir una.
+Switch Player bar glow on to set it.	Activa «Resplandor de la barra» para ajustarla.
+Ten bands and presets.	Diez bandas y preajustes.
+The accent glow behind Home's albums and page headers. Switch it off to save battery and keep scrolling smooth.	El resplandor de acento tras los álbumes de Inicio y los encabezados. Desactívalo para ahorrar batería y desplazarte con fluidez.
+The language of every word	El idioma de todos los textos
+The player bar's colour moves while music plays.	El color de la barra se mueve mientras suena la música.
+The room songs may take on this phone	El espacio que pueden ocupar las canciones en este teléfono
+The screen stays lit while the full player is open.	La pantalla sigue encendida con el reproductor completo abierto.
+What is kept to play without the server	Lo guardado para reproducir sin el servidor
+What is new in this version	Las novedades de esta versión
+What others see, and the Activity service	Lo que ven otros y el servicio de actividad
+Your server and login	Tu servidor y tu acceso
+Vizamba can play once the call has ended.	Vizamba podrá reproducir cuando termine la llamada.
+Repeat: all	Repetir: todo
+Repeat: one song	Repetir: una canción
+Repeat: off	Repetir: no
+Automatic actions	Acciones automáticas
+What Vizamba does by itself	Lo que Vizamba hace por sí solo
+Other sounds and calls	Otros sonidos y llamadas
+Videos, notifications and phone calls	Vídeos, notificaciones y llamadas
+Pause when the output goes away	Pausar cuando desaparezca la salida
+Headphones pulled out, or a Bluetooth device gone, pauses the music.	Al desconectar los auriculares o un dispositivo Bluetooth, la música se pausa.
+When another app plays	Cuando suena otra aplicación
+A video or another player starts.	Empieza un vídeo u otro reproductor.
+Play quieter	Bajar volumen
+Keep playing	Seguir reproduciendo
+Resume afterwards	Reanudar después
+The music goes on when the other sound ends.	La música sigue cuando termina el otro sonido.
+At a notification	Con una notificación
+A short sound from another app.	Un sonido corto de otra aplicación.
+Ignore	Ignorar
+Quieter level	Nivel bajo
+How loud the music stays when it plays quieter.	El volumen al que queda la música cuando se baja.
+Choose Play quieter above to set it.	Elige «Bajar volumen» arriba para ajustarlo.
+Resume after a call	Reanudar tras una llamada
+A phone call always pauses the music.	Una llamada siempre pausa la música.
+Android is saving battery on Vizamba	Android está ahorrando batería en Vizamba
+It can stop music in the background, stop playback from starting when headphones or Bluetooth connect, and limit Android Auto. Under Battery, choose Unrestricted.	Puede detener la música en segundo plano, impedir que empiece al conectar auriculares o Bluetooth y limitar Android Auto. En Batería, elige «Sin restricciones».
+Open app settings	Abrir ajustes de la app
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	Un «detener» de unos auriculares, un coche u otro programa no hace nada; pausar sigue pausando.
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	Una canción se apaga al final y la siguiente entra poco a poco. Elegirlo desactiva el solapamiento y el fundido inteligente.
+By album	Por álbum
+By track	Por pista
+Converted format	Formato convertido
+Custom bit rate	Tasa de bits propia
+Ignore remote stop	Ignorar detener remoto
+Keep Repeat One	Mantener repetir una
+Levelling preamp	Preamplificación de nivelado
+Longest smart fade	Fundido inteligente máximo
+Loudness levelling and streaming quality	Nivelación y calidad de emisión
+Makes levelled songs louder or quieter.	Sube o baja las canciones niveladas.
+Next and Previous while paused stay paused.	Siguiente y Anterior en pausa siguen en pausa.
+Off	No
+Original (no limit)	Original (sin límite)
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	Elige cada solapamiento según cómo termina una canción y cómo empieza la siguiente. Hasta medirla, vale «Solapamiento»; los álbumes continuos se respetan.
+Remember it	Recordarlo
+Repeat One after closing	Repetir una tras cerrar
+Repeat all	Repetir todo
+Skipping keeps the pause	Saltar mantiene la pausa
+Skipping with Repeat One	Saltar con repetir una
+Smart fade	Fundido inteligente
+Switch Smart fade on to set it.	Activa «Fundido inteligente» para ajustarlo.
+The format the server converts to when a limit applies.	El formato al que convierte el servidor si hay límite.
+The highest bit rate asked of the server. Original sends your files as they are.	La mayor tasa de bits que se pide al servidor. Original envía tus archivos tal cual.
+Turn it off	Desactivarlo
+What Next or Previous does to Repeat One.	Qué hacen Siguiente o Anterior con repetir una.
+Whether it is still on the next time Vizamba starts.	Si sigue activo al volver a abrir Vizamba.
+Fade out and in	Fundido de salida y entrada
+Goes on with the queue. Works while Vizamba is still running in the background.	Sigue con la cola. Funciona mientras Vizamba sigue en segundo plano.
+Headset buttons	Botones de los auriculares
+Long press	Pulsación larga
+Loudness levelling	Nivelación de volumen
+Nothing	Nada
+One press	Una pulsación
+Overlap	Solapamiento
+Pause between songs	Pausa entre canciones
+Pause when the app is swiped away	Pausar al cerrar la app deslizando
+Pauses, fades and overlaps between songs	Pausas, fundidos y solapamientos entre canciones
+Play / pause	Reproducir / pausar
+Play when a Bluetooth device connects	Reproducir al conectar un Bluetooth
+Play when headphones are plugged in	Reproducir al conectar auriculares
+Removing Vizamba from the recent apps stops the music.	Quitar Vizamba de las apps recientes detiene la música.
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain: iguala el volumen entre canciones, por pista o por álbum.
+Silence after a song ends by itself, before the next one starts; 0 is off.	Silencio tras acabar una canción sola, antes de la siguiente; 0 lo desactiva.
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	Las canciones no pueden solaparse si hay una pausa entre ellas. Pon la pausa en 0 para usarlo.
+Streaming quality on Wi-Fi	Calidad de emisión con Wi-Fi
+Streaming quality on mobile data	Calidad de emisión con datos móviles
+The end of a song plays over the start of the next. Choosing it turns fading off.	El final de una canción suena sobre el principio de la siguiente. Elegirlo desactiva el fundido.
+These are the presses of a headset with one button. Most Bluetooth headsets count presses themselves and send "next" or "previous", and on many phones a long press belongs to the assistant.	Son las pulsaciones de unos auriculares de un botón. La mayoría de los Bluetooth cuentan solos y envían «siguiente» o «anterior», y en muchos teléfonos la pulsación larga es del asistente.
+Three presses	Tres pulsaciones
+Transitions	Transiciones
+Turning the volume all the way down pauses; turning it up again plays.	Bajar el volumen del todo pausa; subirlo otra vez reproduce.
+Two presses	Dos pulsaciones
+Volume autoplay	Reproducción automática por volumen
+What presses of the headset's button do	Qué hacen las pulsaciones del botón de los auriculares
+Outputs	Salidas
+Own settings for headphones, speakers and other outputs	Ajustes propios para auriculares, altavoces y otras salidas
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	Una salida sin ajustes propios usa los de Transiciones, Calidad de sonido y el ecualizador.
+Looking for your outputs…	Buscando tus salidas…
+Play something once to find your outputs.	Reproduce algo una vez para encontrar tus salidas.
+Own settings	Ajustes propios
+Uses the default settings	Usa los ajustes predeterminados
+In use	En uso
+Use the default settings	Usar los ajustes predeterminados
+Off: this output has its own transitions, levelling and equalizer.	Desactivado: esta salida tiene sus propias transiciones, nivelado y ecualizador.
+Equalizer bands	Bandas del ecualizador
+Gives this output the bands the equalizer shows now.	Da a esta salida las bandas que muestra ahora el ecualizador.
+Use the current ones	Usar las actuales
+Bluetooth device	Dispositivo Bluetooth
+USB audio	Audio USB
+Wired headphones	Auriculares con cable
+Phone speaker	Altavoz del teléfono
+"Play …" finds music in your library.	«Reproduce …» busca música en tu biblioteca.
+A VPN counts as mobile data	Una VPN cuenta como datos móviles
+Advanced	Avanzado
+All offline files	Todos los archivos sin conexión
+Android Auto	Android Auto
+At every start	En cada inicio
+Clean-up	Limpieza
+Covers in the car	Portadas en el coche
+Covers on this phone	Portadas en este teléfono
+Detailed logging	Registro detallado
+Diagnostics	Diagnóstico
+Download queue	Cola de descargas
+Downloads at once	Descargas a la vez
+Every 12 hours	Cada 12 horas
+Every 2 hours	Cada 2 horas
+Every 6 hours	Cada 6 horas
+Every day	Cada día
+Every hour	Cada hora
+Fetched as soon as you open an album or playlist, so it starts at once.	Se descarga al abrir un álbum o lista, para empezar al momento.
+Files nothing refers to: {0}	Archivos que nada usa: {0}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline are never removed.	Canciones ya oídas; las más antiguas se van primero. Lo guardado no se borra.
+First song of a list you open	Primera canción de la lista abierta
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	Para lo guardado, aparte de la emisión. Cambiarlo las descarga de nuevo.
+Free the room taken by pictures and files	Libera el espacio de imágenes y archivos
+Original cover in the player	Portada original en el reproductor
+Go on	Seguir
+Goes on with the queue.	Sigue con la cola.
+How many of the coming songs are fetched while one plays.	Cuántas canciones siguientes se descargan mientras suena una.
+How often Vizamba fetches new songs, albums and artists from your server.	Cada cuánto Vizamba trae novedades de tu servidor.
+Image cache	Caché de imágenes
+Images	Imágenes
+Items per list in the car.	Elementos por lista en el coche.
+Keep chosen playlists	Guardar listas elegidas
+Keep covers on this phone	Guardar portadas en este teléfono
+Keep favourites offline	Guardar favoritos sin conexión
+Keep newest albums	Guardar álbumes nuevos
+Keep songs in {0}?	¿Guardar las canciones en {0}?
+Kept by rule	Guardado por reglas
+Kept by you {0} · by rules {1} · recently played {2}	Por ti {0} · por reglas {1} · recientes {2}
+Loading ahead	Carga anticipada
+Logs for finding problems	Registros para hallar problemas
+Logs, clean-up and starting over	Registros, limpieza y reinicio
+Longest list	Lista más larga
+Makes a file without passwords, tokens or addresses and opens the share sheet. Nothing is sent by itself.	Crea un archivo sin contraseñas, tokens ni direcciones y abre el menú de compartir. Nada se envía solo.
+Memory card	Tarjeta de memoria
+Most space for automatic files	Espacio máximo para archivos automáticos
+Move everything	Mover todo
+Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	Mueve todo lo descargado o solo lo guardado (lo demás se descarga de nuevo cuando haga falta).
+Move up	Subir
+Moving the songs…	Moviendo las canciones…
+Network	Red
+Never	Nunca
+New favourites are downloaded.	Los favoritos nuevos se descargan.
+Next songs on Wi-Fi	Siguientes con Wi-Fi
+Next songs on mobile data	Siguientes con datos
+No limit	Sin límite
+Off: covers are fetched again after Vizamba has been closed.	Desactivado: las portadas se descargan de nuevo tras cerrar Vizamba.
+Only kept songs	Solo lo guardado
+Only recently played songs; what you keep offline stays.	Solo lo oído recientemente; lo guardado se queda.
+Only the main connection counts	Solo cuenta la conexión principal
+Only when I press it	Solo cuando lo pulso
+Pause all	Pausar todo
+Phone storage	Memoria del teléfono
+Play when the car connects	Reproducir al conectar el coche
+Quality of kept songs and when they download	Calidad de lo guardado y cuándo se descarga
+Quality of saved files	Calidad de los archivos guardados
+Recently played songs	Canciones recientes
+Remove all	Borrar todo
+Remove every offline file?	¿Borrar todos los archivos sin conexión?
+Remove files not played for	Borrar lo no oído en
+Reset all settings	Restablecer todos los ajustes
+Reset all settings?	¿Restablecer todos los ajustes?
+Retry failed	Reintentar fallidas
+Share	Compartir
+Share a log	Compartir un registro
+The large cover of the song is the picture as your server keeps it. Lists use small ones, so they stay fast.	La portada grande de la canción es la imagen tal como la guarda tu servidor. Las listas usan portadas pequeñas, así siguen siendo rápidas.
+Shown at the top	Se muestra arriba
+Shows album art.	Muestra las portadas.
+Vizamba is not from Google Play, so in Android Auto's developer settings switch on Unknown sources.	Vizamba no viene de Google Play: activa Orígenes desconocidos en los ajustes de desarrollador de Android Auto.
+Space for playback	Espacio para reproducir
+Space for recently played	Espacio para recientes
+Space used	Espacio usado
+Start over with the defaults	Empezar de cero
+Sync automatically	Sincronizar solo
+The albums added to your server last.	Los últimos álbumes añadidos a tu servidor.
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	La canción actual y las anticipadas: lleno, no se carga más.
+The songs are in their new place.	Las canciones están en su nuevo sitio.
+This phone has no memory card.	Este teléfono no tiene tarjeta de memoria.
+Unused files	Archivos sin uso
+Voice requests	Peticiones por voz
+What counts as mobile data	Qué cuenta como datos móviles
+What is fetched before it is needed	Lo que se descarga por adelantado
+What the car shows and does	Lo que muestra y hace el coche
+Where songs are kept	Dónde se guardan las canciones
+Wi-Fi counts only while it is the connection in use.	La Wi-Fi solo cuenta cuando es la conexión en uso.
+Wi-Fi rules treat a connection through a VPN as mobile data.	Las reglas de Wi-Fi tratan una VPN como datos móviles.
+Writes much more to the log, to find a problem.	Escribe mucho más en el registro para hallar un problema.
+last synced {0}	sincronizado {0}
+{0} are removed. This cannot be undone.	Se borran {0}. No se puede deshacer.
+{0} downloading, {1} failed	{0} descargando, {1} fallidas
+{0} freed.	{0} liberados.
+{0} months	{0} meses
+{0} that cannot be brought back without downloading again.	{0} que no vuelven sin descargar otra vez.
+Discard	Descartar
+Example artist	Artista de ejemplo
+Example song	Canción de ejemplo
+No setting matches “{0}”.	Ningún ajuste coincide con «{0}».
+Not applied yet	Aún sin aplicar
+Reset to default	Restablecer
+Search settings	Buscar en los ajustes
+Themes	Temas
+Colours, fonts and your own themes	Colores, fuentes y tus propios temas
+Elegant	Elegante
+Playful	Alegre
+Minimalist	Minimalista
+Brutalist	Brutalista
+My theme	Mi tema
+Brightness	Luminosidad
+Dark	Oscuro
+Light	Claro
+Your own theme is as bright as the background you pick.	Tu tema es tan claro como el fondo que elijas.
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	Con «Color de acento de la portada» activado (Apariencia > Color y movimiento), el acento sigue a la canción; desactivado, es el del tema.
+Background	Fondo
+Text	Texto
+Corners	Esquinas
+Sharp	Rectas
+Soft	Suaves
+Round	Redondas
+Thick borders	Bordes gruesos
+The text would be too hard to read on this background.	El texto se leería con dificultad sobre este fondo.
+The accent would hardly show on this background.	El acento apenas se vería sobre este fondo.
+Accent from the cover	Color de acento de la portada
+The accent colour follows the cover of the song that is playing.	El color de acento sigue la portada de la canción que suena.
+Language, themes, colour and motion	Idioma, temas, color y movimiento
+Remove its lyrics	Quitar su letra
+Bring its lyrics back	Recuperar su letra
+Could not change the lyrics of this song.	No se pudo cambiar la letra de esta canción.
+Lyrics are allowed on this song again.	Esta canción vuelve a admitir letra.
+Removed those lyrics from this song. Its menu brings them back.	Se quitó esa letra de esta canción. Se recupera desde su menú.
+Apply or discard your changes before leaving this page.	Aplica o descarta tus cambios antes de salir de esta página.
+Change it or discard it before leaving this page.	Cámbialo o descártalo antes de salir de esta página.
+The DJ controls the music. Leave the party to play your own.	El DJ controla la música. Sal de la fiesta para poner la tuya.
+Followers	Seguidores
+Nobody follows you yet.	Todavía nadie te sigue.
+You follow nobody yet.	Todavía no sigues a nadie.
+Nobody yet.	Todavía nadie.
+The Activity service has to be version 0.5.0 or newer to list another person's followers.	El servicio de actividad debe ser la versión 0.5.0 o posterior para listar los seguidores de otra persona.
+Biography from your server	Biografía de tu servidor
+Asks your own server about an artist when you open them.	Pregunta a tu servidor por un artista cuando lo abres.
+Biography from Wikipedia	Biografía de Wikipedia
+When you ask: sends the artist's name to MusicBrainz, Wikidata and Wikipedia.	Cuando lo pides: envía el nombre del artista a MusicBrainz, Wikidata y Wikipedia.
+Artist pictures from TheAudioDB	Imágenes de artistas de TheAudioDB
+When you ask: sends the artist's name to TheAudioDB if there is no picture.	Cuando lo pides: si no hay foto, envía el nombre del artista a TheAudioDB.
+Biographies, pictures and lyrics	Biografías, fotos y letras
+About	Acerca de
+Biographies are switched off.	Las biografías están desactivadas.
+There is no biography for this artist yet.	Aún no hay biografía de este artista.
+Looking…	Buscando…
+Get the biography	Obtener la biografía
+Refresh	Actualizar
+Could not get the biography: {0}	No se pudo obtener la biografía: {0}
+From your server	De tu servidor
+From Wikipedia, CC BY-SA	De Wikipedia, CC BY-SA
+1 artist has no biography saved here. Get it from your server?	1 artista no tiene biografía guardada aquí. ¿La obtenemos de tu servidor?
+{0} artists have no biography saved here. Get them from your server?	{0} artistas no tienen biografía guardada aquí. ¿Las obtenemos de tu servidor?
+Also save your server's lyrics for all songs	Guardar también las letras de tu servidor de todas las canciones
+Artists still empty: {0}.	Artistas aún vacíos: {0}.
+Songs without timed lyrics: {0}.	Canciones sin letra sincronizada: {0}.
+Ask Wikipedia and TheAudioDB	Preguntar a Wikipedia y TheAudioDB
+Sends artists' names and switches these lookups on.	Envía los nombres de los artistas y activa estas consultas.
+Ask LRCLIB	Preguntar a LRCLIB
+Sends titles and artists and switches this lookup on.	Envía títulos y artistas y activa esta consulta.
+Don't ask again	No volver a preguntar
+Settings > Online > Information lookups changes this.	Se cambia en Ajustes > En línea > Consultas de información.
+Get	Obtener
+Not now	Ahora no
+Ask	Preguntar
+Always	Siempre
+Filling in	Completando
+Fill artists from your server	Completar artistas desde tu servidor
+Then from the internet	Después desde internet
+Save lyrics for all songs ahead	Guardar de antemano las letras de todas las canciones
+Your server's lyrics are saved on this phone, so they show at once. LRCLIB is asked as chosen above.	Las letras de tu servidor se guardan en este teléfono y se ven al instante. A LRCLIB se le pregunta según lo elegido arriba.
+Stop	Detener
+Empty artists	Artistas vacíos
+Artists missing a biography or a picture: {0}	Artistas sin biografía o sin foto: {0}
+Get now	Obtener ahora
+Filling in stopped: the other side could not be reached. It goes on at the next start.	Se detuvo: no se pudo contactar. Continuará en el próximo inicio.
+Finished filling in what was missing.	Se terminó de completar lo que faltaba.
+Filling now	Completando ahora
+Nothing is missing.	No falta nada.
+When the output device changes	Cuando cambia el dispositivo de salida
+The sound moves to another output: headphones plugged in, or a Bluetooth device taking over.	El sonido pasa a otra salida: al conectar auriculares o cuando un dispositivo Bluetooth la toma.
+Add from your library	Añadir desde tu biblioteca
+Add to the end of the queue	Añadir al final de la cola
+Everyone	Todos
+Like everyone	Como todos
+Party · {0} listening · DJ: {1}	Fiesta · {0} escuchando · DJ: {1}
+Suggest only	Solo sugerir
+Suggested · {0}	Sugeridas · {0}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	Las sugerencias esperan en tu cola a que las aceptes o las rechaces; las canciones añadidas van directas al final.
+Take it back	Retirarla
+The DJ isn't taking songs from the party now.	El DJ no acepta canciones de la fiesta ahora.
+Turn it down	Rechazarla
+Waiting for the DJ	Esperando al DJ
+Who may add	Quién puede añadir
+Who may add to your queue	Quién puede añadir a tu cola
+You have {0} open suggestions. Wait for the DJ, or take one back in the queue.	Tienes {0} sugerencias abiertas. Espera al DJ o retira una en la cola.
+You're the DJ · {0} listening	Eres el DJ · {0} escuchando
+Your suggestions · {0} of {1}	Tus sugerencias · {0} de {1}
+{0} added “{1}” to the queue.	{0} añadió «{1}» a la cola.
+{0} and {1} others	{0} y {1} más
+Add to the DJ's queue	Añadir a la cola del DJ
+Suggest to the DJ	Sugerir al DJ
+{0}'s queue	Cola de {0}
+Add to queue	Añadir a la cola
+CLEAR	BORRAR
+Open the Party	Abrir la fiesta
+Suggested “{0}” to {1}.	Has sugerido «{0}» a {1}.
+Cleared {0} suggestions.	Se borraron {0} sugerencias.
+The party is over. Your own queue is back.	La fiesta terminó. Tu cola ha vuelto.
+{0} and 1 other	{0} y 1 más
+{0} isn't taking songs from you now.	{0} ya no acepta canciones tuyas.
+{0} lets you add songs to the queue now.	{0} ahora te deja añadir canciones a la cola.
+{0} lets you suggest songs now.	{0} ahora te deja sugerir canciones.
+{0} turned down “{1}”.	{0} rechazó «{1}».
+Leave the party? {0} becomes the DJ.	¿Salir de la fiesta? {0} será el DJ.
+Leave	Salir
+A notice on a floating surface	Un aviso sobre una superficie flotante
+Body font	Fuente del texto
+Borders	Bordes
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	Los temas incluidos mantienen sus fuentes y colores. Para cambiarlos, pulsa Tema nuevo: empieza como copia del que se muestra.
+Colours	Colores
+Delete this theme	Eliminar este tema
+Deleted the theme “{0}”.	Se eliminó el tema «{0}».
+Effects	Efectos
+Everything else: lists, buttons, settings.	Todo lo demás: listas, botones, ajustes.
+Faint text	Texto tenue
+Floating surfaces	Superficies flotantes
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	Fuentes: Inter, Fraunces, Baloo 2, Space Grotesk e IBM Plex Sans, todas libres (SIL Open Font License).
+Frames and outlines twice as thick, as Brutalist has them.	Marcos y contornos el doble de gruesos, como en Brutalist.
+How strongly they glow and whether they move is in Appearance > Colour and motion.	Su intensidad y si se mueven están en Apariencia > Color y movimiento.
+Midnight Radio	Radio de Medianoche
+New theme	Tema nuevo
+Page names and the names of albums, artists and playlists.	Nombres de páginas, álbumes, artistas y listas.
+Panels	Paneles
+Primary	Principal
+Quiet	Discreto
+Secondary	Secundario
+Shape	Forma
+Supporting text	Texto secundario
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	El brillo tras las cabeceras y los colores que se mueven sobre la barra del reproductor. Desactivado: superficies planas y un tono suave en la barra.
+Theme {0}	Tema {0}
+Title font	Fuente de los títulos
+Type	Texto
+Worked out from them	Derivados de ellos
+Your theme	Tu tema
+Apply or discard the changes to “{0}” first.	Primero aplica o descarta los cambios de «{0}».
+Added “{0}”. Press APPLY to use it.	Se añadió «{0}». Pulsa APLICAR para usarlo.
+Ocean	Océano
+Forest	Bosque
+Sunset	Atardecer
+Neon	Neón
+Rounded	Redondeados
+Soft corners	Esquinas suaves
+Serif titles	Títulos con serifa
+Yours	Tuyos
+No theme has that yet.	Aún no hay ningún tema así.
+Connecting…	Conectando…
+Its files are no longer in your music folder.	Sus archivos ya no están en tu carpeta de música.
+This folder cannot be read.	No se puede leer esta carpeta.
+Include these songs in your library?	¿Incluir estas canciones en tu biblioteca?
+Include local music in your library	Incluir la música local en tu biblioteca
+Without a server your local music is your library.	Sin servidor, tu música local es tu biblioteca.
+Show the Local label	Mostrar la etiqueta Local
+The label shows only beside a server's library.	La etiqueta solo se muestra junto a la biblioteca de un servidor.
+Your local music stays.	Tu música local se queda.
+Settings > Music sources > Local music can change this. Swiping this away asks again later.	Ajustes > Fuentes de música > Música local puede cambiarlo. Si lo deslizas para cerrarlo, se preguntará más tarde.
+Include	Incluir
+Keep separate	Mantener aparte
+Its songs show beside the server's in Home, Library and search.	Sus canciones aparecen junto a las del servidor en Inicio, Biblioteca y la búsqueda.
+Marks what is only on this phone.	Marca lo que solo está en este teléfono.
+LOCAL	LOCAL
+On this phone	En este teléfono
+Add to playlist	Añadir a una lista
+New playlist	Nueva lista de reproducción
+Delete playlist	Eliminar lista de reproducción
+Delete “{0}”? The songs stay in your library; the playlist cannot be brought back.	¿Eliminar «{0}»? Las canciones se quedan en tu biblioteca; la lista de reproducción no se podrá recuperar.
+Delete	Eliminar
+Remove from the playlist	Quitar de la lista de reproducción
+The server cannot hold files from this device.	El servidor no puede guardar archivos de este dispositivo.
+Added to “{0}”.	Añadido a «{0}».
+It is already in “{0}”.	Ya está en «{0}».
+Name	Nombre
+Create	Crear
+Created “{0}”.	Se creó «{0}».
+Give the playlist a name.	Ponle un nombre a la lista de reproducción.
+Could not save the playlist.	No se pudo guardar la lista de reproducción.
+Only playlists kept on this phone can be changed here.	Aquí solo se pueden cambiar las listas que se guardan en este teléfono.
+This playlist is gone.	Esta lista de reproducción ya no existe.
+Playlist deleted.	Lista de reproducción eliminada.
+Get one from Wikipedia: Settings > Online	Obtén una de Wikipedia: Ajustes > En línea
+The DJ is playing a file only they have	El DJ está reproduciendo un archivo que solo está en su dispositivo
+Sound output	Salida de sonido
+System’s choice	Elección del sistema
+Only Vizamba’s sound moves. The system keeps its own choice.	Solo se mueve el sonido de Vizamba. El sistema conserva su propia elección.
+That output could not be used, so Vizamba uses the system's.	No se pudo usar esa salida, así que Vizamba usa la del sistema.
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	Envía aquí el sonido de Vizamba. El sistema conserva su propia elección y Vizamba vuelve a seguirla la próxima vez que se inicie.
+Use this output	Usar esta salida
+Call speaker	Altavoz de llamadas
+Playing on {0}.	Reproduciendo en {0}.
+{0} is gone, so Vizamba uses the system's output.	{0} ya no está, así que Vizamba usa la salida del sistema.
+Connect this output to use it.	Conecta esta salida para usarla.
+Made for calls: music may sound poor.	Pensado para llamadas: la música puede sonar mal.
+Medium covers on mobile data	Portadas medianas con datos móviles
+On mobile data covers come in medium size and are not fetched ahead.	Con datos móviles las portadas llegan en tamaño medio y no se descargan por adelantado.
+Today's playlist	Lista de hoy
+Make mixes from your listening?	¿Hacer mezclas con lo que escuchas?
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	Envía tus favoritos y cuántas veces has puesto cada canción al servicio de actividad. Los demás solo ven las canciones que elige una mezcla.
+Share my listening for mixes	Compartir lo que escucho para las mezclas
+Renews every day.	Se renueva cada día.
+Keep	Mantener
+Switch on	Activar
+Needs a server and the Activity service.	Necesita un servidor y el servicio de actividad.
+The Activity service is too old for mixes.	El servicio de actividad es demasiado antiguo para las mezclas.
+Mixes need a Navidrome server.	Las mezclas necesitan un servidor Navidrome.
+Checking the activity service…	Comprobando el servicio de actividad…
+Could not create the playlist.	No se pudo crear la lista de reproducción.
+Mixes only pick songs from them, if they share.	Si comparten, las mezclas solo toman canciones suyas.
+Waiting for Wi-Fi to make today's playlist.	Esperando Wi-Fi para hacer la lista de hoy.
+The offline copy was removed.	Se quitó la copia sin conexión.
+Removed from the playlist.	Quitada de la lista.
+The rules for keeping songs are switched off too.	Las reglas para conservar canciones también se desactivan.
+“{0}” stopped early: its file is damaged or incomplete.	«{0}» terminó antes de tiempo: su archivo está dañado o incompleto.
+“{0}” stopped early. Its copy was incomplete and will be downloaded again.	«{0}» terminó antes de tiempo. Su copia estaba incompleta y se descargará de nuevo.
+This album isn't in your library yet.	Este álbum aún no está en tu biblioteca.
+Haptic feedback	Respuesta háptica
+A short tap under your finger when you play, skip, like a song or hold one.	Un toque corto bajo el dedo al reproducir, saltar, marcar o mantener pulsada una canción.
+Playing	Reproduciendo
+Open the player	Abrir el reproductor
+No music yet	Aún no hay música
+Up next	A continuación
+Top songs	Canciones principales
+No favourites yet	Aún no hay favoritos
+People on your server show here while their music plays.	Las personas de tu servidor aparecen aquí mientras suena su música.
+Vizamba's songs: {0} MB · free: {1} GB	Canciones de Vizamba: {0} MB · libre: {1} GB
+Home albums	Álbumes de Inicio
+Cards	Tarjetas
+Classic	Clásico
+How the most played albums look on Home.	Cómo se ven los álbumes más escuchados en Inicio.
+Select	Seleccionar
+Selected	Seleccionado
+Not selected	No seleccionado
+{0} selected	{0} seleccionados
+Cancel selection	Cancelar la selección
+Select all	Seleccionar todo
+Delete playlists	Eliminar listas de reproducción
+Delete {0} playlists? The songs stay in your library; the playlists cannot be brought back.	¿Eliminar {0} listas de reproducción? Las canciones se quedan en tu biblioteca; las listas no se pueden recuperar.
+Playlists deleted.	Listas de reproducción eliminadas.
+There are no songs to play there.	No hay canciones para reproducir ahí.
+Open a link	Abrir un enlace
+You are going to leave Vizamba and open this address in your browser.	Vas a salir de Vizamba y abrir esta dirección en tu navegador.
+Check again	Comprobar de nuevo
+Download update	Descargar actualización
+Install	Instalar
+Try again	Intentar de nuevo
+Vizamba {0} is available.	Vizamba {0} está disponible.
+Vizamba {0} is ready to install.	Vizamba {0} está listo para instalar.
+Version {0} is downloaded and checked.	La versión {0} está descargada y comprobada.
+Downloading version {0}…	Descargando la versión {0}…
+The update could not be downloaded: {0}	No se pudo descargar la actualización: {0}
+Allow installs from Vizamba, then press Install again.	Permite las instalaciones desde Vizamba y vuelve a pulsar Instalar.
+Today's playlist renews by itself. Keep it first to delete it.	La lista de hoy se renueva sola. Guárdala primero para poder eliminarla.
+Could not delete the playlist.	No se pudo eliminar la lista de reproducción.
+The bar and the Library's shelves are back to their default.	La barra y los estantes de la Biblioteca han vuelto a su estado inicial.
+Edit mode: tap a place in the bar, or a shelf of the Library, to change it; + adds a place. Hold a place or a shelf to move it.	Modo de edición: toca un lugar de la barra o un estante de la Biblioteca para cambiarlo; + añade un lugar. Mantén pulsado un lugar o un estante para moverlo.
+Shelf: {0}	Estante: {0}
+Hide this shelf	Ocultar este estante
+Show this shelf	Mostrar este estante
+The Library keeps at least one shelf.	La Biblioteca conserva al menos un estante.
+Move down	Mover abajo
+Change page	Cambiar página
+Show followers	Mostrar seguidores
+Show who you follow	Mostrar a quién sigues
+Show who {0} follows	Mostrar a quién sigue {0}
+Stop following {0}	Dejar de seguir a {0}
+Follow {0}	Seguir a {0}
+React to {0}	Reaccionar a {0}
+{0} is not playing a song right now.	{0} no está reproduciendo una canción ahora.
+Invite {0} to your party	Invitar a {0} a tu fiesta
+You can invite people you follow.	Puedes invitar a personas que sigues.
+{0} is in your party already.	{0} ya está en tu fiesta.
+The party is full.	La fiesta está llena.
+Invited {0} to your party.	Has invitado a {0} a tu fiesta.
+Suggest to someone	Sugerir a alguien
+Follow someone in Listening first, or join a party.	Primero sigue a alguien en Escuchando, o únete a una fiesta.
+Seek	Posición
+Rewind 5 s	Retroceder 5 s
+Forward 5 s	Avanzar 5 s
+Louder	Más fuerte
+Quieter	Más suave
+Move up in the queue	Subir en la cola
+Move down in the queue	Bajar en la cola
+Start radio	Iniciar radio
+Share link	Compartir enlace
+Made for you	Hecho para ti
+Looking for songs like “{0}”…	Buscando canciones como «{0}»…
+Could not start a radio: {0}	No se pudo iniciar la radio: {0}
+Your server found no songs like “{0}”.	Tu servidor no encontró canciones como «{0}».
+Making a link…	Creando el enlace…
+Link to “{0}” copied: {1}	Enlace a «{0}» copiado: {1}
+Your server does not offer share links. Switch sharing on in its settings.	Tu servidor no ofrece enlaces para compartir. Activa compartir en sus ajustes.
+Your server does not let you make share links.	Tu servidor no te permite crear enlaces para compartir.
+Could not make a link: {0}	No se pudo crear el enlace: {0}
+The link no longer works.	El enlace ya no funciona.
+Could not take the link back: {0}	No se pudo retirar el enlace: {0}
+Radio	Radio
+station	emisora
+stations	emisoras
+Radio needs a server	La radio necesita un servidor
+Your radio stations are kept on your music server.	Tus emisoras de radio se guardan en tu servidor de música.
+Could not read the stations	No se pudieron leer las emisoras
+Your server did not give the stations: {0}	Tu servidor no dio las emisoras: {0}
+Reload	Recargar
+Looking for your stations…	Buscando tus emisoras…
+No radio stations	No hay emisoras de radio
+Add stations on your server (in Navidrome, under Radios), then reload this page.	Añade emisoras en tu servidor (en Navidrome, en Radios) y vuelve a cargar esta página.
+Reload the stations	Recargar las emisoras
+Play “{0}”	Reproducir «{0}»
+On air	En el aire
+Internet radio	Radio por internet
+This station has no stream address.	Esta emisora no tiene dirección de emisión.
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Esta dirección solo funciona en casa. Para escuchar fuera de casa, usa una VPN como Tailscale o accede a tu servidor por HTTPS.
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Esta dirección solo funciona en casa y no está cifrada. Para escuchar fuera de casa, usa una VPN como Tailscale o accede a tu servidor por HTTPS.
+Reached {0} in {1} ms, and the login works.	Se llegó a {0} en {1} ms y el inicio de sesión funciona.
+Reached the server, but it does not accept this user name and password.	Se llegó al servidor, pero no acepta este usuario y contraseña.
+The server answered, but said: {0}	El servidor respondió, pero dijo: {0}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	Algo respondió, pero no es un servidor de música. Revisa la dirección: puede necesitar una ruta como /navidrome.
+The web server answered with the error {0}. Check the address: it may need a path such as /navidrome.	El servidor web respondió con el error {0}. Revisa la dirección: puede necesitar una ruta como /navidrome.
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	Nada respondió en esta dirección. Solo funciona en tu red doméstica: ¿estás en ella? Fuera de casa necesitas una VPN como Tailscale.
+Nothing answered at this address. Check the address, and that the server is running.	Nada respondió en esta dirección. Revisa la dirección y que el servidor esté en marcha.
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	El servidor no respondió a tiempo. Esta dirección solo funciona en tu red doméstica: ¿estás en ella? Fuera de casa necesitas una VPN como Tailscale.
+The server did not answer in time. Check the address, and that the server is running.	El servidor no respondió a tiempo. Revisa la dirección y que el servidor esté en marcha.
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	El servidor respondió, pero su certificado no es de confianza (puede estar caducado, autofirmado o ser de otro nombre).
+This address cannot be used: {0}	Esta dirección no se puede usar: {0}
+Could not reach the server: {0}	No se pudo llegar al servidor: {0}
+Testing…	Probando…
+Test	Probar
+Smart playlist	Lista inteligente
+Updates itself.	Se actualiza sola.
+Animated covers	Portadas animadas
+The large cover of the player and of an album moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	La portada grande del reproductor y de un álbum se mueve cuando su archivo es animado (un GIF o WebP). Las listas y las portadas pequeñas siempre quedan quietas.
+Server type	Tipo de servidor
+Find out when connecting	Averiguar al conectar
+Navidrome or another Subsonic server	Navidrome u otro servidor Subsonic
+The Activity service works with Navidrome and other Subsonic servers only.	El servicio de actividad solo funciona con Navidrome y otros servidores Subsonic.
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	Tu servidor Jellyfin no funciona con el servicio de actividad: hace falta Navidrome u otro servidor Subsonic.
+Bars	Barras
+Wave	Onda
+Circle	Círculo
+Mirror	Espejo
+Dots	Puntos
+Change how the sound is drawn	Cambiar cómo se dibuja el sonido
+Terrain	Terreno
+Particles	Partículas
+Horizon	Horizonte
+Pool	Estanque
+Layers	Capas
+Vortex	Vórtice
+Vizamba was updated to version {0}.	Vizamba se ha actualizado a la versión {0}.
+Player bar	Barra del reproductor
+Motion	Movimiento
+Colour	Color
+Pages	Páginas
+The display and haptic feedback	La pantalla y la respuesta háptica
+The bar at the bottom and the Library's shelves	La barra inferior y los estantes de la Biblioteca
+Library shelves	Estantes de la Biblioteca
+Choose which shelves the Library shows, and their order.	Elige qué estantes muestra la Biblioteca y en qué orden.
+Edit the shelves	Editar los estantes
+Previous preset	Ajuste anterior
+Next preset	Ajuste siguiente
+Equalizer on or off	Ecualizador activado o desactivado
+The Activity service cannot be reached.	No se puede llegar al servicio de actividad.
+This person shares no profile (or the activity service cannot be reached).	Esta persona no comparte perfil (o no se puede llegar al servicio de actividad).
+Join	Unirme
+Dismiss	Descartar
+Leave and join	Salir y unirme
+Stay	Quedarme
+Leave the party you are in to join {0}'s?	¿Salir de tu fiesta para unirte a la de {0}?
+The invitation waits on the Party page.	La invitación espera en la página de Fiesta.
+That invitation is no longer open.	Esa invitación ya no está abierta.
+Clear search	Borrar la búsqueda
+Browse songs	Ver canciones
+Nothing played yet.	Aún no se ha reproducido nada.
+No outputs yet	Aún no hay salidas
+They show up here.	Aparecen aquí.
+People who follow you show up here.	Aquí aparecen quienes te siguen.
+Follow people from the list of who is listening.	Sigue a gente desde la lista de quién está escuchando.
+Nothing kept offline yet	Aún no hay nada guardado sin conexión
+Keep an album, a playlist or a song offline from its page or its menu.	Guarda un álbum, una lista o una canción desde su página o su menú.
+No matches	Sin coincidencias
+Choose another filter, or show them all.	Elige otro filtro o muéstralos todos.
+Playing on {0}	Reproduciendo en {0}
+Paused on {0}	En pausa en {0}
+Switch device	Cambiar de dispositivo
+These songs are already kept offline.	Estas canciones ya están guardadas sin conexión.
+Keeping {0} offline.	Guardando sin conexión: {0}.
+No artists yet	Aún no hay artistas
+No albums yet	Aún no hay álbumes
+Songs without an artist or album tag are listed under Songs.	Las canciones sin etiqueta de artista o álbum aparecen en Canciones.
+Songs added to this list are replaced. Keep saves a copy.	Las canciones que se añadan a esta lista se reemplazan. Mantener guarda una copia.
+At least one section stays shown.	Siempre se muestra al menos una sección.
+Stop sharing your listening for mixes?	¿Dejar de compartir lo que escuchas para las mezclas?
+No thanks	No, gracias
+Switch off	Desactivar
+Today's playlist is deleted, and the Activity service forgets what you shared.	La lista de hoy se elimina y el servicio de actividad olvida lo que compartiste.
+Making today's playlist…	Creando la lista de hoy…
+There is nothing to make today's playlist from yet.	Aún no hay nada con qué hacer la lista de hoy.
+“{0}” is already kept.	«{0}» ya está guardada.
+Playing stops and the login is forgotten.	Se detiene la reproducción y se olvida el acceso.
+Keep songs kept offline	Conservar las canciones guardadas sin conexión
+They stay on this phone for when you connect again. Off: they are deleted.	Se quedan en este teléfono para cuando vuelvas a conectarte. Si se desactiva, se eliminan.
+Settings go back to their defaults. Your login, kept files, playlists, own themes, Activity address, music folder and bar layout stay.	Los ajustes vuelven a sus valores. Se conservan tu acceso, los archivos guardados, las listas, tus temas, la dirección de actividad, la carpeta de música y la disposición de la barra.
+The Activity service could not do that.	El servicio de actividad no ha podido hacerlo.
+The Activity service is not set up.	El servicio de actividad no está configurado.
+The music server could not do that.	El servidor de música no ha podido hacerlo.
+The Activity service address is not valid.	La dirección del servicio de actividad no es válida.
+The Activity service did not accept the login.	El servicio de actividad no ha aceptado el acceso.
+The Activity service asks to sign in again.	El servicio de actividad pide volver a iniciar sesión.
+The Activity service sent something unexpected.	El servicio de actividad ha enviado algo inesperado.
+That is only on this device, so the Activity service is not told about it.	Esto solo está en este dispositivo, así que no se comunica al servicio de actividad.
+That is not a Vizamba sign-in code.	Esto no es un código de inicio de sesión de Vizamba.
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	El servicio de actividad es demasiado antiguo para llevar un inicio de sesión. Necesita la versión 0.3.1 o más nueva.
+The update server cannot be reached.	No se puede llegar al servidor de actualizaciones.
+The update server answered with an error.	El servidor de actualizaciones ha respondido con un error.
+The update server sent something unexpected.	El servidor de actualizaciones ha enviado algo inesperado.
+The update could not be saved.	No se ha podido guardar la actualización.
+GitHub is limiting update checks from this network. Try again later.	GitHub está limitando las comprobaciones de actualizaciones desde esta red. Inténtalo más tarde.
+the file is too big to be an update	el archivo es demasiado grande para ser una actualización
+the update's signature is wrong: it is not installed	la firma de la actualización es incorrecta: no se instala
+the update does not match what it was announced as (its signature names another version or file): it is not installed	la actualización no coincide con la anunciada (su firma nombra otra versión u otro archivo): no se instala
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	Los demás no te ven: tu servicio de actividad lo tiene desactivado desde otro dispositivo. Desactívalo y actívalo aquí para volver a compartir.
+Suggested to you	Te han sugerido
+Parties and who is listening need a Vizamba Activity service next to your server. Set its address in Settings.	Las fiestas y saber quién escucha necesitan un servicio Vizamba Activity junto a tu servidor. Escribe su dirección en Ajustes.
+Parties and who is listening. The address of a Vizamba Activity service next to your server.	Fiestas y quién escucha. La dirección de un servicio Vizamba Activity junto a tu servidor.
+You stop seeing what they play, and they stop seeing you. They are not told. You can unblock them in Settings.	Dejas de ver lo que escucha y deja de verte. No se le avisa. Puedes desbloquearle en Ajustes.
+Sends {0} too, so parties and who is listening work on the computer at once.	Envía también {0}, así las fiestas y quién escucha funcionan en el equipo al momento.
+Close the picker	Cerrar el selector
+Pick a colour	Elegir un color
+{0} reacted {1}	{0} reaccionó con {1}
+{0} reacted {1} to “{2}”	{0} reaccionó con {1} a «{2}»
+no answer	sin respuesta
+play	reproducción
+plays	reproducciones
+playlist	lista
+playlists	listas
+1 liked	1 favorita
+{0} liked	{0} favoritas
+1 follower	1 seguidor
+{0} followers	{0} seguidores
+1 following	1 seguido
+{0} following	{0} seguidos
+Overview	Resumen
+Top genres	Géneros más escuchados
+The web server answered with the error {0}.	El servidor web respondió con el error {0}.
+The server's answer could not be read.	No se pudo leer la respuesta del servidor.
+Support Vizamba	Apoya Vizamba
+Sponsor its development	Patrocina su desarrollo
+Vizamba is free. If it is useful to you, you can support its development.	Vizamba es gratis. Si te resulta útil, puedes apoyar su desarrollo.
+Sponsor on GitHub	Patrocina en GitHub
+No perks and no promises: the app is the same either way.	Sin ventajas ni promesas: la app es la misma en cualquier caso.
+Remind me now and then	Recordármelo de vez en cuando
+A small box on Home, at most every 3 days.	Un pequeño cuadro en Inicio, como mucho cada 3 días.
+Settings > Support Vizamba changes this.	Se cambia en Ajustes > Apoya Vizamba.
+Support	Apoyar
+Sponsor	Patrocinar
+LIVE	EN VIVO
+Under the cover	Bajo la portada
+What the player shows below the song’s name, on phones with room for it.	Lo que muestra el reproductor bajo el nombre de la canción, en móviles con espacio.
+Next song	Siguiente canción
+Next song in {0}	Siguiente canción en {0}
+Paused · next song in {0}	En pausa · siguiente canción en {0}
+Repeats in {0}	Se repite en {0}
+Paused · repeats in {0}	En pausa · se repite en {0}
+From {0}	De {0}
+Invite	Invitar
+Listening now	Escuchando ahora
+Paused	En pausa
+Remove {0}	Quitar {0}
+Search your library	Busca en tu biblioteca
+Song	Canción
+Up to {0} people hear the same song.	Hasta {0} personas oyen la misma canción.
+What you open or play from a search is kept here.	Lo que abres o reproduces desde una búsqueda queda aquí.
+You	Tú
+You're the DJ	Eres el DJ
+{0} is the DJ	{0} es el DJ
+Android is saving battery	Android está ahorrando batería
+App	Aplicación
+Files on this phone	Archivos de este teléfono
+From your computer	Desde tu ordenador
+It can stop music in the background.	Puede parar la música en segundo plano.
+Look	Aspecto
+Music	Música
+Music folder	Carpeta de música
+Other ways in	Otras formas de entrar
+Scan a code	Escanear un código
+Server address	Dirección del servidor
+The server sent no songs, so the library was kept as it was.	El servidor no envió canciones, así que la biblioteca se dejó como estaba.

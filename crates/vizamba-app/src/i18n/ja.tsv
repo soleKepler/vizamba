@@ -1,0 +1,1853 @@
+Home	ホーム
+Artists	アーティスト
+Albums	アルバム
+Songs	曲
+Playlists	プレイリスト
+Genres	ジャンル
+Settings	設定
+Server	サーバー
+Playback	再生
+Appearance	外観
+Library	ライブラリ
+Online	オンライン
+Kept offline	オフライン保存
+Avoided	除外
+Window	ウィンドウ
+Shortcuts	ショートカット
+Updates	アップデート
+About	情報
+Queue	キュー
+History	履歴
+Lyrics	歌詞
+Previous	前へ
+Next	次へ
+Play	再生
+Pause	一時停止
+Shuffle: on	シャッフル：オン
+Shuffle: off	シャッフル：オフ
+Shuffle the queue and play it again	キューをシャッフルして最初から再生
+Repeat: off. Click to repeat all	リピート：オフ。クリックで全曲リピート
+Repeat: all. Click to repeat one song	リピート：全曲。クリックで1 曲リピート
+Repeat: one song. Click to turn repeat off	リピート：1 曲。クリックでリピートをオフ
+Full screen lyrics	全画面で歌詞を表示
+Leave full screen	全画面を終了
+Lyrics in a small window	歌詞を小さなウィンドウで表示
+Close the small lyrics window	歌詞の小さなウィンドウを閉じる
+Minimize	最小化
+Maximize	最大化
+Restore	元に戻す
+Quit	終了
+Close to the tray	トレイに閉じる
+Keep above other windows	常に手前に表示
+Stop keeping above other windows	常に手前に表示をやめる
+Not possible on Wayland	Wayland では使えません
+Connect to your music server to get started.	音楽サーバーに接続して始めましょう。
+Server address, e.g. https://music.example.com	サーバーのアドレス（例：https://music.example.com）
+User name	ユーザー名
+Password	パスワード
+CONNECT	接続
+RECONNECT	再接続
+DISCONNECT	切断
+SYNC LIBRARY	ライブラリを同期
+Make it yours	自分好みにする
+You can change all of this later in Settings.	これらはすべて、あとから設定で変更できます。
+Language	言語
+Zoom	ズーム
+Accent from the cover	ジャケットからアクセントカラーを取得
+Background motion	背景のモーション
+Accent on the logo	ロゴにアクセントカラーを使う
+Own title bar	独自のタイトルバー
+Sync automatically	自動で同期
+Grow with the window	ウィンドウに合わせて拡大
+Lyrics from LRCLIB	LRCLIB の歌詞
+Close button hides to the tray	閉じるボタンでトレイに格納
+Only when I press it	手動で押したときだけ
+At every start	起動するたび
+Every hour	1 時間ごと
+Every 2 hours	2 時間ごと
+Every 6 hours	6 時間ごと
+Every 12 hours	12 時間ごと
+Every day	毎日
+ (the window is too small for more)	 （ウィンドウが小さすぎて、これ以上表示できません）
+ Wikipedia is switched off in Settings > Online.	 Wikipedia は［設定］>［オンライン］でオフになっています。
++ NEW WIDGET	＋ 新しいウィジェット
+1 play	1 回再生
+1 song in it is avoided. Play it too, or leave it out?	含まれる1 曲が除外されています。その曲も再生しますか？それとも外しますか？
+1 time	1 回
+A big window or an ultra-wide screen draws everything larger, so it stays easy to read.	大きなウィンドウや超ワイド画面では、すべてが大きく表示され、読みやすさが保たれます。
+A music player for your OpenSubsonic server (Navidrome and others).	OpenSubsonic サーバー（Navidrome など）用のミュージックプレーヤー。
+A new version is looked for at start. With this on it is downloaded and checked for you, and you choose when to restart.	起動時に新しいバージョンを確認します。オンにすると自動でダウンロードして検証し、再起動するタイミングは自分で選べます。
+A note under the results says so and links here.	結果の下の注記でお知らせし、ここへのリンクを表示します。
+A random genre	ランダムなジャンル
+APPLY	適用
+ARRANGE HOME	ホームを整理
+Add another shortcut	別のショートカットを追加
+Add back	もう一度追加
+Add to favourites	お気に入りに追加
+Add to playlist	プレイリストに追加
+Add to queue	キューに追加
+Add to the queue	キューに追加
+Added Vizamba to your application menu. You can turn this off under Settings > Window.	Vizamba をアプリケーションメニューに追加しました。［設定］>［ウィンドウ］でオフにできます。
+Added a picture for the artist.	アーティストの画像を追加しました。
+Added to your favourites.	お気に入りに追加しました。
+Adding to a playlist needs a server.	プレイリストへの追加にはサーバーが必要です。
+Adds Vizamba and its icon to ~/.local/share/applications and ~/.local/share/icons, pointing at this AppImage, so the menu and taskbar show the icon. Turning it off removes them. Turn it off before deleting the AppImage.	Vizamba とそのアイコンを、この AppImage を参照する形で ~/.local/share/applications と ~/.local/share/icons に追加します。これでメニューとタスクバーにアイコンが表示されます。オフにすると削除されます。AppImage を削除する前にオフにしてください。
+Album	アルバム
+Albums you keep offline stay playable without the server. Letting one go leaves its files until the cache needs the room.	オフライン保存したアルバムは、サーバーがなくても再生できます。保存をやめても、キャッシュの空きが必要になるまでファイルは残ります。
+All shortcuts are back to their defaults.	すべてのショートカットを初期設定に戻しました。
+All songs	すべての曲
+Already in it	すでに入っています
+Also send it to the server	サーバーにも送信する
+Application menu entry	アプリケーションメニューへの登録
+Artist	アーティスト
+Artist pictures from TheAudioDB	TheAudioDB のアーティスト画像
+Artists show up here once the library is synced.	ライブラリを同期すると、アーティストがここに表示されます。
+Ask each time, play them anyway, or leave them out.	毎回確認する、そのまま再生する、または外す。
+Ask each time, take its songs out of the queue, or keep them there.	毎回確認する、その曲をキューから外す、またはキューに残す。
+Asks your own server for an artist's biography when you open the artist (the server may ask Last.fm itself).	アーティストを開いたときに、そのアーティストの紹介文を自分のサーバーに問い合わせます（サーバーが Last.fm に問い合わせることがあります）。
+Automatic, as songs play, when your server has no lyrics or only lyrics without times (also for files on this computer): sends the title, artist, album and length to LRCLIB. Lyrics that are found are kept on this computer, never sent to your server.	自動で行います。曲の再生中に、サーバーに歌詞がない、または時刻付きでない歌詞しかない場合（このコンピューター上のファイルも対象）、タイトル、アーティスト、アルバム、長さを LRCLIB に送信します。見つかった歌詞はこのコンピューターに保存され、サーバーには送信されません。
+Available offline (click to remove)	オフラインで利用可能（クリックで削除）
+Avoid this album	このアルバムを除外
+Avoid this artist	このアーティストを除外
+Avoid this song	この曲を除外
+Avoiding something that is in the queue	キュー内のものを除外するとき
+Back	戻る
+Back to the current line	現在の行に戻る
+Back to the default look	初期設定の見た目に戻す
+Back to the playing song	再生中の曲に戻る
+Back to the queue	キューに戻る
+Bar to the bottom	バーを下へ
+Bar to the top	バーを上へ
+Biographies are switched off.	紹介文はオフになっています。
+Biographies are switched off. Turn a source on in Settings > Online.	紹介文はオフになっています。［設定］>［オンライン］で取得元をオンにしてください。
+Biography from Wikipedia	Wikipedia の紹介文
+Biography from your server	サーバーの紹介文
+Bit depth	ビット深度
+Bit rate	ビットレート
+Bold	太字
+Boost on (+3.5 dB). Click to mute, hold to turn the boost off	ブースト オン（+3.5 dB）。クリックでミュート、長押しでブーストをオフ
+CANCEL	キャンセル
+CHECK AGAIN	もう一度確認
+CHECK FOR UPDATES	アップデートを確認
+CHOOSE FILE…	ファイルを選択…
+CLEAR CACHE	キャッシュを消去
+CLEAR LYRICS	歌詞を消去
+CREATE	作成
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	注意：このアドレスは https ではなく http です。ログインのトークンを含むすべての内容が、通信経路上で読み取られる可能性があります。サーバーが自分のネットワーク内にある場合を除き、https を使ってください。
+Change how the sound is drawn	サウンドの表示方法を変更
+Change them, or add more, in Settings > Shortcuts.	［設定］>［ショートカット］で変更したり、追加したりできます。
+Changelog	変更履歴
+Channels	チャンネル
+Choose a picture	画像を選択
+Choose a playlist picture	プレイリストの画像を選択
+Clear search	検索をクリア
+Clear the rating	評価をクリア
+Click a shortcut to change it, + adds another. A key that already means something is refused, and you can go to it.	ショートカットをクリックして変更、＋で追加します。すでに使われているキーは受け付けられず、そこへ移動できます。
+Click, then press the new keys (Esc cancels)	クリックしてから新しいキーを押してください（Esc でキャンセル）
+Close	閉じる
+Close search	検索を閉じる
+Codec	コーデック
+Coming later.	今後追加予定です。
+Connect to a server first	先にサーバーに接続してください
+Connecting…	接続中…
+Could not add the song.	曲を追加できませんでした。
+Could not bring the playlist back.	プレイリストを元に戻せませんでした。
+Could not create the playlist.	プレイリストを作成できませんでした。
+Could not delete the playlist.	プレイリストを削除できませんでした。
+Could not follow the singing in this song.	この曲の歌声を追跡できませんでした。
+Could not listen to this song.	この曲を解析できませんでした。
+Could not reach LRCLIB	LRCLIB に接続できませんでした
+Could not remove the duplicates.	重複を削除できませんでした。
+Could not remove the song.	曲を削除できませんでした。
+DELETE	削除
+DISMISS	閉じる
+DONE	完了
+Defaults	初期設定
+Delete	削除
+Delete playlist	プレイリストを削除
+Delete this profile	このプロファイルを削除
+Delete this widget	このウィジェットを削除
+Disconnected.	切断しました。
+Download updates automatically	アップデートを自動でダウンロード
+Downloading for offline…	オフライン用にダウンロード中…
+Drag	ドラッグ
+Drag a widget to move it, drag an edge to resize it. Esc or Enter when you are done.	ウィジェットをドラッグして移動し、端をドラッグしてサイズを変更します。終わったら Esc または Enter を押します。
+Drag to move. The lock keeps a place. X removes a widget.	ドラッグで移動。鍵アイコンで位置を固定。X でウィジェットを削除。
+Drop a side widget on the top or bottom of another to stack them. Drag the line between them to resize.	サイドのウィジェットを別のウィジェットの上端または下端にドロップすると重ねられます。間の線をドラッグするとサイズを変更できます。
+EAT DOWN	下を飲み込む
+EAT UP	上を飲み込む
+EATING DOWN	下を飲み込み中
+EATING UP	上を飲み込み中
+EDIT	編集
+EDIT LAYOUT	レイアウトを編集
+EDIT MODE	編集モード
+Eat down	下を飲み込む
+Eat left	左を飲み込む
+Eat right	右を飲み込む
+Eat up	上を飲み込む
+Edit Mode	編集モード
+Edit mode shortcuts	編集モードのショートカット
+Edit the biography	紹介文を編集
+Edited by you	自分で編集済み
+Equalizer	イコライザー
+Equalizer off	イコライザー オフ
+Equalizer on	イコライザー オン
+Esc or DONE leaves focus mode.	Esc または［完了］でフォーカスモードを終了します。
+Every widget is already on screen.	すべてのウィジェットがすでに表示されています。
+Every widget is hidden.	すべてのウィジェットが非表示です。
+Everything in it is avoided, so nothing was played.	含まれるものがすべて除外されているため、何も再生されませんでした。
+Favourites	お気に入り
+File size	ファイルサイズ
+Fill in the address, user name and password.	アドレス、ユーザー名、パスワードを入力してください。
+Focus in	フォーカス開始
+Focus mode	フォーカスモード
+Focus out	フォーカス終了
+Following the singing in this song.	この曲の歌声を追跡しています。
+Format	形式
+Found a version of these lyrics with times (from LRCLIB).	この歌詞の時刻付きバージョンが見つかりました（LRCLIB より）。
+GET A PICTURE	画像を取得
+GET THE BIOGRAPHY	紹介文を取得
+Genre	ジャンル
+Get one from Wikipedia: Settings > Online	Wikipedia から取得：［設定］>［オンライン］
+Getting ready to listen to this song…	この曲を解析する準備中…
+Give the playlist a name.	プレイリストに名前を付けてください。
+Go to the album	アルバムへ移動
+Go to the artist	アーティストへ移動
+Hide avoided things in search	検索で除外したものを隠す
+History: the songs played last	履歴：最近再生した曲
+How the lyrics look	歌詞の見た目
+INFO	情報
+In playlists	プレイリスト内
+Info	情報
+It is kept offline with its album: let the album go to change that.	アルバムと一緒にオフライン保存されています。変更するには、アルバムの保存を解除してください。
+Jumping to a line plays	行を選ぶとそこから再生
+KEEP	残す
+Keep them	キューに残す
+Karaoke	カラオケ
+Keep offline	オフライン保存
+Keeping a song offline needs a server.	曲のオフライン保存にはサーバーが必要です。
+Keeps a widget in its place; the others move around it.	ウィジェットをその場所に固定します。ほかのウィジェットはそれを避けて動きます。
+Kept offline with its album	アルバムと一緒にオフライン保存済み
+Kept offline. Click to let it go	オフライン保存済み。クリックで解除
+LATER	後で
+Leave them out	外す
+LEAVE THEM OUT	外す
+Length	長さ
+Line height	行の高さ
+Line spacing	行間
+Listening to this song…	この曲を解析しています…
+Listens to the song to time each word.	曲を解析して、単語ごとのタイミングを取ります。
+Loading lyrics…	歌詞を読み込み中…
+Loading the library…	ライブラリを読み込み中…
+Local file	ローカルファイル
+Lock	固定
+Looking for a newer version…	新しいバージョンを確認中…
+Looking for lyrics…	歌詞を探しています…
+Looking…	探しています…
+Lyric options are back as they were.	歌詞のオプションを元に戻しました。
+Lyric options are back to the default.	歌詞のオプションを初期設定に戻しました。
+Lyrics kept from LRCLIB	LRCLIB から保存した歌詞
+Lyrics need the server	歌詞にはサーバーが必要です
+Makes everything bigger or smaller. Ctrl and plus or minus do the same from anywhere, Ctrl and 0 goes back to 100%.	すべてを大きくしたり小さくしたりします。Ctrl と＋または－でどこからでも変更でき、Ctrl と 0 で 100% に戻ります。
+Mono	モノラル
+Move a widget up or down; the others make room.	ウィジェットを上下に動かします。ほかのウィジェットは場所を空けます。
+Move here	ここへ移動
+Move here, after	ここへ移動（この後ろ）
+Move here, before	ここへ移動（この前）
+MusicBrainz, Wikidata and Wikipedia	MusicBrainz、Wikidata、Wikipedia
+Muted. Click to unmute	ミュート中。クリックで解除
+NEW PLAYLIST	新規プレイリスト
+NEW PLAYLIST WITH THIS SONG	この曲で新規プレイリストを作成
+New playlist	新規プレイリスト
+New widget	新しいウィジェット
+Newest version	最新バージョン
+No file chosen	ファイルが選択されていません
+No lyrics for this song	この曲の歌詞はありません
+No lyrics for this song. Settings > Online can look them up.	この曲の歌詞はありません。［設定］>［オンライン］で検索できます。
+No playlists yet.	プレイリストはまだありません。
+None	なし
+Not connected to a server.	サーバーに接続されていません。
+Nothing further in the queue can be played now.	キュー内のこれ以降の曲は、今は再生できません。
+Nothing is playing	再生中の曲はありません
+Nothing is playing.	再生中の曲はありません。
+Nothing is sent unless its switch is on. Whatever is asked, the service sees your IP address.	それぞれのスイッチをオンにしない限り、何も送信されません。問い合わせの内容にかかわらず、サービス側にはあなたの IP アドレスが見えます。
+Nothing of this artist is in the local library yet.	このアーティストの曲はまだローカルライブラリにありません。
+Nothing playing	再生中の曲なし
+OPEN IN SETTINGS	設定で開く
+On the list	リストにあります
+Only a widget at the left or right edge can eat the bar's row	バーの行を飲み込めるのは、左端または右端のウィジェットだけです
+Opens the same actions as a menu, and Reset widgets to default.	同じ操作をメニューとして開き、［ウィジェットを初期設定に戻す］も使えます。
+Play them	再生する
+PLAY THEM TOO	除外した曲も再生
+Pictures	画像
+Pin position	位置を固定
+Pin to the sidebar	サイドバーに固定
+Pinned	固定済み
+Pinned: keeps its place	固定済み：位置を保ちます
+Play album	アルバムを再生
+Play all songs	すべての曲を再生
+Play favourites	お気に入りを再生
+Play from here	ここから再生
+Play next	次に再生
+Play now	今すぐ再生
+Play playlist	プレイリストを再生
+Play these songs	これらの曲を再生
+Played here	ここでの再生
+Playing	再生中
+Playing an album or playlist with avoided songs	除外した曲を含むアルバムやプレイリストを再生するとき
+Playing the album	アルバムを再生中
+Playing the artist	アーティストを再生中
+Playing the playlist	プレイリストを再生中
+Playlist	プレイリスト
+Playlist deleted.	プレイリストを削除しました。
+Playlist name	プレイリスト名
+Playlist picture	プレイリストの画像
+Playlist picture saved on this computer.	プレイリストの画像をこのコンピューターに保存しました。
+Press a key…	キーを押してください…
+Profile name	プロファイル名
+REFRESH	更新
+REMOVE	削除
+REMOVE MY PICTURE	自分の画像を削除
+Remove them	削除する
+RESET	リセット
+RESET ALL	すべてリセット
+RESET TO DEFAULT	初期設定に戻す
+RESTART TO UPDATE	再起動して更新
+Rating	評価
+Rating a song needs a server.	曲の評価にはサーバーが必要です。
+Recently added albums show up here.	最近追加したアルバムがここに表示されます。
+Remove from favourites	お気に入りから削除
+Remove from the queue	キューから削除
+Remove this shortcut	このショートカットを削除
+Remove widget (you can add it back)	ウィジェットを削除（あとで追加し直せます）
+Removed Vizamba from your application menu.	Vizamba をアプリケーションメニューから削除しました。
+Removed from your favourites.	お気に入りから削除しました。
+Removed the lyrics kept from LRCLIB.	LRCLIB から保存した歌詞を削除しました。
+Removed the lyrics kept from LRCLIB. They are looked up again as songs play while the switch is on.	LRCLIB から保存した歌詞を削除しました。スイッチがオンの間は、曲の再生時にもう一度探します。
+Removed: click + to add back	削除しました：＋をクリックで追加し直せます
+Removes a widget. It stays in the list below, to add back.	ウィジェットを削除します。下のリストに残るので、あとで追加し直せます。
+Removes them from this computer.	このコンピューターから削除します。
+Reset layout to default	レイアウトを初期設定に戻す
+Reset widgets to default	ウィジェットを初期設定に戻す
+Right click	右クリック
+SAVE	保存
+SHORTCUTS	ショートカット
+SHOW ALL	すべて表示
+SHOW IT	表示する
+SHOW LESS	表示を減らす
+SHRINK	縮める
+SYNCING…	同期中…
+Sample rate	サンプルレート
+Save the equalizer profile	イコライザーのプロファイルを保存
+Save these settings as a profile	この設定をプロファイルとして保存
+Saved your changes to the biography.	紹介文の変更を保存しました。
+Search	検索
+Search albums	アルバムを検索
+Search artists, albums, songs	アーティスト、アルバム、曲を検索
+Search avoided	除外したものを検索
+Search results leave out what is avoided.	検索結果には、除外したものは含まれません。
+Search this album	このアルバムを検索
+Search this playlist	このプレイリストを検索
+Server, saved on this computer	サーバー、このコンピューターに保存済み
+Server, streamed	サーバー、ストリーミング
+Settings > Avoided	［設定］>［除外］
+Settings > Avoided can answer this for you.	［設定］>［除外］で、毎回の答えを決めておけます。
+Settings > Online	［設定］>［オンライン］
+Shrink toward the left	左へ縮める
+Shrink toward the right	右へ縮める
+Shuffle album	アルバムをシャッフル
+Shuffle all songs	すべての曲をシャッフル
+Shuffle favourites	お気に入りをシャッフル
+Shuffle playlist	プレイリストをシャッフル
+Shuffle these songs	これらの曲をシャッフル
+Sing along now	さあ、一緒に歌おう
+Size on the server	サーバー上のサイズ
+Song info	曲の情報
+Songs on this computer	このコンピューター上の曲
+Songs you play will be ranked here.	再生した曲がここにランキングで表示されます。
+Vizamba draws its own title bar and window buttons instead of the system's. Takes effect at once.	システムのものではなく、Vizamba 独自のタイトルバーとウィンドウボタンを使います。すぐに反映されます。
+Vizamba lyrics	Vizamba の歌詞
+Source	ソース
+Stack above	上に重ねる
+Stack below	下に重ねる
+Star a song in the player bar, or in its menu, to add it here.	プレイヤーバーか曲のメニューでスターを付けると、ここに追加されます。
+Stays here	ここに残る
+Stereo	ステレオ
+Stop avoiding it	除外を解除
+Stop avoiding this album	このアルバムの除外を解除
+Stop avoiding this artist	このアーティストの除外を解除
+Stop avoiding this song	この曲の除外を解除
+Stop eating	飲み込みをやめる
+Stop keeping it offline	オフライン保存をやめる
+Surprise me	おまかせ
+Swap places in the stack	重ねた順序を入れ替える
+Swap with	入れ替え：
+Switch Karaoke on to use it.	使うにはカラオケをオンにしてください。
+Syncing…	同期中…
+TRY AGAIN	もう一度試す
+Tell me when search hides something	検索で何かが隠れたときに知らせる
+Text size	文字サイズ
+That album is not in the local library and there is no server.	そのアルバムはローカルライブラリになく、サーバーもありません。
+That playlist is not in the local library and there is no server.	そのプレイリストはローカルライブラリになく、サーバーもありません。
+The accent colour follows the cover of the song that is playing.	アクセントカラーが、再生中の曲のジャケットに合わせて変わります。
+The albums you play most will show up here.	よく再生するアルバムがここに表示されます。
+The bar cannot grow or shrink this way (it is pinned, or needs room for its controls)	バーはこの方向には拡大・縮小できません（固定されているか、操作ボタンのスペースが必要です）
+The bar needs room for its controls	バーには操作ボタンのスペースが必要です
+The bar or this widget is pinned in place	バーまたはこのウィジェットは位置が固定されています
+The biography cannot be empty.	紹介文を空にすることはできません。
+The desktop did not keep the window above the others.	デスクトップ環境がウィンドウを手前に保ちませんでした。
+The library has no songs yet.	ライブラリにはまだ曲がありません。
+The library has not loaded yet.	ライブラリはまだ読み込まれていません。
+The library is empty	ライブラリは空です
+The logo's plate and name take the accent colour.	ロゴの背景と名前がアクセントカラーになります。
+The password is kept in your system keyring (for example KDE Wallet), not in a file.	パスワードはファイルではなく、システムのキーリング（例：KDE Wallet）に保存されます。
+The picture is kept here and uploaded to your server.	画像はここに保存され、サーバーにもアップロードされます。
+The picture stays on this computer only.	画像はこのコンピューターにのみ保存されます。
+The server accepted the change but its favourites list does not show it.	サーバーは変更を受け付けましたが、お気に入りリストに反映されていません。
+The server changed while the library was being fetched.	ライブラリの取得中に、接続先のサーバーが変わりました。
+The server sent no songs, so the library was kept as it was.	サーバーから曲が送られてこなかったため、ライブラリはそのままにしました。
+The songs on your server have no genre information.	サーバー上の曲にはジャンル情報がありません。
+There are no favourites to play.	再生できるお気に入りがありません。
+There are no favourites to shuffle.	シャッフルできるお気に入りがありません。
+There is no biography for this artist yet.	このアーティストの紹介文はまだありません。
+There is no room for it. Make the window wider, or delete or narrow another widget first.	置く場所がありません。ウィンドウを広げるか、先にほかのウィジェットを削除するか狭めてください。
+There is nothing to shuffle.	シャッフルするものがありません。
+This address is not encrypted (http): use https if the server is not on your own network.	このアドレスは暗号化されていません（http）。サーバーが自分のネットワーク内にない場合は https を使ってください。
+This artist isn't in your library yet.	このアーティストはまだライブラリにありません。
+This playlist is empty.	このプレイリストは空です。
+This song has no lyrics.	この曲には歌詞がありません。
+This song's lyrics already have word times.	この曲の歌詞には、すでに単語ごとの時刻があります。
+This song's lyrics have no times.	この曲の歌詞には時刻がありません。
+Time	時間
+Title	タイトル
+Turning a switch off stops new lookups. Biographies, pictures and lyrics that are already saved stay on this computer.	スイッチをオフにすると、新しい問い合わせは行われません。すでに保存された紹介文、画像、歌詞はこのコンピューターに残ります。
+UNDO	元に戻す
+Unknown	不明
+Unpin	固定を解除
+Unpin position	位置の固定を解除
+Unstack	重ねを解除
+Unstack it first (right-click it), then move it.	先に重ねを解除（右クリック）してから移動してください。
+Unstack, after	重ねを解除（この後ろ）
+Unstack, before	重ねを解除（この前）
+Updates are not available on this system.	このシステムではアップデートを利用できません。
+Visualizer	ビジュアライザー
+Volume on. Click to mute, hold to boost	音量オン。クリックでミュート、長押しでブースト
+Waiting for the lyrics…	歌詞を待っています…
+Wayland does not let a program keep its own window on top. Use your desktop's own "keep above" (for example the window's right-click menu).	Wayland ではプログラムが自分のウィンドウを手前に保つことができません。デスクトップ標準の「常に手前に表示」（例：ウィンドウの右クリックメニュー）を使ってください。
+What is avoided is never suggested: it is left out of Home, of the shuffles and of Surprise me. You can still open and play it yourself.	除外したものは、おすすめに出ません。ホーム、シャッフル、「おまかせ」から外れます。自分で開いて再生することはできます。
+When you ask for a biography: sends the artist's name (and its MusicBrainz id) to MusicBrainz, Wikidata and Wikipedia, which gives the article in your language.	紹介文を求めたとき：アーティスト名（と MusicBrainz ID）を MusicBrainz、Wikidata、Wikipedia に送信し、あなたの言語の記事を取得します。
+When you ask for a biography: sends the artist's name to TheAudioDB for a picture, if the artist has none.	紹介文を求めたとき：アーティストに画像がない場合、アーティスト名を TheAudioDB に送信して画像を探します。
+You have the newest version.	最新バージョンです。
+Your picture was removed from this computer (a copy sent to the server stays there)	あなたの画像をこのコンピューターから削除しました（サーバーに送信済みのコピーはそのまま残ります）
+Your server has no biography for this artist.	サーバーにこのアーティストの紹介文がありません。
+duplicate song	重複曲
+its album	そのアルバム
+its artist	そのアーティスト
+that file is not a picture the program can read	そのファイルは、このプログラムが読み取れる画像ではありません
+the installer of the update failed	アップデートのインストーラーが失敗しました
+the playlist has changed meanwhile; open it again	その間にプレイリストが変更されました。もう一度開いてください
+the song	その曲
+the update could not be unpacked	アップデートを展開できませんでした
+the update has no file name	アップデートにファイル名がありません
+the update has no installer in it	アップデートにインストーラーが含まれていません
+this copy was not installed by Vizamba's installer or started from its AppImage, so it cannot replace itself: download the new version	このコピーは Vizamba のインストーラーでインストールされておらず、AppImage から起動されてもいないため、自分自身を置き換えられません。新しいバージョンをダウンロードしてください
+this song	この曲
+updates are not available on this system	このシステムではアップデートを利用できません
+your server	サーバー
+1 album	アルバム 1 枚
+1 artist	アーティスト 1 人
+1 duplicate song	重複曲 1 曲
+1 result	結果 1 件
+1 song	1 曲
+Add “{}” to a playlist	「{}」をプレイリストに追加
+Added the biography. {}	紹介文を追加しました。{}
+Added “{}” to the queue.	「{}」をキューに追加しました。
+Avoiding “{}”: it will not be suggested.	「{}」を除外しました。おすすめには出なくなります。
+Cache cleared: {} freed.	キャッシュを消去しました（{} を解放）。
+Cache folder: {}	キャッシュフォルダー：{}
+Choose a picture for “{}”. Without one, the playlist shows a cover made from its songs.	「{}」の画像を選択してください。選ばない場合、プレイリストには収録曲のジャケットから作った画像が表示されます。
+Could not change the application menu entry: {}	アプリケーションメニューへの登録を変更できませんでした：{}
+Could not change the favourite: {}	お気に入りを変更できませんでした：{}
+Could not check for updates: {}	アップデートを確認できませんでした：{}
+Could not get the biography: {}.{}	紹介文を取得できませんでした：{}。{}
+Could not keep the album offline: {}	アルバムをオフライン保存できませんでした：{}
+Could not open it: {}	開けませんでした：{}
+Could not open the album: {}	アルバムを開けませんでした：{}
+Could not open the playlist: {}	プレイリストを開けませんでした：{}
+Could not save the biography: {}	紹介文を保存できませんでした：{}
+Could not save the picture: {}	画像を保存できませんでした：{}
+Could not save the pin: {}	固定を保存できませんでした：{}
+Could not save the rating: {}	評価を保存できませんでした：{}
+Could not shuffle: {}	シャッフルできませんでした：{}
+Could not update: {}	更新できませんでした：{}
+Could not use that picture: {}	その画像は使えませんでした：{}
+Delete “{}”? The songs stay in your library; the playlist cannot be brought back.	「{}」を削除しますか？曲はライブラリに残りますが、プレイリストは元に戻せません。
+Deleted the profile “{}”. The sliders stay where they are.	プロファイル「{}」を削除しました。スライダーはそのままです。
+Download failed: {}	ダウンロードに失敗しました：{}
+Downloading Vizamba {}…	Vizamba {} をダウンロード中…
+Downloading for offline: {}/{}	オフライン用にダウンロード中：{}/{}
+Downloading version {}…	バージョン {} をダウンロード中…
+Installing Vizamba {}…	Vizamba {} をインストール中…
+Installing version {}…	バージョン {} をインストール中…
+Keeping {} offline…	{} をオフライン保存中…
+Keeping “{}” offline…	「{}」をオフライン保存中…
+Library error: {}	ライブラリのエラー：{}
+Library error: {}. Will try again in a few minutes.	ライブラリのエラー：{}。数分後にもう一度試します。
+Library synced: {}.	ライブラリを同期しました：{}。
+Library: {}  ·  last synced {}	ライブラリ：{}  ·  最終同期 {}
+No longer avoiding “{}”.	「{}」の除外を解除しました。
+No songs match “{}”.	「{}」に一致する曲はありません。
+Nothing avoided matches “{}”.	「{}」に一致する除外項目はありません。
+Nothing found for “{}”.	「{}」に該当するものは見つかりませんでした。
+Now playing failed: {}	再生中の送信に失敗しました：{}
+Playlist picture saved here; the server did not take it: {}	プレイリストの画像はここに保存しましたが、サーバーには受け付けられませんでした：{}
+REMOVE 1 DUPLICATE	重複 1 曲を削除
+REMOVE {} DUPLICATES	重複 {} 曲を削除
+Rating removed from “{}”.	「{}」の評価を削除しました。
+Remove from “{}”	「{}」から削除
+Removed from “{}”.	「{}」から削除しました。
+Removed {} from the queue.	キューから {} を削除しました。
+SHOW MORE ({} of {})	もっと見る（{} / {}）
+Saved the equalizer profile “{}”.	イコライザーのプロファイル「{}」を保存しました。
+Searching for “{}”…	「{}」を検索中…
+Vizamba {} is ready to install.	Vizamba {} をインストールする準備ができました。
+The library could not be synced, so your saved library is shown: {}	ライブラリを同期できなかったため、保存済みのライブラリを表示しています：{}
+The password could not be kept in the system keyring ({}). You will be asked for it again next time.	パスワードをシステムのキーリングに保存できませんでした（{}）。次回もう一度入力を求められます。
+The playlist “{}” is back.	プレイリスト「{}」を元に戻しました。
+The profile “{}” is back.	プロファイル「{}」を元に戻しました。
+The update could not be downloaded: {}	アップデートをダウンロードできませんでした：{}
+The update was not installed: {}	アップデートはインストールされませんでした：{}
+This is Vizamba {}	これは Vizamba {} です
+Version {} is available.	バージョン {} が利用できます。
+Version {} is available. This copy cannot update itself: download it from the releases page.	バージョン {} が利用できます。このコピーは自動で更新できません。リリースページからダウンロードしてください。
+Version {} is downloaded and checked.	バージョン {} をダウンロードし、検証しました。
+What is new in {}	{} の新機能
+could not keep the picture: {}	画像を保存できませんでした：{}
+not available. {}	利用できません。{}
+{} albums	アルバム {} 枚
+{} artists	アーティスト {} 人
+{} duplicate songs	重複曲 {} 曲
+{} results	結果 {} 件
+{} songs	{} 曲
+“{}” has no duplicates.	「{}」に重複はありません。
+“{}” is no longer kept offline.	「{}」はオフライン保存されなくなりました。
+“{}” is no longer pinned.	「{}」の固定を解除しました。
+“{}” is not on this computer, and it cannot be fetched now.	「{}」はこのコンピューターになく、今は取得できません。
+“{}” is pinned to the sidebar.	「{}」をサイドバーに固定しました。
+“{}” plays next.	「{}」を次に再生します。
+Show / hide Vizamba	Vizamba を表示 / 非表示
+Most played albums	よく再生するアルバム
+Most played songs	よく再生する曲
+Recently added	最近追加
+Navigation	ナビゲーション
+Page	ページ
+Player bar	プレイヤーバー
+just now	たった今
+Shuffle	シャッフル
+reviewed	確認済み
+not reviewed	未確認
+Local music	ローカル音楽
+Choose the folder with your music	音楽があるフォルダーを選択
+Found {} in this folder.	このフォルダーで見つかったもの：{}。
+I'LL ADD A SERVER LATER	サーバーはあとで追加
+Your own music files work without a server. Connect any time in Settings > Server.	自分の音楽ファイルは、サーバーがなくても使えます。いつでも［設定］>［サーバー］で接続できます。
+Play the music on this computer	このコンピューターの音楽を再生
+Choose the folder where your music files are. Everything in it is added here, and plays straight from the disk.	音楽ファイルがあるフォルダーを選択してください。中のものがすべてここに追加され、ディスクから直接再生されます。
+CHOOSE FOLDER	フォルダーを選択
+CHANGE FOLDER	フォルダーを変更
+SCAN AGAIN	再スキャン
+Looking for music in this folder…	このフォルダーの音楽を探しています…
+Downloaded	ダウンロード済み
+Songs you downloaded from your server. They play without it.	サーバーからダウンロードした曲です。サーバーなしで再生できます。
+On this computer	このコンピューター上
+More controls	その他の操作
+Showing the time left. Click to show the length	残り時間を表示中。クリックで長さを表示
+Showing the length. Click to show the time left	長さを表示中。クリックで残り時間を表示
+Lyrics search: {} of {} songs looked at	歌詞検索：{} / {} 曲を確認済み
+Lyrics search needs your server to look at the lyrics once.	歌詞検索には、サーバーで一度歌詞を確認する必要があります。
+Playing “{}” from {}.	「{}」を {} から再生中。
+Lyrics are still being gathered: {} of {} songs looked at so far.	歌詞を収集中です：これまでに {} / {} 曲を確認しました。
+There is no next song	次の曲はありません
+Scroll to change the volume	スクロールで音量を変更
+Gather lyrics for search	検索用に歌詞を収集
+Asks your own server for the lyrics of your songs, one at a time in the background, and keeps them on this computer so lyrics can be searched instantly.	バックグラウンドで1 曲ずつ、サーバーに曲の歌詞を問い合わせ、このコンピューターに保存して、歌詞をすぐに検索できるようにします。
+{} widened so the player bar keeps its controls.	プレイヤーバーの操作ボタンを残すため、「{}」を広げました。
+Go to the search	検索へ移動
+SHOW ALL ({} of {})	すべて表示（{} / {}）
+Albums by {}	{} のアルバム
+Songs by {}	{} の曲
+{} matches	{} 件一致
+COPY ERROR LOG	エラーログをコピー
+COPIED	コピーしました
+Sync the library to see your songs, albums and artists here.	ライブラリを同期すると、曲、アルバム、アーティストがここに表示されます。
+No genres	ジャンルなし
+Nothing is avoided	除外しているものはありません
+Colour and motion	色とモーション
+Size	サイズ
+This computer	このコンピューター
+Profile	プロフィール
+Online activity	オンラインアクティビティ
+Online activity needs a server	オンラインアクティビティにはサーバーが必要です
+Online activity is off	オンラインアクティビティはオフです
+Online activity is off.	オンラインアクティビティはオフです。
+Switch it on to share what you listen to and to see what the others on this server listen to.	オンにすると、聴いている曲を共有し、このサーバーのほかの人が聴いている曲を見られます。
+SWITCH ON	オンにする
+Could not ask the server	サーバーに問い合わせできませんでした
+Nobody else is listening	ほかに聴いている人はいません
+When someone on your server plays a song, you will see it here.	サーバーの誰かが曲を再生すると、ここに表示されます。
+Profile needs a server	プロフィールにはサーバーが必要です
+You	あなた
+Top artists	よく聴くアーティスト
+Tells your own server what you are playing now, so the other people on it can see it, and shows you what they play. Switch it off and nothing is sent or asked.	いま再生している曲を自分のサーバーに伝えて、同じサーバーのほかの人に見えるようにし、その人たちの再生中の曲を表示します。オフにすると、何も送信も問い合わせもしません。
+now	いま
+{} min ago	{} 分前
+{} h ago	{} 時間前
+{} d ago	{} 日前
+{} plays	{} 回再生
+1 liked song	お気に入りの曲 1 曲
+{} liked songs	お気に入りの曲 {} 曲
+1 playlist	プレイリスト 1 件
+{} playlists	プレイリスト {} 件
+Nothing played yet.	まだ再生した曲はありません。
+Play liked songs	お気に入りの曲を再生
+Shuffle liked songs	お気に入りの曲をシャッフル
+Online activity is on: click to switch it off	オンラインアクティビティはオンです：クリックでオフにします
+Online activity is off: click to switch it on	オンラインアクティビティはオフです：クリックでオンにします
+Most played artists	よく再生するアーティスト
+Most played genres	よく再生するジャンル
+Liked songs	お気に入りの曲
+Press the star on a song and it shows up here.	曲のスターを押すと、ここに表示されます。
+On this server	このサーバー
+Now playing	再生中
+Add to “{}”	「{}」に追加
+It is already in “{}”.	すでに「{}」に入っています。
+Added to “{}”.	「{}」に追加しました。
+“{}” is already pinned.	「{}」はすでに固定されています。
+This song has no album to pin.	この曲には固定できるアルバムがありません。
+Pin its album	アルバムを固定
+New playlist with this song	この曲で新規プレイリスト
+Open the playlist	プレイリストを開く
+“{}” could not be played, so it was skipped.	「{}」を再生できなかったため、スキップしました。
+“{}” could not be played. Nothing after it can be played now.	「{}」を再生できませんでした。これ以降の曲は今は再生できません。
+{} songs could not be played, so they were skipped.	{} 曲を再生できなかったため、スキップしました。
+{} songs could not be played. Nothing after them can be played now.	{} 曲を再生できませんでした。これ以降の曲は今は再生できません。
+Nothing after it can be played now.	これ以降の曲は今は再生できません。
+The sound device was disconnected. Vizamba goes on when one is available.	サウンドデバイスが切断されました。使えるデバイスが見つかり次第、Vizamba は再生を続けます。
+Playing on the sound device in use now.	現在使用中のサウンドデバイスで再生しています。
+The picture for this artist is too large to show.	このアーティストの画像は大きすぎて表示できません。
+The sound device was disconnected, so playback was paused.	サウンドデバイスが切断されたため、再生を一時停止しました。
+This song could not be played. Try it again	この曲を再生できませんでした。もう一度試してください
+GitHub allows only a few update checks an hour from one network. Try again in {} minutes.	GitHub では、同じネットワークからのアップデート確認は 1 時間に数回までです。{} 分後にもう一度お試しください。
+LRCLIB is made by one developer. You can support them:	LRCLIB は一人の開発者が作っています。応援できます：
+Activity service	アクティビティサービス
+Optional: the address of a Vizamba Activity service that runs next to your server and carries live presence. It sees your login's token (not your password) and what you play. Leave it empty to use the server only.	任意：サーバーの隣で動き、リアルタイムの再生状況を伝える Vizamba Activity サービスのアドレス。ログインのトークン（パスワードではありません）と再生中の曲が見えます。空のままにするとサーバーだけを使います。
+Connected to the activity service.	アクティビティサービスに接続しました。
+The activity service could not be used: {}	アクティビティサービスを使えませんでした：{}
+That address is not valid.	そのアドレスは無効です。
+Use https for the activity service unless it is on your own network.	自分のネットワーク内でない限り、アクティビティサービスには https を使ってください。
+FOLLOWING	フォロー中
+Blocked people	ブロックした人
+UNBLOCK	ブロック解除
+Blocked {}.	{} さんをブロックしました。
+Unblocked {}.	{} さんのブロックを解除しました。
+Block {}	{} さんをブロック
+Unblock {}	{} さんのブロックを解除
+Follow {}	{} さんをフォロー
+Stop following {}	{} さんのフォローを解除
+React to {}	{} さんにリアクション
+Like	いいね
+Fire	炎
+Sad	悲しい
+Laugh	笑う
+Set its address in Settings > Online.	アドレスは［設定］>［オンライン］で入力してください。
+Nobody you follow is listening	フォロー中の人は誰も聴いていません
+Follow people with the button on their row, or switch FOLLOWING off to see everyone.	各行のボタンでフォローするか、「フォロー中」をオフにして全員を表示します。
+your song	あなたの曲
+The activity service is switched off. Only your server is used.	アクティビティサービスはオフです。サーバーだけを使います。
+Using https. Checking the activity service…	https を使います。アクティビティサービスを確認中…
+Checking the activity service…	アクティビティサービスを確認中…
+Connected to the activity service. Nobody else is listening right now.	アクティビティサービスに接続しました。いま聴いている人はほかにいません。
+Connected to the activity service. {} listening right now.	アクティビティサービスに接続しました。いま {} 人が聴いています。
+Set the address of the activity service in Settings > Online to see profiles.	プロフィールを見るには、［設定］>［オンライン］でアクティビティサービスのアドレスを入力してください。
+Paused	一時停止中
+They share these numbers. Their liked songs and playlists stay private.	これらの数字は共有されています。お気に入りの曲とプレイリストは非公開です。
+This person shares no profile (or the activity service cannot be reached).	この人はプロフィールを共有していません（またはアクティビティサービスに接続できません）。
+Loading…	読み込み中…
+{} reacted with {} to “{}”.	{} さんが {} でリアクションしました：「{}」
+Cut all	すべて切り取り
+Copy all	すべてコピー
+Paste	貼り付け
+Select all	すべて選択
+Change your picture	画像を変更
+Remove your picture	画像を削除
+Choose your picture	画像を選択
+Your picture was saved. Everyone using the activity service sees it.	画像を保存しました。アクティビティサービスを使うすべての人に表示されます。
+Your picture was removed from the activity service.	画像をアクティビティサービスから削除しました。
+Set the address of the activity service in Settings > Online to change your picture.	画像を変更するには、［設定］>［オンライン］でアクティビティサービスのアドレスを入力してください。
+Today	今日
+ACCEPT	承諾
+DECLINE	辞退
+Notifications	通知
+Invite people you follow to listen together.	フォローしている人を招待して、一緒に聴きましょう。
+Invite someone you follow	フォローしている人を招待
+Invite to party	パーティーに招待
+Invite to the party	パーティーに招待
+Invite {} to your party	{} さんをパーティーに招待
+Invited {} to the party.	{} さんをパーティーに招待しました。
+Leave the party	パーティーを抜ける
+Make {} the DJ	{} さんを DJ にする
+Nobody to invite. Follow someone first.	招待できる人がいません。まず誰かをフォローしてください。
+Open {}'s profile	{} さんのプロフィールを開く
+Party	パーティー
+Remove {} from the party	{} さんをパーティーから外す
+The party has ended.	パーティーは終了しました。
+The party is full.	パーティーは満員です。
+You are the DJ now.	あなたが DJ になりました。
+You are the DJ: what you play, everyone hears.	あなたが DJ です。あなたが再生する曲は全員に聞こえます。
+{} (DJ)	{}（DJ）
+{} invited you to a party	{} さんがパーティーに招待しています
+{} invited you to a party.	{} さんがパーティーに招待しました。
+{} is the DJ now.	{} さんが DJ になりました。
+{} is the DJ: you hear what they play.	{} さんが DJ です。DJ が再生する曲が聞こえます。
+{} joined the party.	{} さんがパーティーに参加しました。
+{} left the party.	{} さんがパーティーを抜けました。
+Sent {} to {}.	{} を {} さんに送りました。
+More emojis	その他の絵文字
+You can't block yourself.	自分自身をブロックすることはできません。
+Suggestions need the activity service.	おすすめにはアクティビティサービスが必要です。
+Suggested “{}” to {}.	「{}」を {} さんにおすすめしました。
+{} suggests “{}”.	{} さんが「{}」をおすすめしています。
+Suggest to someone	誰かにおすすめ
+Suggest to	おすすめする相手
+Nobody else is in the party.	パーティーにほかの人はいません。
+Nobody to suggest it to. Follow someone first.	おすすめできる相手がいません。まず誰かをフォローしてください。
+PLAY	再生
+OPEN	開く
+It was not sent: {}	送信できませんでした：{}
+No emoji found.	絵文字が見つかりません。
+Search emoji	絵文字を検索
+Nothing new.	新しいものはありません。
+Faces	顔
+People and hands	人と手
+Hearts and signs	ハートと記号
+Animals and nature	動物と自然
+Food and drink	食べ物と飲み物
+Music and things	音楽と物
+EAT	飲み込む
+More	その他
+Eat the widget on the left	左のウィジェットを飲み込む
+Eat the widget on the right	右のウィジェットを飲み込む
+Shrink the bar toward the left, giving room back to the widget on the right	バーを左へ縮め、右のウィジェットに場所を返す
+Shrink the bar toward the right, giving room back to the widget on the left	バーを右へ縮め、左のウィジェットに場所を返す
+under {} and {}	{}と{}の下
+Open the party widget	パーティーウィジェットを開く
+Close the party widget	パーティーウィジェットを閉じる
+There is no room for the party widget. Make the window wider, or narrow another widget first.	パーティーウィジェットを置く場所がありません。ウィンドウを広げるか、先にほかのウィジェットを狭めてください。
+Play “{}”	「{}」を再生
+Open {}	{}を開く
+Add the {} widget	{}ウィジェットを追加
+Click to switch it on or off	クリックでオン／オフ
+Click to dismiss	クリックで閉じる
+Play from the matching line	一致した行から再生
+Jump to this line	この行へ移動
+These lyrics have no times	この歌詞には時刻がありません
+Seek: click or drag	シーク：クリックまたはドラッグ
+Hide the queue	キューを隠す
+Show the queue	キューを表示
+Move the queue to the right	キューを右へ移動
+Move the queue to the left	キューを左へ移動
+Clear all notifications	すべての通知を消去
+Open your profile	自分のプロフィールを開く
+Open your profile (right-click: leave the party)	自分のプロフィールを開く（右クリック：パーティーを抜ける）
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your system keyring, not in a file.	Navidrome、その他の OpenSubsonic サーバー、Jellyfin で使えます。パスワードはファイルではなく、システムのキーリングに保存されます。
+This folder cannot be read.	このフォルダーを読み込めません。
+1 genre	1 ジャンル
+{} genres	{} ジャンル
+Plays	再生回数
+You are already on this page.	すでにこのページを開いています。
+The shortcut is hidden. Switch it on again in Settings > Appearance.	ショートカットを非表示にしました。［設定］>［外観］で再びオンにできます。
+Shrink to the shortcut	ショートカットに縮小
+{} is already on screen	{} はすでに画面にあります
+Shortcut options	ショートカットのオプション
+Widget shortcut	ウィジェットのショートカット
+Popup size	ポップアップのサイズ
+Small	小
+Medium	中
+Large	大
+HIDE THE SHORTCUT	ショートカットを隠す
+Background	背景
+Default	デフォルト
+Accent	アクセント
+Hide while open	開いている間は隠す
+A button at the bottom right of the page that opens a widget (the equalizer, the lyrics...) in a popup.	ウィジェット（イコライザー、歌詞など）をポップアップで開く、ページ右下のボタンです。
+Close on page click	ページのクリックで閉じる
+QR CODE FOR YOUR PHONE	スマートフォン用 QR コード
+The password is not in the keyring, so there is nothing to put in a code. Press RECONNECT first.	パスワードがキーリングにないため、コードに入れる内容がありません。先に［再接続］を押してください。
+The code could not be made.	コードを作成できませんでした。
+Include the Activity service	アクティビティサービスを含める
+The code holds your password. Anyone who sees it can sign in to your server: close this window when you are done and do not share a picture of it.	コードにはパスワードが含まれます。見た人は誰でもサーバーにサインインできます。終わったらこのウィンドウを閉じ、画像を共有しないでください。
+SIGN IN WITH YOUR PHONE	スマートフォンでサインイン
+Sign in with your phone	スマートフォンでサインイン
+Waiting for your phone…	スマートフォンを待っています…
+The login goes through {} sealed with a key that is only in this code: the service cannot read it.	ログイン情報は {} を経由しますが、このコードだけにある鍵で暗号化されるため、サービス側では読めません。
+Your phone sent a login. Connect with it?	スマートフォンからログイン情報が届きました。これで接続しますか？
+{} as {}	{}（ユーザー：{}）
+Activity service: {}	アクティビティサービス：{}
+What the phone sent could not be opened. Try again.	スマートフォンから届いた内容を開けませんでした。もう一度お試しください。
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	アクティビティサービスが古いため、ログイン情報を受け渡しできません。バージョン 0.3.1 以降が必要です。
+The phone did not answer in five minutes. Close this window and try again.	5 分以内にスマートフォンから応答がありませんでした。このウィンドウを閉じて、もう一度お試しください。
+CLOSE	閉じる
+Pause between songs	曲間の休止
+Silence after a song ends by itself, before the next one starts; up to 5 minutes, 0 is off. Play or Next skips it.	曲が最後まで再生されてから次の曲が始まるまでの無音時間です。最長 5 分、0 でオフ。［再生］または［次へ］でスキップできます。
+Fade out and in	フェードアウトとフェードイン
+Overlap	オーバーラップ
+The end of a song plays over the start of the next. Choosing it turns fading off.	曲の終わりを次の曲の始まりに重ねて再生します。選ぶとフェードはオフになります。
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	休止があると曲を重ねられません。使うには休止を 0 にしてください。
+Next song in {}	次の曲まで {}
+Click to type the volume	クリックして音量を入力
+Paused · next song in {}	一時停止中 · 次の曲まで {}
+Repeats in {}	リピートまで {}
+Paused · repeats in {}	一時停止中 · リピートまで {}
+Sign in with a code	コードでサインイン
+Set up your phone	スマートフォンを設定
+Shows a code your phone scans: the address, user name and password are typed in for it.	スマートフォンで読み取るコードを表示します。アドレス、ユーザー名、パスワードが自動で入力されます。
+Connect to a server first.	先にサーバーに接続してください。
+Shows a code your phone scans to send its login here; nothing is typed on this computer.	スマートフォンで読み取るとログイン情報がここに送られるコードを表示します。このコンピューターでの入力は不要です。
+Press “Sign in a computer” and point the camera at this code.	［コンピューターでサインイン］を押し、カメラをこのコードに向けてください。
+Open Vizamba on your phone.	スマートフォンで Vizamba を開いてください。
+On its first screen press “Scan a code from your computer” and point the camera here.	最初の画面で［コンピューターのコードを読み取る］を押し、カメラをここに向けてください。
+The login is typed in for you: press Connect on the phone.	ログイン情報は自動で入力されます。スマートフォンで［接続］を押してください。
+Computer	コンピューター
+Phone	スマートフォン
+Your other device	別のデバイス
+Nothing is playing here.	ここでは何も再生していません。
+Music files on this computer cannot move to another device.	このコンピューターの音楽ファイルは、別のデバイスに移せません。
+{} sent its music here.	{} から音楽が届きました。
+{} is not there any more.	{} は見つからなくなりました。
+Could not reach your other device: {}	別のデバイスに接続できませんでした：{}
+Asked {} for its music.	{} に音楽をリクエストしました。
+Play on another device	別のデバイスで再生
+Play “{}” on	「{}」を再生するデバイス
+The Activity service needs version 0.4.0 or newer for this.	これにはアクティビティサービスのバージョン 0.4.0 以降が必要です。
+No other device is here. Open Vizamba on your phone, signed in as you.	ほかのデバイスはありません。スマートフォンで、同じアカウントで Vizamba を開いてください。
+Paused: {}	一時停止中：{}
+PLAY THERE	そちらで再生
+PLAY HERE	ここで再生
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	コンピューターとスマートフォンの間で音楽を移します。オンラインアクティビティがオフでも、このデバイスの名前と再生中の曲をアクティビティサービスに送ります。見えるのは自分のアカウントだけです。
+Show this device to my other devices	このデバイスを自分のほかのデバイスに表示
+Name of this device	このデバイスの名前
+What your other devices call it.	ほかのデバイスに表示される名前です。
+Play on…	再生先を選ぶ…
+Your devices	自分のデバイス
+Nothing came from {}.	{} から何も届きませんでした。
+Sent your music to {}.	音楽を {} に送りました。
+If it does not start, open Vizamba there.	再生が始まらない場合は、そちらで Vizamba を開いてください。
+{} songs stayed here (music files, or over 200).	{} 曲はここに残りました（音楽ファイル、または 200 曲を超えた分）。
+Looking for your devices…	デバイスを探しています…
+Needs a server and the Activity service: set its address in Settings > Online.	サーバーとアクティビティサービスが必要です。アドレスを［設定］>［オンライン］で設定してください。
+On your phone open Vizamba: Profile, the gear, Sign in with a code.	スマートフォンで Vizamba を開き、プロフィール、歯車、［コードでサインイン］の順に進みます。
+Press Send on the phone, then Connect here.	スマートフォンで［送信］を押し、次にここで［接続］を押します。
+Puts {} in the code too.	{} もコードに含めます。
+Sent “{}” to {}.	「{}」を {} に送りました。
+This replaces {} as {} on this computer.	このコンピューターの {}（ユーザー：{}）が置き換えられます。
+Song menu	曲のメニュー
+Put away until the window is wider: {}	ウィンドウが広くなるまで片付けました：{}
+Player bar animation	プレイヤーバーのアニメーション
+How the colour behind the player bar moves.	プレイヤーバーの背後の色の動き方です。
+Aurora	オーロラ
+Orbit	軌道
+Waves	波
+Breathe	呼吸
+Accent, moving colour and the player bar	アクセント、動く色、プレイヤーバー
+Activity	アクティビティ
+Automatic actions	自動操作
+Biographies, pictures and lyrics from the internet	インターネットから取得する紹介文、画像、歌詞
+Colour behind the player bar, the full-screen lyrics and the small window.	プレイヤーバー、全画面の歌詞、小さいウィンドウの背後の色です。
+Connection	接続
+Defaults restored.	初期設定に戻しました。
+Folder	フォルダー
+Glow strength	光の強さ
+How big everything is drawn	全体の表示サイズ
+How often Vizamba fetches new songs, albums and artists from your server. An empty library is always filled when you start Vizamba.	サーバーから新しい曲、アルバム、アーティストを取得する頻度です。ライブラリが空のときは、Vizamba の起動時に必ず取得します。
+How strong the player bar's colour is.	プレイヤーバーの色の強さです。
+Information lookups	情報の検索
+Library sync	ライブラリの同期
+Loudness levelling	音量の均一化
+Move music between your own devices	自分のデバイス間で音楽を移す
+Moving colour	動く色
+Animations	アニメーション
+Things move to their new place instead of jumping.	要素が一瞬で飛ばず、新しい位置へなめらかに動きます。
+Pointer light	ポインターの光
+The edges of buttons light up near the pointer.	ポインターの近くにあるボタンの縁が光ります。
+Pets	ペット
+Show a pet	ペットを表示
+A cat or a dog follows your pointer.	猫か犬がポインターについてきます。
+Which pet	ペットの種類
+Cats	猫
+Dogs	犬
+Ginger cat	茶トラ猫
+Black cat	黒猫
+Brown and cream cat	茶色とクリーム色の猫
+Grey and pink cat	グレーとピンクの猫
+White cat	白猫
+Silver tabby cat	銀色のトラ猫
+Golden retriever	ゴールデン・レトリバー
+Akita	秋田犬
+Great Dane	グレート・デーン
+Schnauzer	シュナウザー
+Saint Bernard	セント・バーナード
+Siberian husky	シベリアン・ハスキー
+Speed	速さ
+Slow	遅い
+Normal	標準
+Fast	速い
+Distance from the pointer	ポインターとの距離
+Near	近い
+Far	遠い
+Switch Show a pet on to choose.	選ぶには［ペットを表示］をオンにしてください。
+Music files on this computer	このコンピューターの音楽ファイル
+Music sources	音楽ソース
+Next release	次のリリース
+No folder is chosen.	フォルダーが選ばれていません。
+Offline files	オフラインファイル
+Pass a login between your computer and phone	コンピューターとスマートフォンの間でログイン情報を受け渡す
+Pause when the output goes away	出力先がなくなったら一時停止
+Pauses, fades and overlaps between songs	曲間の休止、フェード、オーバーラップ
+Player bar glow	プレイヤーバーの光
+Previous versions	以前のバージョン
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain：曲ごとの音量差を、トラック単位またはアルバム単位でそろえます。
+Restore defaults	初期設定に戻す
+Sound quality	音質
+Storage	ストレージ
+Switch Moving colour on to choose one.	選ぶには［動く色］をオンにしてください。
+Switch Player bar glow on to choose one.	選ぶには［プレイヤーバーの光］をオンにしてください。
+Switch Player bar glow on to set it.	設定するには［プレイヤーバーの光］をオンにしてください。
+The colour behind covers, headers and the player bar keeps moving.	ジャケット、ヘッダー、プレイヤーバーの背後の色が動き続けます。
+The language of every word	表示されるすべての文字の言語
+The room songs may take on this computer	曲がこのコンピューターで使える容量
+Transitions	曲のつなぎ方
+Unplugging the headphones, or losing the sound device, pauses the music. Off: it goes on through the device in use then.	ヘッドホンを抜くか音声デバイスが失われると、音楽を一時停止します。オフのときは、そのとき使われるデバイスで再生を続けます。
+What Vizamba does by itself	Vizamba が自動で行うこと
+What is kept to play without the server	サーバーなしで再生するために保存した内容
+What others see, and the Activity service	ほかの人に見える内容と、アクティビティサービス
+When your library is fetched from the server	サーバーからライブラリを取得するタイミング
+Your server, user name and password	サーバー、ユーザー名、パスワード
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	ヘッドセット、車、ほかのプログラムからの「停止」を無視します。一時停止は通常どおり働きます。
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	曲の終わりがフェードアウトし、次の曲がフェードインします。選ぶとオーバーラップとスマートフェードはオフになります。
+By album	アルバム単位
+By track	トラック単位
+Converted format	変換後の形式
+Custom	カスタム
+Custom bit rate	カスタムビットレート
+Ignore remote stop	外部からの停止を無視
+Keep Repeat One	1 曲リピートを維持
+Levelling preamp	均一化のプリアンプ
+Longest smart fade	スマートフェードの最長時間
+Loudness levelling and streaming quality	音量の均一化とストリーミング品質
+Makes levelled songs louder or quieter.	音量をそろえた曲を、大きくまたは小さくします。
+Next and Previous while paused stay paused.	一時停止中に［次へ］や［前へ］を押しても、一時停止のままにします。
+Off	オフ
+On	オン
+Original (no limit)	オリジナル（制限なし）
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	曲の終わりと次の曲の始まりの音量に合わせて、重ね方を毎回選びます。曲の測定が済むまでは［オーバーラップ］が使われ、つながったアルバムはそのまま再生します。
+Remember it	記憶する
+Repeat One after closing	閉じた後の 1 曲リピート
+Repeat all	すべてリピート
+Skipping keeps the pause	スキップしても一時停止のまま
+Skipping with Repeat One	1 曲リピート中のスキップ
+Smart fade	スマートフェード
+Stop after this song	この曲の後で停止
+Streaming quality	ストリーミング品質
+Switch Smart fade on to set it.	設定するには［スマートフェード］をオンにしてください。
+The format the server converts to when a limit applies.	制限があるときにサーバーが変換する形式です。
+The highest bit rate asked of the server. Original sends your files as they are.	サーバーに求める最大ビットレートです。［オリジナル］はファイルをそのまま送ります。
+Turn it off	オフにする
+What Next or Previous does to Repeat One.	［次へ］や［前へ］を押したときの 1 曲リピートの扱いです。
+Whether it is still on the next time Vizamba starts.	次に Vizamba を起動したときもオンのままにするかどうかです。
+Outputs	出力先
+Own settings for headphones, speakers and other outputs	ヘッドホン、スピーカーなど出力先ごとの設定
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	個別の設定がない出力先では、［曲のつなぎ方］と［音質］のページの設定とイコライザーを使います。
+Looking for your outputs…	出力先を探しています…
+Own settings	個別の設定
+Uses the default settings	デフォルトの設定を使用
+In use	使用中
+Use the default settings	デフォルトの設定を使う
+Off: this output has its own transitions, levelling and equalizer.	オフのときは、この出力先だけのつなぎ方、音量の均一化、イコライザーを使います。
+Equalizer bands	イコライザーのバンド
+Gives this output the bands the equalizer shows now.	イコライザーに今表示されているバンドを、この出力先に設定します。
+USE THE CURRENT ONES	現在のバンドを使う
+Advanced	詳細
+All offline files	すべてのオフラインファイル
+All settings are back to their defaults.	すべての設定を初期設定に戻しました。
+Artist details	アーティストの詳細
+CANCEL WAITING	待機中を取り消す
+CLEAR	消去
+Choose where songs are kept	曲の保存場所を選ぶ
+Clean-up	整理
+Covers on this computer	このコンピューターのジャケット
+Detailed logging	詳細なログ
+Diagnostics	診断
+Download queue	ダウンロード待ち
+Downloads	ダウンロード
+Downloads at once	同時ダウンロード数
+Draws a line around every box.	すべてのボックスを線で囲みます。
+Esc cancels.	Esc で取り消します。
+Esc keeps the folder as it is.	Esc でフォルダーをそのままにします。
+Fetched as soon as you open an album or playlist, so it starts at once.	アルバムやプレイリストを開くとすぐに取得し、待たずに再生できるようにします。
+Files nothing refers to: {}	どこからも使われていないファイル：{}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline and the queue are never removed.	再生し終えた曲で、また再生するかもしれないものです。最後の再生が古い曲から削除します。オフライン保存した曲とキューは削除しません。
+First song of a list you open	開いたリストの最初の曲
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	オフライン保存した曲の品質で、ストリーミング品質とは別です。変更すると取得し直します。
+Free the room taken by pictures and details	画像や詳細が使っている容量を空ける
+Full-size covers	元のサイズのジャケット
+GO ON	再開
+How many of the coming songs are fetched while one plays.	再生中に、先の曲を何曲取得しておくかです。
+Image cache	画像キャッシュ
+Images	画像
+Keep chosen playlists	選んだプレイリストを保存
+Keep covers on this computer	ジャケットをこのコンピューターに保存
+Keep favourites offline	お気に入りをオフライン保存
+Keep newest albums	最新のアルバムを保存
+Keep songs in {}? Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	曲を {} に保存しますか？ダウンロード済みのすべてを移すか、オフライン保存した曲だけを移せます（残りは必要なときに取得し直します）。
+Kept by rule	ルールによる保存
+Kept by you {} · by rules {} · recently played {} · covers {}	自分で保存 {} · ルール {} · 最近再生 {} · ジャケット {}
+Layout outlines	レイアウトの枠線
+Loading ahead	先読み
+Logs and figures for finding problems	問題を調べるためのログと数値
+MOVE EVERYTHING	すべて移す
+Most space for automatic files	自動ファイルの最大容量
+Moving the songs…	曲を移しています…
+Never	しない
+New favourites are downloaded.	新しいお気に入りをダウンロードします。
+Next songs	次の曲
+No limit	制限なし
+ONLY KEPT SONGS	保存した曲だけ
+Off: covers are fetched again after Vizamba has been closed.	オフのときは、Vizamba を閉じるとジャケットを取得し直します。
+Only recently played songs; what you keep offline stays.	最近再生した曲だけです。オフライン保存したものは残ります。
+PAUSE ALL	すべて一時停止
+Playback figures	再生の数値
+Put every setting back to its default?	すべての設定を初期設定に戻しますか？
+Quality of kept songs and how many download at once	保存する曲の品質と同時ダウンロード数
+Quality of saved files	保存ファイルの品質
+REMOVE ALL	すべて削除
+RETRY FAILED	失敗分を再試行
+Recently played songs	最近再生した曲
+Remove every offline file ({})? This cannot be undone.	オフラインファイル（{}）をすべて削除しますか？この操作は取り消せません。
+Remove files not played for	再生していないファイルを削除するまでの期間
+Reset	リセット
+Reset all settings	すべての設定をリセット
+SAVE THE LOG	ログを保存
+Save the log	ログを保存
+Saves a file without passwords, tokens or addresses. Nothing is sent.	パスワード、トークン、アドレスを含まないファイルを保存します。何も送信しません。
+Share a log	ログを共有
+Sharper covers that take more room and data.	より鮮明なジャケットです。容量と通信量が増えます。
+Shows the engine's figures in a corner.	再生エンジンの数値を隅に表示します。
+Song details from the internet	インターネットから取得した曲の詳細
+Space for playback	再生用の容量
+Space for recently played	最近再生した曲の容量
+Space used	使用中の容量
+Start over with the defaults	初期設定からやり直す
+The albums added to your server last.	サーバーに最近追加されたアルバムです。
+The log could not be saved.	ログを保存できませんでした。
+The log is saved. Send it to the developer if you want to; nothing was sent.	ログを保存しました。必要なら開発者に送ってください。まだ何も送信していません。
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	再生中の曲と先読みした曲です。いっぱいになると先読みを止めます。
+The songs are in their new place.	曲を新しい場所に移しました。
+The songs could not be moved; the folder is unchanged.	曲を移せませんでした。フォルダーは変わっていません。
+USE THE USUAL ONE	標準の場所を使う
+Unused files	使われていないファイル
+Unused images	使われていない画像
+What is fetched before it is needed	必要になる前に取得するもの
+Where songs are kept	曲の保存場所
+Writes much more to the log, to find a problem.	問題を見つけるため、ログに多くの内容を書き込みます。
+{} downloading, {} waiting, {} failed	ダウンロード中 {}、待機中 {}、失敗 {}
+{} freed.	{} を空けました。
+{} months	{} か月
+{} on this computer	このコンピューターに {}
+{} that cannot be brought back without downloading again.	{}。元に戻すにはもう一度ダウンロードが必要です。
+No setting matches “{}”.	「{}」に一致する設定はありません。
+Not applied yet	まだ適用していません
+Not connected	未接続
+Reset to default	デフォルトに戻す
+Search settings	設定を検索
+available offline	オフラインで再生可能
+Downloading: {} of {}	ダウンロード中：{} / {}
+Increase	増やす
+Decrease	減らす
+Example song	サンプル曲
+Example artist	サンプルアーティスト
+DISCARD	破棄
+Playlist picture saved and sent to the server. Your phone shows it after its next library sync.	プレイリストの画像を保存し、サーバーに送りました。スマートフォンには、次のライブラリ同期の後に表示されます。
+Your picture was removed from this computer and from your server.	自分の画像をこのコンピューターとサーバーから削除しました。
+Removed here; the server kept its copy: {}	ここからは削除しました。サーバーにはコピーが残っています：{}
+Themes	テーマ
+Colours, fonts and your own themes	色、フォント、自分のテーマ
+Elegant	エレガント
+Playful	プレイフル
+Minimalist	ミニマリスト
+Brutalist	ブルータリスト
+My theme	マイテーマ
+Brightness	明るさ
+Dark	ダーク
+Light	ライト
+Your own theme is as bright as the background you pick.	自分のテーマの明るさは、選んだ背景で決まります。
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	［ジャケットからアクセントカラーを取得］（外観 > 色とモーション）がオンのときは曲に合わせて変わり、オフのときはテーマのアクセントカラーになります。
+Text	文字
+Corners	角
+Sharp	直角
+Soft	ソフト
+Round	丸
+Thick borders	太い枠線
+The text would be too hard to read on this background.	この背景では文字が読みにくくなります。
+The accent would hardly show on this background.	この背景ではアクセントがほとんど見えません。
+Removed those lyrics from this song.	この曲からその歌詞を外しました。
+Lyrics are allowed on this song again.	この曲で再び歌詞を使えるようにしました。
+Could not remove the lyrics: {}	歌詞を外せませんでした：{}
+Could not bring the lyrics back: {}	歌詞を元に戻せませんでした：{}
+Lyrics from LRCLIB. If they belong to another song, take them off this one.	LRCLIB の歌詞です。別の曲の歌詞なら、この曲から外してください。
+Lyrics from your server. Taking them off hides them on this computer; the server keeps them.	サーバーの歌詞です。外すとこのコンピューターでは非表示になりますが、サーバーには残ります。
+You took the lyrics off this song.	この曲の歌詞を外しました。
+You took the lyrics off this song. Song info brings them back.	この曲の歌詞を外しました。［曲の情報］から元に戻せます。
+REMOVE THESE LYRICS	この歌詞を外す
+BRING LYRICS BACK	歌詞を元に戻す
+Apply or discard your changes before leaving this page.	このページを離れる前に、変更を適用するか破棄してください。
+Change it or discard it before leaving this page.	このページを離れる前に、変更するか破棄してください。
+The DJ controls the music	音楽は DJ が操作しています
+The DJ controls the music. Leave the party to play your own.	音楽は DJ が操作しています。自分の音楽を再生するには、パーティーを抜けてください。
+Followers	フォロワー
+Following	フォロー中
+Nobody follows you yet.	まだ誰にもフォローされていません。
+You follow nobody yet.	まだ誰もフォローしていません。
+Nobody yet.	まだ誰もいません。
+Set the address of the activity service in Settings > Online.	アクティビティサービスのアドレスを［設定］>［オンライン］で設定してください。
+The activity service has to be version 0.5.0 or newer to list another person's followers.	ほかの人のフォロワーを一覧にするには、アクティビティサービスのバージョン 0.5.0 以降が必要です。
+1 artist has no biography saved here. Get it from your server?	1 人のアーティストの紹介文が保存されていません。サーバーから取得しますか？
+{} artists have no biography saved here. Get them from your server?	{} 人のアーティストの紹介文が保存されていません。サーバーから取得しますか？
+Also save your server's lyrics for all songs	サーバーにある全曲の歌詞も保存する
+Artists still empty: {}.	まだ情報のないアーティスト：{}。
+Songs without timed lyrics: {}.	同期歌詞のない曲：{}。
+Ask Wikipedia and TheAudioDB	Wikipedia と TheAudioDB に問い合わせる
+Sends artists' names and switches these lookups on.	アーティスト名を送り、これらの検索をオンにします。
+Ask LRCLIB	LRCLIB に問い合わせる
+Sends titles and artists and switches this lookup on.	曲名とアーティスト名を送り、この検索をオンにします。
+Don't ask again	今後は確認しない
+Settings > Online > Information lookups changes this.	［設定］>［オンライン］>［情報の検索］で変更できます。
+Ask	確認する
+Always	常に行う
+Filling in	情報を補完中
+Fill artists from your server	サーバーからアーティスト情報を補完
+Then from the internet	続けてインターネットから
+Save lyrics for all songs ahead	全曲の歌詞をあらかじめ保存
+{} of {}	{} / {}
+Stop	停止
+Empty artists	情報のないアーティスト
+Artists missing a biography or a picture: {}	紹介文または画像のないアーティスト：{}
+Get now	今すぐ取得
+Filling in stopped: the other side could not be reached. It goes on at the next start.	補完を中断しました。相手に接続できませんでした。次回の起動時に続けます。
+Finished filling in what was missing.	足りない情報の補完が終わりました。
+After a sync, for artists with nothing saved here.	同期の後、何も保存されていないアーティストが対象です。
+For what the server leaves empty, from the lookups that are switched on.	サーバーにない情報を、オンになっている検索で補います。
+Your server's lyrics are saved on this computer, so they show at once. LRCLIB is asked as chosen above.	サーバーの歌詞をこのコンピューターに保存するので、すぐに表示されます。LRCLIB には上の選択に従って問い合わせます。
+GET	取得
+NOT NOW	今はしない
+STOP	停止
+GET NOW	今すぐ取得
+Filling now	補完しています
+Nothing is missing.	足りないものはありません。
+Disconnect	切断
+Disconnect from {}?	{} から切断しますか？
+Esc keeps you in your party. The invitation waits in the Party widget.	Esc を押すと今のパーティーに残ります。招待はパーティーウィジェットに残ります。
+JOIN	参加
+Keep playing	再生を続ける
+Keep songs kept offline	オフライン保存した曲を残す
+LEAVE AND JOIN	抜けて参加
+Leave the party you are in to join {}'s?	今のパーティーを抜けて、{} さんのパーティーに参加しますか？
+Library synced, but “{}” isn't on your server.	ライブラリを同期しましたが、「{}」はサーバーにありません。
+Library synced. “{}” is in it now.	ライブラリを同期しました。「{}」が追加されました。
+Music from this server stops, and its songs leave the queue.	このサーバーの音楽は止まり、その曲はキューから消えます。
+STAY	残る
+Syncing your library…	ライブラリを同期しています…
+Syncing your library… {}	ライブラリを同期しています… {}
+The library can't be synced without a server.	サーバーがないとライブラリを同期できません。
+The library could not be synced: {}	ライブラリを同期できませんでした：{}
+The sound moved to another output, so playback was paused.	音声が別の出力先に切り替わったため、一時停止しました。
+The sound moves to another output that is there: you chose it, the system's default changed, or a new device took over.	音声が別の出力先に切り替わったときの動作です。自分で選んだとき、システムの既定が変わったとき、新しいデバイスに切り替わったときが当てはまります。
+They stay on this computer for when you connect again. Off: they are deleted.	次に接続するときのために、このコンピューターに残します。オフのときは削除します。
+This computer's copy of the library is removed.	このコンピューターにあるライブラリのコピーを削除します。
+When the output device changes	出力デバイスが変わったとき
+You leave the party.	パーティーから抜けます。
+Your saved password is deleted from the keyring.	保存したパスワードをキーリングから削除します。
+{} suggests “{}”, but it isn't on your server.	{} さんが「{}」をおすすめしていますが、サーバーにありません。
+“{}” isn't on your server.	「{}」はサーバーにありません。
+That invitation is no longer open.	この招待は無効になりました。
+Add from your library	ライブラリから追加
+Add to the end of the queue	キューの最後に追加
+Everyone	全員
+Like everyone	全員と同じ
+Nothing	なし
+Open the Party widget	パーティーウィジェットを開く
+Party · {} listening · DJ: {}	パーティー · {} 人が聴取中 · DJ：{}
+Suggest only	おすすめのみ
+Suggested · {}	おすすめ · {}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	おすすめされた曲は、採用するか断るまでキューで待ちます。追加された曲はそのまま最後に入ります。
+Take it back	取り下げる
+The DJ isn't taking songs from the party now.	DJ は今、パーティーからの曲を受け付けていません。
+Took back “{}”.	「{}」を取り下げました。
+Turn it down	断る
+Waiting for the DJ	DJ の返事待ち
+Who may add	追加できる人
+Who may add to your queue	自分のキューに追加できる人
+You have {} open suggestions. Wait for the DJ, or take one back in the queue.	返事待ちのおすすめが {} 件あります。DJ を待つか、キューで 1 件取り下げてください。
+You're the DJ · {} listening	あなたが DJ です · {} 人が聴取中
+Your suggestions · {} of {}	あなたのおすすめ · {} / {}
+{} added “{}” to the queue.	{} さんが「{}」をキューに追加しました。
+{} and {} others	{} さんとほか {} 人
+Add to the DJ's queue	DJ のキューに追加
+Suggest to the DJ	DJ におすすめ
+{}'s queue	{} さんのキュー
+Cleared {} suggestions.	おすすめを {} 件消去しました。
+Paused here · Play rejoins {}	ここで一時停止中 · 再生すると {} さんに合流します
+SHOW ALL ({})	すべて表示（{}）
+That song couldn't be added. It stays in the list.	この曲を追加できませんでした。リストに残っています。
+The party is over. Your own queue is back.	パーティーが終わりました。自分のキューに戻りました。
+{} and 1 other	{} さんとほか 1 人
+{} isn't taking songs from you now.	{} さんは今、あなたからの曲を受け付けていません。
+{} lets you add songs to the queue now.	{} さんのキューに曲を追加できるようになりました。
+{} lets you suggest songs now.	{} さんに曲をおすすめできるようになりました。
+{} turned down “{}”.	{} さんが「{}」を断りました。
+Leave the party? {} becomes the DJ.	パーティーを抜けますか？{} さんが DJ になります。
+LEAVE	抜ける
+Esc keeps you in the party.	Esc を押すとパーティーに残ります。
+A new body font takes over when Vizamba starts again; titles change at once.	新しい本文フォントは Vizamba の次回起動時から使われます。タイトルはすぐに変わります。
+A new theme of your own, starting from the one shown	表示中のテーマをもとに、自分のテーマを新しく作ります
+A notice on a floating surface	浮いた面の上の通知
+Body font	本文フォント
+Borders	枠線
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	内蔵テーマのフォントと色は変えられません。変えるには［新しいテーマ］を押してください。表示中のテーマのコピーから始まります。
+Close the picker	カラーピッカーを閉じる
+Colours	色
+Delete this theme	このテーマを削除
+Deleted the theme “{}”.	テーマ「{}」を削除しました。
+Effects	効果
+Everything else: lists, buttons, settings.	それ以外のすべて：リスト、ボタン、設定。
+Faint text	薄い文字
+Floating surfaces	浮いた面
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	フォント：Inter、Fraunces、Baloo 2、Space Grotesk、IBM Plex Sans。すべて無料で使えます（SIL Open Font License）。
+Frames and outlines twice as thick, as Brutalist has them.	枠と輪郭を 2 倍の太さにします（ブルータリストと同じ）。
+Gradients	グラデーション
+How strongly they glow and whether they move is in Appearance > Colour and motion.	光の強さと動きは［外観］>［色とモーション］で設定できます。
+Midnight Radio	ミッドナイトラジオ
+Name of the theme	テーマの名前
+New theme	新しいテーマ
+Page names and the names of albums, artists and playlists.	ページ名と、アルバム、アーティスト、プレイリストの名前。
+Panels	パネル
+Pick a colour	色を選ぶ
+Readable: at least {} : 1 is needed here.	読みやすい：ここでは {} : 1 以上が必要です。
+Shape	形
+Supporting text	補助の文字
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	ページヘッダーの背後の光と、プレイヤーバーを流れる色です。オフのときは、単色の面と、バーの控えめな色だけになります。
+Theme {}	テーマ {}
+Title font	タイトルのフォント
+Too faint: at least {} : 1 is needed here.	薄すぎます：ここでは {} : 1 以上が必要です。
+Type	書体
+Use {}	{} を使う
+Worked out from them	上の色から自動で決まる色
+Your theme	自分のテーマ
+PRIMARY	メイン
+SECONDARY	サブ
+QUIET	控えめ
+Apply or discard the changes to “{}” first.	先に「{}」の変更を適用するか破棄してください。
+Added “{}”. Press APPLY to use it.	「{}」を追加しました。使うには［適用］を押してください。
+Ocean	オーシャン
+Forest	フォレスト
+Sunset	サンセット
+Neon	ネオン
+Rounded	丸みあり
+Soft corners	やわらかい角
+Serif titles	セリフ体のタイトル
+Yours	自作
+No theme has that yet.	当てはまるテーマはまだありません。
+All	すべて
+Your picture	自分の画像
+Needs a server and the Activity service.	サーバーとアクティビティサービスが必要です。
+The sign-in goes through your Activity service. Type its address; your phone has to use the same one.	サインインはアクティビティサービスを経由します。アドレスを入力してください。スマートフォンでも同じサービスを使う必要があります。
+SHOW CODE	コードを表示
+CHANGE ADDRESS	アドレスを変更
+Set the activity service's address in Settings first.	先に［設定］でアクティビティサービスのアドレスを設定してください。
+The Activity service could not be used: {}	アクティビティサービスを使えませんでした：{}
+Choose the folder with your music to see your songs, albums and artists here.	音楽のフォルダーを選ぶと、曲、アルバム、アーティストがここに表示されます。
+Could not save the playlist.	プレイリストを保存できませんでした。
+Its files are no longer in your music folder.	ファイルが音楽フォルダーにありません。
+The server cannot hold files from this device.	このデバイスのファイルはサーバーに置けません。
+Only songs in your library can go into a playlist.	プレイリストに入れられるのは、ライブラリにある曲だけです。
+Created “{}”.	「{}」を作成しました。
+Removed {} from “{}”.	{} を「{}」から削除しました。
+The DJ is playing a file only they have	DJ は自分だけが持っているファイルを再生しています
+LOCAL	ローカル
+CHOOSE MUSIC FOLDER	音楽フォルダーを選ぶ
+INCLUDE	含める
+KEEP SEPARATE	分けておく
+Include these songs in your library?	これらの曲をライブラリに含めますか？
+Settings > Music sources > Local music can change this. Esc asks again later.	［設定］>［音楽ソース］>［ローカル音楽］で変更できます。Esc を押すと後でもう一度確認します。
+Include local music in your library	ローカル音楽をライブラリに含める
+Its songs show beside the server's in Home, Artists, Albums, Songs, Genres and search.	ホーム、アーティスト、アルバム、曲、ジャンル、検索で、サーバーの曲と並んで表示されます。
+Without a server your local music is your library.	サーバーがない間は、ローカル音楽がライブラリになります。
+Show the Local label	「ローカル」ラベルを表示
+Marks what is only on this computer.	このコンピューターだけにあるものに印を付けます。
+The label shows only beside a server's library.	ラベルはサーバーのライブラリがあるときだけ表示されます。
+Your local music stays.	ローカル音楽は残ります。
+From your server	サーバーから
+From Wikipedia, CC BY-SA	Wikipedia より、CC BY-SA
+From Wikipedia ({}), CC BY-SA	Wikipedia（{}）より、CC BY-SA
+Info: {}	情報：{}
+Sound output	音声出力
+System’s choice	システムの選択
+Only Vizamba’s sound moves. The system keeps its own choice.	Vizamba の音声だけが切り替わります。システムの選択は変わりません。
+Playing on {}.	{} で再生しています。
+That output could not be used, so Vizamba uses the system's.	この出力先は使えなかったため、Vizamba はシステムの出力先を使います。
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	Vizamba の音声をここに送ります。システムの選択は変わらず、次回の起動時には Vizamba も再びシステムに従います。
+USE THIS OUTPUT	この出力先を使う
+IN USE	使用中
+{} is gone, so Vizamba uses the system's output.	{} がなくなったため、Vizamba はシステムの出力先を使います。
+Connect this output to use it.	使うにはこの出力先を接続してください。
+Share my listening for mixes	ミックスのために聴取情報を共有
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	お気に入りと再生回数をアクティビティサービスに送ります。ほかの人に見えるのは、ミックスが選んだ曲だけです。
+Make mixes from your listening?	聴いている曲からミックスを作りますか？
+Today's playlist	今日のプレイリスト
+Renews every day.	毎日新しくなります。
+The Activity service is too old for mixes.	アクティビティサービスが古く、ミックスに対応していません。
+Mixes need a Navidrome server.	ミックスには Navidrome サーバーが必要です。
+Mixes only pick songs from them, if they share.	相手が共有しているときだけ、ミックスがその人の曲を選びます。
+Deleted “{}”.	「{}」を削除しました。
+The layout is back to its default.	レイアウトを初期設定に戻しました。
+The queue was replaced.	キューを置き換えました。
+The rules for keeping songs are switched off too.	曲を保存するルールもオフになります。
+Every setting goes back to its default. Your login, kept files, playlists, avoided list, own themes, equalizer profiles and window layout stay.	すべての設定が初期設定に戻ります。ログイン情報、保存したファイル、プレイリスト、除外リスト、自分のテーマ、イコライザーのプロファイル、ウィンドウの配置は残ります。
+“{}” stopped early: its file is damaged or incomplete.	「{}」が途中で止まりました：ファイルが壊れているか、不完全です。
+“{}” stopped early. Its copy was incomplete and will be downloaded again.	「{}」が途中で止まりました。コピーが不完全だったため、もう一度ダウンロードします。
+1 minute ago	1 分前
+{} minutes ago	{} 分前
+1 hour ago	1 時間前
+{} hours ago	{} 時間前
+1 day ago	1 日前
+{} days ago	{} 日前
+Headset buttons	ヘッドセットのボタン
+What presses of the headset's button do	ヘッドセットのボタンを押したときの動作
+Play / pause	再生 / 一時停止
+Favourite	お気に入り
+Repeat	リピート
+One press	1 回押す
+Two presses	2 回押す
+Three presses	3 回押す
+The computer cannot tell a headset's button from a keyboard's play/pause key or the system's media controls, so this is for all of them. With two and three presses set to Nothing, one press acts at once.	コンピューターは、ヘッドセットのボタンをキーボードの再生 / 一時停止キーやシステムのメディアコントロールと区別できないため、この設定はそのすべてに適用されます。2 回と 3 回を［なし］にすると、1 回押したときにすぐ動作します。
+Pet pixel art by	ペットのドット絵：
+Home albums	ホームのアルバム
+Cards	カード
+Classic	クラシック
+How the most played albums look on Home.	よく再生するアルバムのホームでの見せ方です。
+Show fewer pinned items	固定した項目を少なく表示
+Show all {} pinned items	固定した {} 項目をすべて表示
+WAVE	波形
+{} files named like music were skipped: they are not music inside.	音楽ファイルの名前が付いた {} 個のファイルをスキップしました：中身が音楽ではありません。
+-90°	-90°
++90°	+90°
+Turn: {}°	回転：{}°
+Reading the picture…	画像を読み込んでいます…
+Saving…	保存しています…
+Drag the picture to move it. Scroll to zoom.	画像をドラッグして動かします。スクロールでズームします。
+That file could not be read.	このファイルを読み込めませんでした。
+That is not an ordinary file.	これは通常のファイルではありません。
+That picture is larger than 10 MB.	この画像は 10 MB を超えています。
+That file is not a PNG, JPEG, GIF or WebP picture.	このファイルは PNG、JPEG、GIF、WebP のいずれの画像でもありません。
+That picture has too many pixels (most 8192 a side).	この画像はピクセル数が多すぎます（一辺 8192 まで）。
+That file is not a music file.	このファイルは音楽ファイルではありません。
+could not keep the picture	画像を保存できませんでした
+Pointer light in the accent	ポインターの光をアクセントカラーにする
+Shuffle cards	シャッフルカード
+How the All songs, Favourites and Surprise me cards look on Home.	ホームでの［すべての曲］、［お気に入り］、［おまかせ］カードの見せ方です。
+Covers in a corner	ジャケットを隅に
+Covers all over	ジャケットを全面に
+Nothing by {} is in your library yet.	{} の曲はまだライブラリにありません。
+That is not on your server.	サーバーにありません。
+Added {} to the queue.	{} をキューに追加しました。
+There is nothing in it to add.	追加できるものがありません。
+Could not get the songs: {}	曲を取得できませんでした：{}
+Open a link	リンクを開く
+You are going to leave Vizamba and open this address in your browser.	Vizamba を離れて、このアドレスをブラウザーで開きます。
+Checking…	確認しています…
+DOWNLOAD UPDATE	アップデートをダウンロード
+Downloading…	ダウンロードしています…
+Installing…	インストールしています…
+Vizamba {} is available.	Vizamba {} が利用できます。
+Your own pet	自分のペット
+Your own	オリジナル
+Add your own pet	自分のペットを追加
+Choose your pet's picture	ペットの画像を選ぶ
+Frames: {}	コマ数：{}
+Fewer frames	コマを減らす
+More frames	コマを増やす
+Only a PNG strip of frames or an animated GIF can be a pet.	ペットにできるのは、コマを並べた PNG またはアニメーション GIF だけです。
+That picture is too big.	この画像は大きすぎます。
+That file could not be read as a picture.	このファイルを画像として読み込めませんでした。
+The picture's width does not divide into that many frames.	画像の幅をこのコマ数で割り切れません。
+A pet can have at most {} frames.	ペットのコマ数は {} までです。
+A frame can be at most {} pixels a side.	コマの一辺は {} ピクセルまでです。
+A frame must be at least {} pixels a side.	コマの一辺は {} ピクセル以上必要です。
+Nothing is drawn in that picture.	この画像には何も描かれていません。
+Your own pet could not be saved, so it stays only until Vizamba closes.	ペットを保存できなかったため、Vizamba を閉じるまでの間だけ表示されます。
+Your own pet is ready.	自分のペットの準備ができました。
+Your own pet was removed.	自分のペットを削除しました。
+A PNG strip with the frames side by side, or an animated GIF: up to {} frames, each up to {} pixels a side. It walks, runs and calls with all of them and rests on the first.	コマを横に並べた PNG、またはアニメーション GIF です。最大 {} コマ、各コマの一辺は {} ピクセルまで。歩く、走る、鳴くときはすべてのコマを使い、休むときは最初のコマになります。
+Reading artists…	アーティストを読み込んでいます…
+Reading albums… {} of about {}	アルバムを読み込んでいます… {} / 約 {}
+Reading albums… {}	アルバムを読み込んでいます… {}
+Reading songs… {} of about {}	曲を読み込んでいます… {} / 約 {}
+Reading songs… {}	曲を読み込んでいます… {}
+Reading playlists and favourites…	プレイリストとお気に入りを読み込んでいます…
+{} (going on where it stopped)	{}（中断したところから続けています）
+Syncing the library…	ライブラリを同期しています…
+Syncing: {} of about {} albums	同期中：アルバム {} / 約 {}
+Syncing: {} albums	同期中：アルバム {}
+Syncing: {} of about {} songs	同期中：曲 {} / 約 {}
+Syncing: {} songs	同期中：曲 {}
+Start radio	ラジオを開始
+Share link	リンクを共有
+Made for you	あなたへのおすすめ
+A radio needs a server.	ラジオにはサーバーが必要です。
+A radio cannot start from a file on this computer.	このコンピューターのファイルからはラジオを開始できません。
+Looking for songs like “{}”…	「{}」に似た曲を探しています…
+Could not start a radio: {}	ラジオを開始できませんでした：{}
+Your server found no songs like “{}”.	サーバーは「{}」に似た曲を見つけられませんでした。
+Share links need a server.	共有リンクにはサーバーが必要です。
+A file on this computer cannot be shared as a link.	このコンピューターのファイルはリンクで共有できません。
+Making a link…	リンクを作成しています…
+Link to “{}” copied: {}	「{}」へのリンクをコピーしました：{}
+Your server does not offer share links. Switch sharing on in its settings.	サーバーが共有リンクに対応していません。サーバーの設定で共有をオンにしてください。
+Your server does not let you make share links.	サーバーが共有リンクの作成を許可していません。
+Could not make a link: {}	リンクを作成できませんでした：{}
+The link no longer works.	このリンクは使えなくなりました。
+Could not take the link back: {}	リンクを取り消せませんでした：{}
+Radio	ラジオ
+1 station	1 局
+{} stations	{} 局
+Radio needs a server	ラジオにはサーバーが必要です
+Your radio stations are kept on your music server.	ラジオ局は音楽サーバーに保存されています。
+Could not read the stations	ラジオ局を読み込めませんでした
+Your server did not give the stations: {}	サーバーからラジオ局を取得できませんでした：{}
+RELOAD	再読み込み
+Looking for your stations…	ラジオ局を探しています…
+No radio stations	ラジオ局がありません
+Add stations on your server (in Navidrome, under Radios), then reload this page.	サーバーでラジオ局を追加し（Navidrome では［ラジオ］）、このページを再読み込みしてください。
+Reload the stations	ラジオ局を再読み込み
+On air	放送中
+Internet radio	インターネットラジオ
+LIVE	ライブ
+Live: a station cannot be sought	ライブ：ラジオ局は早送りや巻き戻しができません
+“{}” stopped: {}	「{}」が止まりました：{}
+“{}” stopped sending.	「{}」の配信が止まりました。
+Leave the party to listen to the radio.	ラジオを聴くにはパーティーを抜けてください。
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	このアドレスは自宅でしか使えません。外出先で聴くには、Tailscale などの VPN を使うか、HTTPS でサーバーに接続してください。
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	このアドレスは自宅でしか使えず、暗号化もされていません。外出先で聴くには、Tailscale などの VPN を使うか、HTTPS でサーバーに接続してください。
+Reached {} in {} ms, and the login works.	{} に {} ミリ秒で接続でき、ログインも確認できました。
+Reached the server, but it does not accept this user name and password.	サーバーには接続できましたが、このユーザー名とパスワードは受け付けられませんでした。
+The server answered, but said: {}	サーバーは応答しましたが、次のように返しました：{}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	応答はありましたが、音楽サーバーではありません。アドレスを確認してください。/navidrome のようなパスが必要かもしれません。
+The web server answered with the error {}. Check the address: it may need a path such as /navidrome.	ウェブサーバーがエラー {} を返しました。アドレスを確認してください。/navidrome のようなパスが必要かもしれません。
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	このアドレスから応答がありません。自宅のネットワークでしか使えないアドレスです。今、自宅のネットワークに接続していますか？外出先では Tailscale などの VPN が必要です。
+Nothing answered at this address. Check the address, and that the server is running.	このアドレスから応答がありません。アドレスと、サーバーが動いているかを確認してください。
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	サーバーが時間内に応答しませんでした。自宅のネットワークでしか使えないアドレスです。今、自宅のネットワークに接続していますか？外出先では Tailscale などの VPN が必要です。
+The server did not answer in time. Check the address, and that the server is running.	サーバーが時間内に応答しませんでした。アドレスと、サーバーが動いているかを確認してください。
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	サーバーは応答しましたが、証明書を信頼できません（期限切れ、自己署名、または別の名前のものかもしれません）。
+This address cannot be used: {}	このアドレスは使えません：{}
+Could not reach the server: {}	サーバーに接続できませんでした：{}
+TESTING…	テスト中…
+TEST	テスト
+NEW SMART PLAYLIST	新しいスマートプレイリスト
+EDIT RULES	ルールを編集
+Smart playlist	スマートプレイリスト
+Updates itself.	自動で更新されます。
+This server cannot change smart playlists.	このサーバーではスマートプレイリストを変更できません。
+The server does not let you do that to this playlist.	サーバーがこのプレイリストへの操作を許可していません。
+This playlist is not on the server any more.	このプレイリストはもうサーバーにありません。
+The server did not accept these rules.	サーバーがこれらのルールを受け付けませんでした。
+Smart playlists need an https address: the server's own login sends your password.	スマートプレイリストには https のアドレスが必要です。サーバー独自のログインではパスワードが送信されるためです。
+The server said: {}	サーバーからのメッセージ：{}
+Album artist	アルバムアーティスト
+Comment	コメント
+File path	ファイルの場所
+File type	ファイル形式
+Year	年
+Track number	トラック番号
+Disc number	ディスク番号
+Play count	再生回数
+Length (seconds)	長さ（秒）
+Bitrate (kbps)	ビットレート（kbps）
+Beats per minute	テンポ（BPM）
+Date added	追加日
+Date changed	変更日
+Last played	最終再生日
+Date favourited	お気に入りにした日
+Compilation	コンピレーション
+Has a cover	ジャケットあり
+Random	ランダム
+is	が次と一致
+is not	が次と異なる
+contains	が次を含む
+does not contain	が次を含まない
+starts with	が次で始まる
+ends with	が次で終わる
+is more than	が次より大きい
+is less than	が次より小さい
+is between	が次の範囲
+is before	が次より前
+is after	が次より後
+was in the last	が過去の日数以内
+was not in the last	が過去の日数以内でない
+{} is yes	{}が「はい」
+{} is no	{}が「いいえ」
+{} is {}	{}が {}
+{} is not {}	{}が {} 以外
+{} does not contain {}	{}が {} を含まない
+{} starts with {}	{}が {} で始まる
+{} ends with {}	{}が {} で終わる
+{} contains {}	{}が {} を含む
+{} is more than {}	{}が {} より大きい
+{} is less than {}	{}が {} より小さい
+{} is between {} and {}	{}が {} から {} まで
+{} is before {}	{}が {} より前
+{} is after {}	{}が {} より後
+{} was not in the last {} days	{}が過去 {} 日以内でない
+{} was in the last {} days	{}が過去 {} 日以内
+ and 	、かつ
+ or 	、または
+Songs where {}.	条件に合う曲：{}。
+Add a rule to say which songs belong.	どの曲を入れるかを決めるルールを追加してください。
+random order	ランダム順
+{}, lowest first	{}の小さい順
+{}, highest first	{}の大きい順
+Sorted by {}.	並び順：{}。
+At most {} songs.	最大 {} 曲。
+Add at least one rule.	ルールを 1 つ以上追加してください。
+That is more rules than the editor holds.	エディターで扱えるルールの数を超えています。
+needs a value.	値が必要です。
+is too long.	長すぎます。
+needs a number.	数値が必要です。
+starts after it ends.	開始が終了より後になっています。
+needs a date like 2024-03-31.	2024-03-31 のような日付が必要です。
+needs a whole number of days, one or more.	1 以上の整数の日数が必要です。
+The limit is a whole number, at least one.	上限は 1 以上の整数にしてください。
+Rule {}: {}	ルール {}：{}
+Days	日数
+YYYY-MM-DD	YYYY-MM-DD
+From	開始
+To	終了
+A number	数値
+Value	値
+Yes	はい
+No	いいえ
+This rule is not finished.	このルールは未完成です。
+Remove this rule	このルールを削除
+HIGHEST FIRST	大きい順
+LOWEST FIRST	小さい順
+Reverse the order	順序を逆にする
+Remove this sorting	この並べ替えを削除
+Rules of “{}”	「{}」のルール
+Rules	ルール
+New smart playlist	新しいスマートプレイリスト
+Reading the rules…	ルールを読み込んでいます…
+Only the person who made this playlist can change its rules.	ルールを変更できるのは、このプレイリストを作成した人だけです。
+These rules have a group inside a group, or more than the editor shows. They are left as they are.	グループの中にグループがあるか、エディターで表示できる範囲を超えたルールです。そのまま残します。
+These rules use “{}”, which the editor does not have yet. They are left as they are.	エディターがまだ対応していない「{}」を使うルールです。そのまま残します。
+The rules of this playlist could not be read. They are left as they are.	このプレイリストのルールを読み込めませんでした。そのまま残します。
+Songs must follow	曲の条件
+ALL RULES	すべてのルール
+ANY RULE	いずれかのルール
+Add a rule	ルールを追加
+Sorted by	並べ替え
+Add a sorting	並べ替えを追加
+Limit	上限
+SAVING…	保存しています…
+Saved the rules of “{}”.	「{}」のルールを保存しました。
+{} stopped answering, so the music plays here again.	{} が応答しなくなったため、再生をここに戻しました。
+Casting a song of your server needs the server.	サーバーの曲をキャストするには、サーバーが必要です。
+{} cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	{} が「{}」のサーバーに接続できません。［設定］>［サーバー］で、ネットワーク上のサーバーのアドレスを使ってください。
+The speaker cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	スピーカーが「{}」のサーバーに接続できません。［設定］>［サーバー］で、ネットワーク上のサーバーのアドレスを使ってください。
+Look for speakers and screens on your network (Chromecast and UPnP/DLNA)? This sends searches to your local network, and nothing to the internet.	ネットワーク上のスピーカーと画面（Chromecast と UPnP/DLNA）を探しますか？ローカルネットワークに検索を送るだけで、インターネットには何も送りません。
+LOOK FOR SPEAKERS	スピーカーを探す
+Looking for speakers and screens…	スピーカーと画面を探しています…
+No speakers or screens found. They must be on the same network as this computer.	スピーカーも画面も見つかりませんでした。このコンピューターと同じネットワークにある必要があります。
+Playing there	接続先で再生中
+Paused there	接続先で一時停止中
+Starting…	開始しています…
+Connected	接続済み
+Songs are sent one after another. There is no gapless or crossfade on a speaker.	曲は 1 曲ずつ送られます。スピーカーではギャップレス再生とクロスフェードは使えません。
+Playing on {}	{} で再生中
+UPnP speaker	UPnP スピーカー
+Speakers and screens	スピーカーと画面
+Play on speakers and screens on your network	ネットワーク上のスピーカーや画面で再生します
+Look for speakers on the network	ネットワーク上のスピーカーを探す
+Looks for speakers and screens that Vizamba can play to (Chromecast and UPnP/DLNA) while the list of devices is open. It sends searches to your local network and nothing to the internet.	デバイスの一覧を開いている間、Vizamba から再生できるスピーカーと画面（Chromecast と UPnP/DLNA）を探します。ローカルネットワークに検索を送るだけで、インターネットには何も送りません。
+A speaker fetches the song itself, from your server’s address (not “localhost”) or, for a file of this computer, from a small web server that runs only while that song is cast.	曲はスピーカーが自分で取得します。取得元はサーバーのアドレス（「localhost」は不可）です。このコンピューターのファイルの場合は、その曲をキャストしている間だけ動く小さなウェブサーバーになります。
+The server’s address, your user name and a login token are in the address the speaker is given; on a UPnP speaker they travel over your network unencrypted.	スピーカーに渡すアドレスには、サーバーのアドレス、ユーザー名、ログイントークンが含まれます。UPnP スピーカーでは、これらがネットワーク上を暗号化されずに流れます。
+Songs are sent one after another: no gapless, crossfade or equalizer while casting.	曲は 1 曲ずつ送られます。キャスト中はギャップレス再生、クロスフェード、イコライザーは使えません。
+No random numbers to make an address.	アドレスを作るための乱数を取得できませんでした。
+That is not a file.	これはファイルではありません。
+The device closed the connection.	デバイスが接続を閉じました。
+The device could not be reached.	デバイスに接続できませんでした。
+The device could not play the song.	デバイスが曲を再生できませんでした。
+The device could not start its player.	デバイスがプレイヤーを起動できませんでした。
+The device did not answer.	デバイスが応答しませんでした。
+The device did not start its player.	デバイスがプレイヤーを起動しませんでした。
+The device is still starting the song.	デバイスはまだ曲を開始しているところです。
+The device refused the connection.	デバイスが接続を拒否しました。
+The device sent something that is not Cast.	デバイスが Cast ではないデータを送ってきました。
+The device stopped answering.	デバイスが応答しなくなりました。
+The file is not there any more.	ファイルはもうありません。
+The speaker cannot do that right now.	スピーカーは今その操作ができません。
+The speaker cannot play this kind of file.	スピーカーはこの種類のファイルを再生できません。
+The speaker could not be reached.	スピーカーに接続できませんでした。
+The speaker could not find the song at its address.	スピーカーが曲のアドレスで曲を見つけられませんでした。
+The speaker could not play the song.	スピーカーが曲を再生できませんでした。
+The speaker could not reach the address of the song.	スピーカーが曲のアドレスに接続できませんでした。
+The speaker did not answer.	スピーカーが応答しませんでした。
+The speaker is busy with something else.	スピーカーは別の処理中です。
+The speaker refused the request.	スピーカーが要求を拒否しました。
+The speaker's address is not usable.	スピーカーのアドレスを使えません。
+The speaker's answer could not be read.	スピーカーの応答を読み取れませんでした。
+The speaker's answer was not what was expected.	スピーカーの応答が想定と違いました。
+The speaker's answer was too long.	スピーカーの応答が長すぎました。
+This speaker has no volume control to use.	このスピーカーには、使える音量調節がありません。
+This computer has no network connection to the speaker.	このコンピューターからスピーカーへのネットワーク接続がありません。
+Animated covers	動くジャケット
+An album's large cover moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	アルバムのジャケットがアニメーション（GIF または WebP）のとき、大きなジャケットが動きます。リストと小さなジャケットは常に静止しています。
+Server type	サーバーの種類
+Find out when connecting	接続時に判別
+Navidrome or another Subsonic server	Navidrome またはその他の Subsonic サーバー
+The Activity service works with Navidrome and other Subsonic servers only.	アクティビティサービスは、Navidrome とその他の Subsonic サーバーでのみ使えます。
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	Jellyfin サーバーではアクティビティサービスを使えません。Navidrome またはその他の Subsonic サーバーが必要です。
+Tells your own server what you are playing now. Switch it off and nothing is sent.	今再生している曲を自分のサーバーに伝えます。オフにすると何も送りません。
+A speaker cannot play songs from a Jellyfin server yet.	スピーカーで Jellyfin サーバーの曲を再生することはまだできません。
+Bars	バー
+Wave	波形
+Circle	円
+Mirror	ミラー
+Ripples	波紋
+Spectrogram	スペクトログラム
+Dots	ドット
+Terrain	地形
+Particles	パーティクル
+Horizon	地平線
+Pool	水面
+Layers	レイヤー
+Vortex	渦
+Show the visualizer	ビジュアライザーを表示
+Show the lyrics	歌詞を表示
+Full screen visualizer	全画面ビジュアライザー
+Vizamba was updated to version {}.	Vizamba をバージョン {} に更新しました。
+Open Settings	設定を開く
+Scroll up a page	1 ページ上にスクロール
+Scroll down a page	1 ページ下にスクロール
+Go to the top	一番上へ
+Go to the bottom	一番下へ
+Quit Vizamba	Vizamba を終了
+Forward	進む
+Pages	ページ
+move around outside Edit Mode	編集モード以外での移動
+CONNECTING…	接続しています…
+Using {} as {}	{} を {} として使用中
+Motion	モーション
+Colour	色
+Select widget to the left	左のウィジェットを選択
+Select widget to the right	右のウィジェットを選択
+Select widget above	上のウィジェットを選択
+Select widget below	下のウィジェットを選択
+Move widget left	ウィジェットを左へ移動
+Move widget right	ウィジェットを右へ移動
+Move widget up	ウィジェットを上へ移動
+Move widget down	ウィジェットを下へ移動
+Eat bar row (panel)	バーの行を飲み込む（パネル）
+Eat left (bar) / eat bar row (panel)	左を飲み込む（バー）/ バーの行を飲み込む（パネル）
+Eat right (bar) / eat bar row (panel)	右を飲み込む（バー）/ バーの行を飲み込む（パネル）
+Pull the left edge in (bar) / stop eating	左端を引っ込める（バー）/ 飲み込みをやめる
+Pull the right edge in (bar) / stop eating	右端を引っ込める（バー）/ 飲み込みをやめる
+Stop eating the bar row	バーの行の飲み込みをやめる
+Cancel drag / close popup / leave	ドラッグを取り消す / ポップアップを閉じる / 終了
+Apply layout and leave Edit Mode	レイアウトを適用して編集モードを終了
+Delete selected widget	選択したウィジェットを削除
+Enter / leave Edit Mode	編集モードを開始 / 終了
+Undo the last layout change	最後のレイアウト変更を元に戻す
+Redo it	やり直す
+Play / pause (hold: 2x speed)	再生 / 一時停止（長押し：2x 速）
+Rewind 5 s	5 秒戻す
+Forward 5 s	5 秒進める
+Next song	次の曲
+Previous song	前の曲
+Volume up	音量を上げる
+Volume down	音量を下げる
+Show / hide lyrics	歌詞を表示 / 非表示
+Zoom in	拡大
+Zoom out	縮小
+Zoom: back to 100%	ズーム：100% に戻す
+Select	選択
+pick a widget	ウィジェットを選ぶ
+Move	移動
+move the selected widget	選択したウィジェットを動かす
+Eat	飲み込む
+eat the widget next to it, in the direction you press	隣のウィジェットを、押した方向へ飲み込む
+Eat itself	引っ込む
+the widget retreats the way you press (→ pulls its left edge in)	ウィジェットが押した方向へ引っ込む（→ で左端が内側へ）
+outside Edit Mode: Space taps play/pause, holds 2x	編集モード以外：スペースを押すと再生 / 一時停止、押し続けると 2x
+View	表示
+everything on screen, bigger or smaller	画面上のすべてを大きく、または小さく
+Other	その他
+finish, delete, undo and redo, enter Edit Mode	完了、削除、元に戻す、やり直す、編集モードの開始
+{} is already used by “{}”, so “{}” did not get it.	{} はすでに「{}」で使われているため、「{}」には割り当てられませんでした。
+{} is already used by “{}”.	{} はすでに「{}」で使われています。
+The activity service cannot be reached.	アクティビティサービスに接続できません。
+No matches	一致するものがありません
+Browse albums	アルバムを見る
+Browse songs	曲を見る
+No most played albums yet	よく再生するアルバムはまだありません
+Make one to keep songs together.	作成すると、曲をまとめておけます。
+Nothing added yet	まだ何も追加されていません
+No artists yet	アーティストはまだいません
+Nothing ranked yet	ランキングはまだありません
+Add them back to fill your Home page.	もう一度追加して、ホームページを充実させましょう。
+No favourites yet	お気に入りはまだありません
+Add songs from any song’s menu.	どの曲のメニューからでも追加できます。
+Nothing here yet	まだ何もありません
+CONNECT A SERVER	サーバーに接続
+SHOW EVERYONE	全員を表示
+People who follow you show up here.	フォローしてくれた人がここに表示されます。
+Follow people from the list of who is listening.	聴いている人の一覧からフォローできます。
+They show up here.	ここに表示されます。
+What you play most shows up here.	よく再生するものがここに表示されます。
+Your library shows here once you connect.	接続するとライブラリがここに表示されます。
+A song shows up here once you have listened to half of it.	半分まで聴いた曲がここに表示されます。
+The queue is empty	キューは空です
+Play a song, or add one with Add to queue.	曲を再生するか、［キューに追加］で追加してください。
+SET ITS ADDRESS	アドレスを設定
+Updates and invitations show up here.	アップデートと招待がここに表示されます。
+Nothing kept offline yet	オフライン保存したものはまだありません
+The download icon on an album keeps it.	アルバムのダウンロードアイコンで保存できます。
+Choose another filter, or show them all.	別のフィルターを選ぶか、すべて表示してください。
+artist	アーティスト
+album	アルバム
+song	曲
+Stop avoiding this {}	この{}の除外をやめる
+Avoid this {}: it is never suggested	この{}を除外：おすすめに出なくなります
+Version {} is available. This copy cannot update itself.	バージョン {} が利用できます。このコピーは自動で更新できません。
+RELEASES PAGE	リリースページ
+under {}	{} の下
+Library: {}	ライブラリ：{}
+{} at a time	1 回に {} 曲
+A random album	ランダムなアルバム
+Keep these songs offline	これらの曲をオフライン保存
+{} min	{} 分
+by {}	作成者：{}
+Songs you add are replaced. KEEP saves a copy.	追加した曲は置き換えられます。［残す］でコピーを保存できます。
+Disc {}	ディスク {}
+All genres	すべてのジャンル
+From {}	{} より
+Try again	もう一度試す
+{} times	{} 回
+{} of 5	{} / 5
+Go to {}	{} へ移動
+Avoid {}	{} を除外
+“{}” is already kept.	「{}」はすでに残してあります。
+Making today's playlist…	今日のプレイリストを作成しています…
+There is nothing to make today's playlist from yet.	今日のプレイリストを作る材料がまだありません。
+NO THANKS	いいえ
+Stop sharing your listening for mixes?	ミックスのための聴取情報の共有をやめますか？
+SWITCH OFF	オフにする
+Today's playlist is deleted, and the Activity service forgets what you shared.	今日のプレイリストは削除され、共有した内容もアクティビティサービスから消えます。
+{} back in the queue.	{} をキューに戻しました。
+Connected: {}	接続済み：{}
+No music files were found in {}.	{} に音楽ファイルが見つかりませんでした。
+Playing “{}”.	「{}」を再生しています。
+Rated “{}” {} of 5.	「{}」を {} / 5 と評価しました。
+The equalizer is set to “{}”.	イコライザーを「{}」に設定しました。
+Notifications cleared.	通知を消去しました。
+{} songs in it are avoided. Play them too, or leave them out?	含まれる {} 曲が除外されています。その曲も再生しますか？それとも外しますか？
+1 song of “{}” is in the queue. Remove it from the queue?	「{}」の 1 曲がキューにあります。キューから外しますか？
+{} songs of “{}” are in the queue. Remove them from the queue?	{} 曲がキューにあります（「{}」）。キューから外しますか？
+Your login, kept files, playlists, avoided list, own themes, equalizer profiles, Activity address, music folder and window layout stay.	ログイン情報、保存したファイル、プレイリスト、除外リスト、自分のテーマ、イコライザーのプロファイル、アクティビティサービスのアドレス、音楽フォルダー、ウィンドウの配置は残ります。
+Restarting stops the music.	再起動すると音楽が止まります。
+Forgot “{}”.	「{}」の登録を解除しました。
+FORGET	登録を解除
+Forget this output	この出力先の登録を解除
+Takes it out of the list, with its own settings.	個別の設定ごと一覧から削除します。
+This session is logged in through the VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS environment variables. Connect or Disconnect here makes the app ignore them from now on.	このセッションは環境変数 VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS でログインしています。ここで接続または切断すると、以後アプリはこれらを無視します。
+1 result left out because you avoid it. You can also check the avoided list:	除外しているため、1 件の結果を表示していません。除外リストも確認できます：
+{} results left out because you avoid them. You can also check the avoided list:	除外しているため、{} 件の結果を表示していません。除外リストも確認できます：
+Zoom {}%	ズーム {}%
+The last theme cannot be deleted.	最後のテーマは削除できません。
+1 month	1 か月
+Tight	狭い
+Loose	広い
+Flat	フラット
+Bass boost	低音強調
+Treble boost	高音強調
+Vocal	ボーカル
+Rock	ロック
+Electronic	エレクトロニック
+Acoustic	アコースティック
+Loudness	ラウドネス
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks. Settings > Online can change this.	お気に入りと再生回数をアクティビティサービスに送ります。ほかの人に見えるのは、ミックスが選んだ曲だけです。［設定］>［オンライン］で変更できます。
+Clear the queue	キューを空にする
+Shortcut {} removed from “{}”.	ショートカット {} を「{}」から削除しました。
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	ほかの人からは見えません。アクティビティサービスのこの設定が、別のデバイスでオフになっています。もう一度共有するには、ここでオフにしてからオンにしてください。
+Until the light	光が射すまで
+Avoided: you avoid {}	除外中：{} を除外しています
+FOCUS MODE > {}	フォーカスモード > {}
+Keys: {} select, Shift + key moves. More under Info and Shortcuts in the bar above.	キー：{} で選択、Shift + キーで移動。詳しくは上のバーの［情報］と［ショートカット］をご覧ください。
+Sends the artist's name (and its MusicBrainz id, if the server has one) to {}	アーティスト名（サーバーにあれば MusicBrainz ID も）を {} に送ります
+Stop avoiding {}	{} の除外をやめる
+Nothing is playing. Type a song, album or artist to play one.	何も再生していません。曲、アルバム、アーティストを入力すると再生できます。
+The prohibit icon on an artist or an album page, and Avoid in a song's menu, add to this list.	アーティストやアルバムのページにある禁止アイコンと、曲のメニューの［除外］で、この一覧に追加できます。
+Suggested to you	あなたへのおすすめ曲
+Parties need the activity service	パーティーにはアクティビティサービスが必要です
+Open “{}”	「{}」を開く
+Listening	聴いている人
+Vizamba {} is ready. Restarting stops the music.	Vizamba {} の準備ができました。再起動すると音楽が止まります。
+QUIT	終了
+Vizamba cannot open its database, so it cannot start. Details are in the log file: {}	Vizamba のデータベースを開けないため、起動できません。詳しくはログファイルをご覧ください：{}
+arrows	矢印キー
+{} (installed)	{}（インストール済み）
+working	動作中
+System media controls and media keys: {}	システムのメディアコントロールとメディアキー：{}
+KRunner (KDE's search, Alt+Space): {}	KRunner（KDE の検索、Alt+スペース）：{}
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Esc	Esc
+Space	スペース
+Page Up	Page Up
+Page Down	Page Down
+Home (key)	Home
+End	End
+Enter (key)	Enter
+Delete (key)	Delete
+Give the profile a name.	プロファイルに名前を付けてください。
+That name belongs to a built-in profile. Choose another name.	その名前は組み込みのプロファイルで使われています。別の名前にしてください。
+{} and {}	{} と {}
+Settings were unreadable ({}); the old file was kept as {}	設定を読み込めませんでした（{}）。古いファイルは {} として残しました
+Settings were unreadable ({}); {} is left as it is and nothing is saved until Vizamba starts again	設定を読み込めませんでした（{}）。{} はそのまま残し、Vizamba を次に起動するまで何も保存しません
+Shuffle on or off	シャッフルのオン / オフ
+Set the volume	音量を設定
+Search Vizamba: type a song, an album or an artist	Vizamba で検索：曲、アルバム、アーティストを入力
+Search Vizamba for “{}”	Vizamba で「{}」を検索
+Search Vizamba for :q:	Vizamba で :q: を検索
+Control Vizamba and play songs, albums and artists from your library	Vizamba を操作し、ライブラリの曲、アルバム、アーティストを再生します
+KRunner is for KDE on Linux	KRunner は Linux の KDE 用です
+Open in Vizamba	Vizamba で開く
+Music player for your OpenSubsonic server	OpenSubsonic サーバー用のミュージックプレーヤー
+there is no home folder	ホームフォルダーがありません
+could not write to {}: {}	{} に書き込めませんでした：{}
+not available on this system	このシステムでは利用できません
+could not create the helper window	補助ウィンドウを作成できませんでした
+Windows refused the media session ({})	Windows がメディアセッションを拒否しました（{}）
+could not enable the buttons ({})	ボタンを有効にできませんでした（{}）
+no answer from the media thread	メディアスレッドから応答がありません
+paused	一時停止中
+playing	再生中
+{} · {} / {} s · queue {} · downloading {} · waiting {} · output {}	{} · {} / {} 秒 · キュー {} · ダウンロード中 {} · 待機中 {} · 出力 {}

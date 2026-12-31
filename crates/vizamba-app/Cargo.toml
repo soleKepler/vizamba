@@ -1,0 +1,46 @@
+[package]
+name = "vizamba-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+# One-time import of the old SQLite database on first start (see `vizamba-storage`). On for
+# now so upgrades keep their measured loudness; build with `--no-default-features` to drop SQLite.
+default = ["sqlite-import"]
+sqlite-import = ["vizamba-storage/sqlite-import"]
+
+[dependencies]
+anyhow = "1.0.104"
+dirs = "7.0.0"
+env_logger = "0.11.11"
+log = "0.4.35"
+iced = { version = "0.14.0", features = ["tokio", "image", "advanced", "canvas"] }
+# Only to tell the software renderer from the graphics card (shimmer.rs); iced already builds it.
+iced_renderer = "0.14.0"
+jiff = "0.2"
+qrcode = { version = "0.14.1", default-features = false }
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+keyring = "4.2.0"
+rfd = "0.18.0"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+vizamba-audio = { path = "../vizamba-audio" }
+vizamba-cast = { path = "../vizamba-cast" }
+vizamba-core = { path = "../vizamba-core" }
+vizamba-storage = { path = "../vizamba-storage", default-features = false }
+souvlaki = { version = "0.9.3", default-features = false, features = ["use_zbus"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "sync", "fs"] }
+
+[build-dependencies]
+winresource = "0.1"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+ksni = { version = "0.3.7", features = ["blocking"] }
+zbus = { version = "5.19", features = ["blocking-api"] }
+
+[target."cfg(windows)".dependencies]
+tray-icon = { version = "0.26.1", default-features = false }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Com", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+windows-sys = { version = ">=0.60, <=0.61", features = ["Win32_Foundation", "Win32_Globalization", "Win32_UI_WindowsAndMessaging"] }

@@ -1,0 +1,9 @@
+# Compiled when the app is installed or updated, instead of being worked out while the user waits: all of the app's own code.
+# Compose brings its own list;
+# what loads covers and what runs in the background does not.
+HSPLcom/vizamba/app/**->**(**)**
+Lcom/vizamba/app/**;
+HSPLcoil/**->**(**)**
+Lcoil/**;
+HSPLkotlinx/coroutines/**->**(**)**
+Lkotlinx/coroutines/**;

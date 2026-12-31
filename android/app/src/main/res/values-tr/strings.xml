@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_now_playing_description">Çalan şarkı; önceki, oynat ve duraklat, sonraki düğmeleriyle. Bir şey çalmıyorsa: beni şaşırt, karıştır ve beğenilen şarkılar. Yer varsa kapağı gösterir.</string>
+    <string name="widget_quick_description">Müziği tek dokunuşla başlat: rastgele bir albüm, her şeyi karıştırma ya da beğendiğin şarkılar</string>
+    <string name="widget_eq_description">Ekolayzır: eğrisi, hazır ayarı ve bir anahtar</string>
+    <string name="widget_viz_description">Görselleştirici: çalarken çubuklar halinde müzik</string>
+    <string name="widget_party_description">Partin ve kimlerin dinlediği, Etkinlik hizmetinden</string>
+    <string name="widget_now_playing_label">Vizamba · Şimdi çalıyor</string>
+    <string name="widget_quick_label">Vizamba · Hızlı çal</string>
+    <string name="widget_eq_label">Vizamba · Ekolayzır</string>
+    <string name="widget_viz_label">Vizamba · Görselleştirici</string>
+    <string name="widget_party_label">Vizamba · Parti</string>
+</resources>

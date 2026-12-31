@@ -1,0 +1,26 @@
+[package]
+name = "vizamba-android"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+jni = "0.21"
+vizamba-audio = { path = "../vizamba-audio" }
+vizamba-core = { path = "../vizamba-core" }
+vizamba-storage = { path = "../vizamba-storage", default-features = false }
+log = "0.4"
+serde = "1.0.229"
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "time"] }
+ndk-context = "0.1"
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = "0.14"
+# The phone's own certificate check for https (the same crate reqwest uses; it needs the Kotlin side set up, see `initTls`).
+rustls-platform-verifier = "0.7"
+jni22 = { package = "jni", version = "0.22" }

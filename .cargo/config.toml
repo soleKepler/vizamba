@@ -1,0 +1,6 @@
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+# A system-wide AWS-LC (installed by some distributions) breaks the link: always build the bundled one.
+[env]
+AWS_LC_SYS_USE_SYSTEM = "0"

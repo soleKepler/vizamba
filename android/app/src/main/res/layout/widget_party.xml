@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/widget_ground"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/space_s"
+        android:paddingTop="0dp"
+        android:paddingRight="@dimen/space_xxs"
+        android:paddingBottom="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/party_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:letterSpacing="0.12"
+                android:maxLines="1"
+                android:textColor="@color/widget_accent"
+                android:textSize="@dimen/type_caption"
+                android:textStyle="bold" />
+            <ImageButton
+                android:id="@+id/party_refresh"
+                android:layout_width="@dimen/widget_target"
+                android:layout_height="@dimen/widget_target"
+                android:background="@null"
+                android:contentDescription="Refresh"
+                android:scaleType="center"
+                android:src="@drawable/ic_widget_refresh" />
+        </LinearLayout>
+        <TextView
+                android:id="@+id/party_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/widget_primary"
+                android:textSize="@dimen/type_body" android:textStyle="bold" />
+        <TextView
+                android:id="@+id/party_l1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/widget_secondary"
+                android:textSize="@dimen/type_caption" />
+        <TextView
+                android:id="@+id/party_l2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/widget_secondary"
+                android:textSize="@dimen/type_caption" />
+        <TextView
+                android:id="@+id/party_l3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/widget_secondary"
+                android:textSize="@dimen/type_caption" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/stroke_rail"
+        android:background="@color/widget_accent" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_now_playing_description">Lo que suena, con anterior, reproducir y pausar, y siguiente. Si no suena nada: sorpréndeme, aleatorio y canciones favoritas. Muestra la portada cuando hay sitio.</string>
+    <string name="widget_quick_description">Empieza a escuchar con un toque: un álbum al azar, todo en aleatorio o tus canciones favoritas</string>
+    <string name="widget_eq_description">El ecualizador: su curva, el preajuste y un interruptor</string>
+    <string name="widget_viz_description">El visualizador: la música en barras, mientras suena</string>
+    <string name="widget_party_description">Tu fiesta y quién está escuchando, desde el servicio de actividad</string>
+    <string name="widget_now_playing_label">Vizamba · Sonando ahora</string>
+    <string name="widget_quick_label">Vizamba · Reproducción rápida</string>
+    <string name="widget_eq_label">Vizamba · Ecualizador</string>
+    <string name="widget_viz_label">Vizamba · Visualizador</string>
+    <string name="widget_party_label">Vizamba · Fiesta</string>
+</resources>

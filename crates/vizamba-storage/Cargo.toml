@@ -1,0 +1,24 @@
+[package]
+name = "vizamba-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+# One-time importer for the old SQLite database. On by default for now so people upgrading
+# keep their measured loudness; turn it off (and drop `rusqlite`) in a later release.
+default = ["sqlite-import"]
+sqlite-import = ["dep:rusqlite"]
+
+[dependencies]
+md5 = "0.8.1"
+nucleo-matcher = "0.3.1"
+postcard = { version = "1.1.3", features = ["use-std"] }
+redb = "4.5.0"
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2"
+rusqlite = { version = "0.42.0", features = ["bundled"], optional = true }
+unicode-normalization = "0.1"
+unicode-segmentation = "1"
+caseless = "0.2"

@@ -1,0 +1,1784 @@
+ (the window is too small for more)	 (окно слишком маленькое, больше не помещается)
+ Wikipedia is switched off in Settings > Online.	 Википедия отключена в разделе «Настройки > Онлайн».
++ NEW WIDGET	+ НОВЫЙ ВИДЖЕТ
+1 play	1 воспроизведение
+1 song in it is avoided. Play it too, or leave it out?	1 песня здесь исключена. Воспроизвести и её или пропустить?
+1 time	1 раз
+A big window or an ultra-wide screen draws everything larger, so it stays easy to read.	На большом окне или сверхшироком экране всё рисуется крупнее, чтобы оставалось удобно читать.
+A music player for your OpenSubsonic server (Navidrome and others).	Музыкальный плеер для вашего сервера OpenSubsonic (Navidrome и другие).
+A new version is looked for at start. With this on it is downloaded and checked for you, and you choose when to restart.	При запуске ищется новая версия. Если включено, она скачивается и проверяется за вас, а когда перезапустить — решаете вы.
+A note under the results says so and links here.	Заметка под результатами сообщает об этом и ведёт сюда.
+A random genre	Случайный жанр
+APPLY	ПРИМЕНИТЬ
+ARRANGE HOME	НАСТРОИТЬ ГЛАВНУЮ
+Add another shortcut	Добавить ещё одно сочетание
+Add back	Вернуть
+Add to favourites	Добавить в избранное
+Add to playlist	Добавить в плейлист
+Add to queue	Добавить в очередь
+Add to the queue	Добавить в очередь
+Added Vizamba to your application menu. You can turn this off under Settings > Window.	Vizamba добавлена в меню приложений. Это можно отключить в разделе «Настройки > Окно».
+Added a picture for the artist.	Для исполнителя добавлено изображение.
+Added to your favourites.	Добавлено в избранное.
+Adding to a playlist needs a server.	Для добавления в плейлист нужен сервер.
+Adds Vizamba and its icon to ~/.local/share/applications and ~/.local/share/icons, pointing at this AppImage, so the menu and taskbar show the icon. Turning it off removes them. Turn it off before deleting the AppImage.	Добавляет Vizamba и её значок в ~/.local/share/applications и ~/.local/share/icons со ссылкой на этот AppImage, чтобы меню и панель задач показывали значок. При отключении они убираются. Отключите это перед удалением AppImage.
+Album	Альбом
+Albums you keep offline stay playable without the server. Letting one go leaves its files until the cache needs the room.	Альбомы, сохранённые офлайн, воспроизводятся и без сервера. Если отпустить альбом, его файлы останутся, пока кэшу не понадобится место.
+All shortcuts are back to their defaults.	Все сочетания клавиш возвращены к значениям по умолчанию.
+All songs	Все песни
+Already in it	Уже там
+Also send it to the server	Отправить также на сервер
+Application menu entry	Пункт в меню приложений
+Artist	Исполнитель
+Artist pictures from TheAudioDB	Изображения исполнителей из TheAudioDB
+Artists show up here once the library is synced.	Исполнители появятся здесь после синхронизации медиатеки.
+Ask each time, play them anyway, or leave them out.	Спрашивать каждый раз, всё равно воспроизвести или пропустить.
+Ask each time, take its songs out of the queue, or keep them there.	Спрашивать каждый раз, убрать песни из очереди или оставить их там.
+Asks your own server for an artist's biography when you open the artist (the server may ask Last.fm itself).	Запрашивает у вашего сервера биографию исполнителя при открытии исполнителя (сервер может сам обратиться к Last.fm).
+Automatic, as songs play, when your server has no lyrics or only lyrics without times (also for files on this computer): sends the title, artist, album and length to LRCLIB. Lyrics that are found are kept on this computer, never sent to your server.	Автоматически, по ходу воспроизведения, если на сервере нет текстов или только тексты без меток времени (также для файлов на этом компьютере): отправляет название, исполнителя, альбом и длительность в LRCLIB. Найденные тексты хранятся на этом компьютере и никогда не отправляются на ваш сервер.
+Available offline (click to remove)	Доступно офлайн (нажмите, чтобы убрать)
+Avoid this album	Исключить этот альбом
+Avoid this artist	Исключить этого исполнителя
+Avoid this song	Исключить эту песню
+Avoiding something that is in the queue	Исключение того, что есть в очереди
+Back	Назад
+Back to the current line	Вернуться к текущей строке
+Back to the default look	Вернуть вид по умолчанию
+Back to the playing song	Вернуться к играющей песне
+Back to the queue	Вернуться к очереди
+Bar to the bottom	Панель вниз
+Bar to the top	Панель вверх
+Biographies are switched off.	Биографии отключены.
+Biographies are switched off. Turn a source on in Settings > Online.	Биографии отключены. Включите источник в разделе «Настройки > Онлайн».
+Biography from Wikipedia	Биография из Википедии
+Biography from your server	Биография с вашего сервера
+Bit depth	Разрядность
+Bit rate	Битрейт
+Bold	Жирный
+Boost on (+3.5 dB). Click to mute, hold to turn the boost off	Усиление включено (+3,5 дБ). Нажмите, чтобы отключить звук, удерживайте, чтобы выключить усиление
+CANCEL	ОТМЕНА
+CHECK AGAIN	ПРОВЕРИТЬ СНОВА
+CHECK FOR UPDATES	ПРОВЕРИТЬ ОБНОВЛЕНИЯ
+CHOOSE FILE…	ВЫБРАТЬ ФАЙЛ…
+CLEAR CACHE	ОЧИСТИТЬ КЭШ
+CLEAR LYRICS	ОЧИСТИТЬ ТЕКСТЫ
+CREATE	СОЗДАТЬ
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	Осторожно: этот адрес http, а не https. Всё, включая токен входа, можно прочитать по пути. Используйте https, если сервер не в вашей собственной сети.
+Change how the sound is drawn	Изменить способ отображения звука
+Change them, or add more, in Settings > Shortcuts.	Измените их или добавьте другие в разделе «Настройки > Сочетания клавиш».
+Changelog	История изменений
+Channels	Каналы
+Choose a picture	Выбрать изображение
+Choose a playlist picture	Выбрать изображение плейлиста
+Clear search	Очистить поиск
+Clear the rating	Убрать оценку
+Click a shortcut to change it, + adds another. A key that already means something is refused, and you can go to it.	Нажмите на сочетание, чтобы изменить его; + добавляет ещё одно. Уже занятая клавиша отклоняется, и можно перейти к её действию.
+Click, then press the new keys (Esc cancels)	Нажмите, затем введите новые клавиши (Esc — отмена)
+Close	Закрыть
+Close search	Закрыть поиск
+Codec	Кодек
+Coming later.	Появится позже.
+Connect to a server first	Сначала подключитесь к серверу
+Connecting…	Подключение…
+Could not add the song.	Не удалось добавить песню.
+Could not bring the playlist back.	Не удалось вернуть плейлист.
+Could not create the playlist.	Не удалось создать плейлист.
+Could not delete the playlist.	Не удалось удалить плейлист.
+Could not follow the singing in this song.	Не удалось проследить за пением в этой песне.
+Could not listen to this song.	Не удалось проанализировать эту песню.
+Could not reach LRCLIB	Не удалось связаться с LRCLIB
+Could not remove the duplicates.	Не удалось удалить дубликаты.
+Could not remove the song.	Не удалось удалить песню.
+DELETE	УДАЛИТЬ
+DISMISS	ЗАКРЫТЬ
+DONE	ГОТОВО
+Defaults	По умолчанию
+Delete	Удалить
+Delete playlist	Удалить плейлист
+Delete this profile	Удалить этот профиль
+Delete this widget	Удалить этот виджет
+Disconnected.	Отключено.
+Download updates automatically	Скачивать обновления автоматически
+Downloading for offline…	Скачивание для офлайн-прослушивания…
+Drag	Перетащить
+Drag a widget to move it, drag an edge to resize it. Esc or Enter when you are done.	Перетащите виджет, чтобы переместить его, потяните за край, чтобы изменить размер. Esc или Enter, когда закончите.
+Drag to move. The lock keeps a place. X removes a widget.	Перетащите, чтобы переместить. Замок сохраняет место. Крестик убирает виджет.
+Drop a side widget on the top or bottom of another to stack them. Drag the line between them to resize.	Перетащите боковой виджет на верхнюю или нижнюю часть другого, чтобы сложить их стопкой. Потяните линию между ними, чтобы изменить размер.
+EAT DOWN	ПОГЛОТИТЬ ВНИЗ
+EAT UP	ПОГЛОТИТЬ ВВЕРХ
+EATING DOWN	ПОГЛОЩАЕТ ВНИЗ
+EATING UP	ПОГЛОЩАЕТ ВВЕРХ
+EDIT	ПРАВКА
+EDIT LAYOUT	ИЗМЕНИТЬ МАКЕТ
+EDIT MODE	РЕЖИМ ПРАВКИ
+Eat down	Поглотить вниз
+Eat left	Поглотить влево
+Eat right	Поглотить вправо
+Eat up	Поглотить вверх
+Edit Mode	Режим правки
+Edit mode shortcuts	Сочетания клавиш режима правки
+Edit the biography	Изменить биографию
+Edited by you	Изменено вами
+Equalizer	Эквалайзер
+Equalizer off	Эквалайзер выключен
+Equalizer on	Эквалайзер включён
+Esc or DONE leaves focus mode.	Выйти из режима фокуса можно клавишей Esc или кнопкой «ГОТОВО».
+Every widget is already on screen.	Все виджеты уже на экране.
+Every widget is hidden.	Все виджеты скрыты.
+Everything in it is avoided, so nothing was played.	Всё здесь исключено, поэтому ничего не воспроизведено.
+Favourites	Избранное
+File size	Размер файла
+Fill in the address, user name and password.	Укажите адрес, имя пользователя и пароль.
+Focus in	Фокус
+Focus mode	Режим фокуса
+Focus out	Выйти из фокуса
+Following the singing in this song.	Отслеживание пения в этой песне.
+Format	Формат
+Found a version of these lyrics with times (from LRCLIB).	Найдена версия этого текста с метками времени (из LRCLIB).
+GET A PICTURE	ПОЛУЧИТЬ ИЗОБРАЖЕНИЕ
+GET THE BIOGRAPHY	ПОЛУЧИТЬ БИОГРАФИЮ
+Genre	Жанр
+Get one from Wikipedia: Settings > Online	Получить из Википедии: Настройки > Онлайн
+Getting ready to listen to this song…	Подготовка к анализу этой песни…
+Give the playlist a name.	Дайте плейлисту название.
+Go to the album	Перейти к альбому
+Go to the artist	Перейти к исполнителю
+Hide avoided things in search	Скрывать исключённое в поиске
+History: the songs played last	История: последние воспроизведённые песни
+How the lyrics look	Вид текста песни
+INFO	ИНФО
+In playlists	В плейлистах
+Info	Инфо
+It is kept offline with its album: let the album go to change that.	Сохранена офлайн вместе с альбомом: отпустите альбом, чтобы изменить это.
+Jumping to a line plays	Переход к строке запускает воспроизведение
+KEEP	ОСТАВИТЬ
+Keep them	Оставить их
+Karaoke	Караоке
+Keep offline	Сохранить офлайн
+Keeping a song offline needs a server.	Чтобы сохранить песню офлайн, нужен сервер.
+Keeps a widget in its place; the others move around it.	Удерживает виджет на месте; остальные двигаются вокруг него.
+Kept offline with its album	Сохранена офлайн вместе с альбомом
+Kept offline. Click to let it go	Сохранена офлайн. Нажмите, чтобы отпустить
+LATER	ПОЗЖЕ
+Leave them out	Пропустить их
+LEAVE THEM OUT	ПРОПУСТИТЬ ИХ
+Length	Длительность
+Line height	Высота строки
+Line spacing	Интервал между строками
+Listening to this song…	Анализ этой песни…
+Listens to the song to time each word.	Анализирует песню, чтобы определить время каждого слова.
+Loading lyrics…	Загрузка текста песни…
+Loading the library…	Загрузка медиатеки…
+Local file	Локальный файл
+Lock	Заблокировать
+Looking for a newer version…	Поиск более новой версии…
+Looking for lyrics…	Поиск текста песни…
+Looking…	Поиск…
+Lyric options are back as they were.	Параметры текста песни возвращены как были.
+Lyric options are back to the default.	Параметры текста песни возвращены по умолчанию.
+Lyrics kept from LRCLIB	Тексты, сохранённые из LRCLIB
+Lyrics need the server	Для текста песни нужен сервер
+Makes everything bigger or smaller. Ctrl and plus or minus do the same from anywhere, Ctrl and 0 goes back to 100%.	Делает всё крупнее или мельче. Ctrl и плюс или минус делают то же самое отовсюду, Ctrl и 0 возвращает 100%.
+Mono	Моно
+Move a widget up or down; the others make room.	Переместите виджет вверх или вниз; остальные освободят место.
+Move here	Переместить сюда
+Move here, after	Переместить сюда, после
+Move here, before	Переместить сюда, перед
+MusicBrainz, Wikidata and Wikipedia	MusicBrainz, Wikidata и Википедия
+Muted. Click to unmute	Звук отключён. Нажмите, чтобы включить
+NEW PLAYLIST	НОВЫЙ ПЛЕЙЛИСТ
+NEW PLAYLIST WITH THIS SONG	НОВЫЙ ПЛЕЙЛИСТ С ЭТОЙ ПЕСНЕЙ
+New playlist	Новый плейлист
+New widget	Новый виджет
+Newest version	Новейшая версия
+No file chosen	Файл не выбран
+No lyrics for this song	Для этой песни нет текста
+No lyrics for this song. Settings > Online can look them up.	Для этой песни нет текста. Его можно искать: «Настройки > Онлайн».
+No playlists yet.	Плейлистов пока нет.
+None	Нет
+Not connected to a server.	Нет подключения к серверу.
+Nothing further in the queue can be played now.	Больше ничего в очереди сейчас воспроизвести нельзя.
+Nothing is playing	Ничего не играет
+Nothing is playing.	Ничего не играет.
+Nothing is sent unless its switch is on. Whatever is asked, the service sees your IP address.	Ничего не отправляется, пока не включён соответствующий переключатель. При любом запросе сервис видит ваш IP-адрес.
+Nothing of this artist is in the local library yet.	В локальной медиатеке пока ничего нет от этого исполнителя.
+Nothing playing	Ничего не играет
+OPEN IN SETTINGS	ОТКРЫТЬ НАСТРОЙКИ
+On the list	В списке
+Only a widget at the left or right edge can eat the bar's row	Только виджет у левого или правого края может поглотить строку панели
+Opens the same actions as a menu, and Reset widgets to default.	Открывает те же действия в виде меню и «Сбросить виджеты по умолчанию».
+Play them	Воспроизвести их
+PLAY THEM TOO	ВОСПРОИЗВЕСТИ И ИХ
+Pictures	Изображения
+Pin position	Закрепить положение
+Pin to the sidebar	Закрепить на боковой панели
+Pinned	Закреплено
+Pinned: keeps its place	Закреплено: держит своё место
+Play album	Воспроизвести альбом
+Play all songs	Воспроизвести все песни
+Play favourites	Воспроизвести избранное
+Play from here	Воспроизвести отсюда
+Play next	Воспроизвести следующей
+Play now	Воспроизвести сейчас
+Play playlist	Воспроизвести плейлист
+Play these songs	Воспроизвести эти песни
+Played here	Сыграно здесь
+Playing	Играет
+Playing an album or playlist with avoided songs	Воспроизведение альбома или плейлиста с исключёнными песнями
+Playing the album	Играет альбом
+Playing the artist	Играет исполнитель
+Playing the playlist	Играет плейлист
+Playlist	Плейлист
+Playlist deleted.	Плейлист удалён.
+Playlist name	Название плейлиста
+Playlist picture	Изображение плейлиста
+Playlist picture saved on this computer.	Изображение плейлиста сохранено на этом компьютере.
+Press a key…	Нажмите клавишу…
+Profile name	Название профиля
+REFRESH	ОБНОВИТЬ
+REMOVE	УБРАТЬ
+REMOVE MY PICTURE	УБРАТЬ МОЁ ИЗОБРАЖЕНИЕ
+Remove them	Убрать их
+RESET	СБРОС
+RESET ALL	СБРОСИТЬ ВСЁ
+RESET TO DEFAULT	СБРОСИТЬ ПО УМОЛЧАНИЮ
+RESTART TO UPDATE	ПЕРЕЗАПУСТИТЬ ДЛЯ ОБНОВЛЕНИЯ
+Rating	Оценка
+Rating a song needs a server.	Чтобы оценить песню, нужен сервер.
+Recently added albums show up here.	Недавно добавленные альбомы появятся здесь.
+Remove from favourites	Убрать из избранного
+Remove from the queue	Убрать из очереди
+Remove this shortcut	Убрать это сочетание
+Remove widget (you can add it back)	Убрать виджет (можно вернуть)
+Removed Vizamba from your application menu.	Vizamba убрана из меню приложений.
+Removed from your favourites.	Убрано из избранного.
+Removed the lyrics kept from LRCLIB.	Тексты, сохранённые из LRCLIB, удалены.
+Removed the lyrics kept from LRCLIB. They are looked up again as songs play while the switch is on.	Тексты, сохранённые из LRCLIB, удалены. Они снова ищутся по ходу воспроизведения, пока переключатель включён.
+Removed: click + to add back	Убрано: нажмите +, чтобы вернуть
+Removes a widget. It stays in the list below, to add back.	Убирает виджет. Он остаётся в списке ниже, чтобы его можно было вернуть.
+Removes them from this computer.	Удаляет их с этого компьютера.
+Reset layout to default	Сбросить макет по умолчанию
+Reset widgets to default	Сбросить виджеты по умолчанию
+Right click	Правый щелчок
+SAVE	СОХРАНИТЬ
+SHORTCUTS	СОЧЕТАНИЯ КЛАВИШ
+SHOW ALL	ПОКАЗАТЬ ВСЕ
+SHOW IT	ПОКАЗАТЬ
+SHOW LESS	ПОКАЗАТЬ МЕНЬШЕ
+SHRINK	СЖАТЬ
+SYNCING…	СИНХРОНИЗАЦИЯ…
+Sample rate	Частота дискретизации
+Save the equalizer profile	Сохранить профиль эквалайзера
+Save these settings as a profile	Сохранить эти настройки как профиль
+Saved your changes to the biography.	Изменения биографии сохранены.
+Search	Поиск
+Search albums	Искать альбомы
+Search artists, albums, songs	Искать исполнителей, альбомы, песни
+Search avoided	Искать среди исключённых
+Search results leave out what is avoided.	Результаты поиска не включают исключённое.
+Search this album	Искать в этом альбоме
+Search this playlist	Искать в этом плейлисте
+Server, saved on this computer	Сервер, сохранено на этом компьютере
+Server, streamed	Сервер, потоковая передача
+Settings > Avoided	Настройки > Исключённые
+Settings > Avoided can answer this for you.	«Настройки > Исключённые» может ответить на это за вас.
+Settings > Online	Настройки > Онлайн
+Shrink toward the left	Сжать влево
+Shrink toward the right	Сжать вправо
+Shuffle album	Перемешать альбом
+Shuffle all songs	Перемешать все песни
+Shuffle favourites	Перемешать избранное
+Shuffle playlist	Перемешать плейлист
+Shuffle these songs	Перемешать эти песни
+Sing along now	Подпевай сейчас
+Size on the server	Размер на сервере
+Song info	О песне
+Songs on this computer	Песни на этом компьютере
+Songs you play will be ranked here.	Здесь будет рейтинг песен, которые вы слушаете.
+Vizamba draws its own title bar and window buttons instead of the system's. Takes effect at once.	Vizamba рисует собственную строку заголовка и кнопки окна вместо системных. Действует сразу.
+Vizamba lyrics	Тексты Vizamba
+Source	Источник
+Stack above	Сложить стопкой сверху
+Stack below	Сложить стопкой снизу
+Star a song in the player bar, or in its menu, to add it here.	Отметьте песню звёздочкой в панели плеера или в её меню, чтобы добавить сюда.
+Stays here	Остаётся здесь
+Stereo	Стерео
+Stop avoiding it	Больше не исключать
+Stop avoiding this album	Больше не исключать этот альбом
+Stop avoiding this artist	Больше не исключать этого исполнителя
+Stop avoiding this song	Больше не исключать эту песню
+Stop eating	Перестать поглощать
+Stop keeping it offline	Больше не хранить офлайн
+Surprise me	Удиви меня
+Swap places in the stack	Поменять места в стопке
+Swap with	Поменять с
+Switch Karaoke on to use it.	Включите «Караоке», чтобы использовать.
+Syncing…	Синхронизация…
+TRY AGAIN	ПОВТОРИТЬ
+Tell me when search hides something	Сообщать, когда поиск что-то скрывает
+Text size	Размер текста
+That album is not in the local library and there is no server.	Этого альбома нет в локальной медиатеке, и сервера нет.
+That playlist is not in the local library and there is no server.	Этого плейлиста нет в локальной медиатеке, и сервера нет.
+The accent colour follows the cover of the song that is playing.	Акцентный цвет подстраивается под обложку играющей песни.
+The albums you play most will show up here.	Альбомы, которые вы слушаете чаще всего, появятся здесь.
+The bar cannot grow or shrink this way (it is pinned, or needs room for its controls)	Панель так не может вырасти или уменьшиться (она закреплена или ей нужно место для кнопок)
+The bar needs room for its controls	Панели нужно место для её кнопок
+The bar or this widget is pinned in place	Панель или этот виджет закреплён на месте
+The biography cannot be empty.	Биография не может быть пустой.
+The desktop did not keep the window above the others.	Рабочая среда не удержала окно поверх остальных.
+The library has no songs yet.	В медиатеке пока нет песен.
+The library has not loaded yet.	Медиатека ещё не загружена.
+The library is empty	Медиатека пуста
+The logo's plate and name take the accent colour.	Фон и название логотипа принимают акцентный цвет.
+The password is kept in your system keyring (for example KDE Wallet), not in a file.	Пароль хранится в связке ключей вашей системы (например, KDE Wallet), а не в файле.
+The picture is kept here and uploaded to your server.	Изображение хранится здесь и загружается на ваш сервер.
+The picture stays on this computer only.	Изображение остаётся только на этом компьютере.
+The server accepted the change but its favourites list does not show it.	Сервер принял изменение, но его список избранного его не показывает.
+The server changed while the library was being fetched.	Сервер сменился во время получения медиатеки.
+The server sent no songs, so the library was kept as it was.	Сервер не прислал песен, поэтому медиатека осталась как была.
+The songs on your server have no genre information.	У песен на вашем сервере нет сведений о жанре.
+There are no favourites to play.	Нет избранного для воспроизведения.
+There are no favourites to shuffle.	Нет избранного для перемешивания.
+There is no biography for this artist yet.	Биографии этого исполнителя пока нет.
+There is no room for it. Make the window wider, or delete or narrow another widget first.	Для него нет места. Расширьте окно или сначала удалите или сузьте другой виджет.
+There is nothing to shuffle.	Нечего перемешивать.
+This address is not encrypted (http): use https if the server is not on your own network.	Этот адрес не зашифрован (http): используйте https, если сервер не в вашей собственной сети.
+This artist isn't in your library yet.	Этого исполнителя пока нет в вашей медиатеке.
+This playlist is empty.	Этот плейлист пуст.
+This song has no lyrics.	У этой песни нет текста.
+This song's lyrics already have word times.	У текста этой песни уже есть метки времени слов.
+This song's lyrics have no times.	У текста этой песни нет меток времени.
+Time	Время
+Title	Название
+Turning a switch off stops new lookups. Biographies, pictures and lyrics that are already saved stay on this computer.	Выключение переключателя останавливает новые запросы. Уже сохранённые биографии, изображения и тексты остаются на этом компьютере.
+UNDO	ОТМЕНИТЬ
+Unknown	Неизвестно
+Unpin	Открепить
+Unpin position	Открепить положение
+Unstack	Разложить стопку
+Unstack it first (right-click it), then move it.	Сначала разложите стопку (правый щелчок), затем переместите.
+Unstack, after	Разложить стопку, после
+Unstack, before	Разложить стопку, перед
+Updates are not available on this system.	Обновления недоступны в этой системе.
+Visualizer	Визуализатор
+Volume on. Click to mute, hold to boost	Звук включён. Нажмите, чтобы отключить, удерживайте, чтобы усилить
+Waiting for the lyrics…	Ожидание текста песни…
+Wayland does not let a program keep its own window on top. Use your desktop's own "keep above" (for example the window's right-click menu).	Wayland не позволяет программе держать своё окно поверх других. Используйте функцию «поверх остальных окон» вашей рабочей среды (например, в контекстном меню окна).
+What is avoided is never suggested: it is left out of Home, of the shuffles and of Surprise me. You can still open and play it yourself.	Исключённое никогда не предлагается: его нет на главной странице, при перемешивании и в «Удиви меня». Вы по-прежнему можете сами его открыть и воспроизвести.
+When you ask for a biography: sends the artist's name (and its MusicBrainz id) to MusicBrainz, Wikidata and Wikipedia, which gives the article in your language.	Когда вы запрашиваете биографию: отправляет имя исполнителя (и его идентификатор MusicBrainz) в MusicBrainz, Wikidata и Википедию, которые выдают статью на вашем языке.
+When you ask for a biography: sends the artist's name to TheAudioDB for a picture, if the artist has none.	Когда вы запрашиваете биографию: отправляет имя исполнителя в TheAudioDB за изображением, если у исполнителя его нет.
+You have the newest version.	У вас новейшая версия.
+Your picture was removed from this computer (a copy sent to the server stays there)	Ваше изображение удалено с этого компьютера (копия, отправленная на сервер, остаётся там)
+Your server has no biography for this artist.	На вашем сервере нет биографии этого исполнителя.
+duplicate song	дубликат песни
+its album	её альбом
+its artist	её исполнитель
+that file is not a picture the program can read	этот файл не является изображением, которое программа может прочитать
+the installer of the update failed	установщик обновления завершился с ошибкой
+the playlist has changed meanwhile; open it again	плейлист тем временем изменился; откройте его снова
+the song	песня
+the update could not be unpacked	не удалось распаковать обновление
+the update has no file name	у обновления нет имени файла
+the update has no installer in it	в обновлении нет установщика
+this copy was not installed by Vizamba's installer or started from its AppImage, so it cannot replace itself: download the new version	эта копия не была установлена установщиком Vizamba и не запущена из его AppImage, поэтому не может заменить себя: скачайте новую версию
+this song	эта песня
+updates are not available on this system	обновления недоступны в этой системе
+your server	ваш сервер
+1 album	1 альбом
+1 artist	1 исполнитель
+1 duplicate song	1 дубликат песни
+1 result	1 результат
+1 song	1 песня
+Add “{}” to a playlist	Добавить «{}» в плейлист
+Added the biography. {}	Биография добавлена. {}
+Added “{}” to the queue.	«{}» добавлено в очередь.
+Avoiding “{}”: it will not be suggested.	«{}» исключено и не будет предлагаться.
+Cache cleared: {} freed.	Кэш очищен: освобождено {}.
+Cache folder: {}	Папка кэша: {}
+Choose a picture for “{}”. Without one, the playlist shows a cover made from its songs.	Выберите изображение для «{}». Без него плейлист показывает обложку, собранную из его песен.
+Could not change the application menu entry: {}	Не удалось изменить пункт меню приложений: {}
+Could not change the favourite: {}	Не удалось изменить избранное: {}
+Could not check for updates: {}	Не удалось проверить обновления: {}
+Could not get the biography: {}.{}	Не удалось получить биографию: {}.{}
+Could not keep the album offline: {}	Не удалось сохранить альбом офлайн: {}
+Could not open it: {}	Не удалось открыть: {}
+Could not open the album: {}	Не удалось открыть альбом: {}
+Could not open the playlist: {}	Не удалось открыть плейлист: {}
+Could not save the biography: {}	Не удалось сохранить биографию: {}
+Could not save the picture: {}	Не удалось сохранить изображение: {}
+Could not save the pin: {}	Не удалось сохранить закрепление: {}
+Could not save the rating: {}	Не удалось сохранить оценку: {}
+Could not shuffle: {}	Не удалось перемешать: {}
+Could not update: {}	Не удалось обновить: {}
+Could not use that picture: {}	Не удалось использовать это изображение: {}
+Delete “{}”? The songs stay in your library; the playlist cannot be brought back.	Удалить «{}»? Песни останутся в медиатеке; плейлист вернуть будет нельзя.
+Deleted the profile “{}”. The sliders stay where they are.	Профиль «{}» удалён. Ползунки остаются на местах.
+Download failed: {}	Не удалось скачать: {}
+Downloading Vizamba {}…	Скачивание Vizamba {}…
+Downloading for offline: {}/{}	Скачивание для офлайн-прослушивания: {}/{}
+Downloading version {}…	Скачивание версии {}…
+Installing Vizamba {}…	Установка Vizamba {}…
+Installing version {}…	Установка версии {}…
+Keeping {} offline…	Сохранение офлайн: {}…
+Keeping “{}” offline…	Сохранение «{}» офлайн…
+Library error: {}	Ошибка медиатеки: {}
+Library error: {}. Will try again in a few minutes.	Ошибка медиатеки: {}. Повторная попытка через несколько минут.
+Library synced: {}.	Медиатека синхронизирована: {}.
+Library: {}  ·  last synced {}	Медиатека: {}  ·  последняя синхронизация {}
+No longer avoiding “{}”.	«{}» больше не исключено.
+No songs match “{}”.	Нет песен, подходящих под «{}».
+Nothing avoided matches “{}”.	Среди исключённого нет подходящего под «{}».
+Nothing found for “{}”.	Ничего не найдено по запросу «{}».
+Now playing failed: {}	Не удалось отправить «сейчас играет»: {}
+Playlist picture saved here; the server did not take it: {}	Изображение плейлиста сохранено здесь; сервер его не принял: {}
+REMOVE 1 DUPLICATE	УДАЛИТЬ 1 ДУБЛИКАТ
+REMOVE {} DUPLICATES	УДАЛИТЬ ДУБЛИКАТЫ: {}
+Rating removed from “{}”.	Оценка убрана у «{}».
+Remove from “{}”	Убрать из «{}»
+Removed from “{}”.	Убрано из «{}».
+Removed {} from the queue.	Убрано из очереди: {}.
+SHOW MORE ({} of {})	ПОКАЗАТЬ БОЛЬШЕ ({} из {})
+Saved the equalizer profile “{}”.	Профиль эквалайзера «{}» сохранён.
+Searching for “{}”…	Поиск «{}»…
+Vizamba {} is ready to install.	Vizamba {} готова к установке.
+The library could not be synced, so your saved library is shown: {}	Не удалось синхронизировать медиатеку, поэтому показана сохранённая: {}
+The password could not be kept in the system keyring ({}). You will be asked for it again next time.	Не удалось сохранить пароль в связке ключей системы ({}). В следующий раз его запросят снова.
+The playlist “{}” is back.	Плейлист «{}» восстановлен.
+The profile “{}” is back.	Профиль «{}» восстановлен.
+The update could not be downloaded: {}	Не удалось скачать обновление: {}
+The update was not installed: {}	Обновление не установлено: {}
+This is Vizamba {}	Это Vizamba {}
+Version {} is available.	Доступна версия {}.
+Version {} is available. This copy cannot update itself: download it from the releases page.	Доступна версия {}. Эта копия не может обновиться сама: скачайте её на странице выпусков.
+Version {} is downloaded and checked.	Версия {} скачана и проверена.
+What is new in {}	Что нового в версии {}
+could not keep the picture: {}	не удалось сохранить изображение: {}
+not available. {}	недоступно. {}
+{} albums	Альбомов: {}
+{} artists	Исполнителей: {}
+{} duplicate songs	Дубликатов песен: {}
+{} results	Результатов: {}
+{} songs	Песен: {}
+“{}” has no duplicates.	В «{}» нет дубликатов.
+“{}” is no longer kept offline.	«{}» больше не хранится офлайн.
+“{}” is no longer pinned.	«{}» больше не закреплено.
+“{}” is not on this computer, and it cannot be fetched now.	«{}» нет на этом компьютере, и сейчас его нельзя получить.
+“{}” is pinned to the sidebar.	«{}» закреплено на боковой панели.
+“{}” plays next.	«{}» играет следующей.
+Show / hide Vizamba	Показать / скрыть Vizamba
+Most played albums	Самые прослушиваемые альбомы
+Most played songs	Самые прослушиваемые песни
+Recently added	Недавно добавленные
+Navigation	Навигация
+Page	Страница
+Player bar	Панель плеера
+just now	только что
+Shuffle	Перемешать
+reviewed	проверен
+not reviewed	не проверен
+Local music	Локальная музыка
+Choose the folder with your music	Выберите папку с вашей музыкой
+Found {} in this folder.	В этой папке найдено: {}.
+I'LL ADD A SERVER LATER	Я ДОБАВЛЮ СЕРВЕР ПОЗЖЕ
+Your own music files work without a server. Connect any time in Settings > Server.	Ваши собственные музыкальные файлы работают без сервера. Подключитесь в любое время в разделе «Настройки > Сервер».
+Play the music on this computer	Слушайте музыку с этого компьютера
+Choose the folder where your music files are. Everything in it is added here, and plays straight from the disk.	Выберите папку, где лежат ваши музыкальные файлы. Всё, что в ней есть, добавляется сюда и играет прямо с диска.
+CHOOSE FOLDER	ВЫБРАТЬ ПАПКУ
+CHANGE FOLDER	СМЕНИТЬ ПАПКУ
+SCAN AGAIN	СКАНИРОВАТЬ СНОВА
+Looking for music in this folder…	Поиск музыки в этой папке…
+Downloaded	Скачанное
+Songs you downloaded from your server. They play without it.	Песни, которые вы скачали с вашего сервера. Они играют без него.
+On this computer	На этом компьютере
+More controls	Другие кнопки
+Showing the time left. Click to show the length	Показано оставшееся время. Нажмите, чтобы показать длительность
+Showing the length. Click to show the time left	Показана длительность. Нажмите, чтобы показать оставшееся время
+Lyrics search: {} of {} songs looked at	Поиск по текстам: просмотрено {} из {} песен
+Lyrics search needs your server to look at the lyrics once.	Для поиска по текстам нужен ваш сервер, чтобы один раз прочитать тексты.
+Playing “{}” from {}.	Воспроизводится «{}» с {}.
+Lyrics are still being gathered: {} of {} songs looked at so far.	Тексты ещё собираются: пока просмотрено {} из {} песен.
+There is no next song	Следующей песни нет
+Scroll to change the volume	Прокрутите, чтобы изменить громкость
+Gather lyrics for search	Собирать тексты для поиска
+Asks your own server for the lyrics of your songs, one at a time in the background, and keeps them on this computer so lyrics can be searched instantly.	Запрашивает у вашего сервера тексты ваших песен, по одному в фоне, и хранит их на этом компьютере, чтобы тексты искались мгновенно.
+{} widened so the player bar keeps its controls.	Виджет «{}» расширен, чтобы панель плеера сохранила свои кнопки.
+Go to the search	Перейти к поиску
+SHOW ALL ({} of {})	ПОКАЗАТЬ ВСЕ ({} из {})
+Albums by {}	Альбомы исполнителя {}
+Songs by {}	Песни исполнителя {}
+{} matches	Совпадений: {}
+COPY ERROR LOG	КОПИРОВАТЬ ЖУРНАЛ ОШИБОК
+COPIED	СКОПИРОВАНО
+Sync the library to see your songs, albums and artists here.	Синхронизируйте медиатеку, чтобы увидеть здесь песни, альбомы и исполнителей.
+No genres	Нет жанров
+Nothing is avoided	Ничего не исключено
+Colour and motion	Цвет и движение
+Size	Размер
+This computer	Этот компьютер
+Profile	Профиль
+Online activity	Онлайн-активность
+Online activity needs a server	Для онлайн-активности нужен сервер
+Online activity is off	Онлайн-активность выключена
+Online activity is off.	Онлайн-активность выключена.
+Switch it on to share what you listen to and to see what the others on this server listen to.	Включите, чтобы делиться тем, что вы слушаете, и видеть, что слушают другие на этом сервере.
+SWITCH ON	ВКЛЮЧИТЬ
+Could not ask the server	Не удалось опросить сервер
+Nobody else is listening	Больше никто не слушает
+When someone on your server plays a song, you will see it here.	Когда кто-то на вашем сервере включит песню, вы увидите это здесь.
+Profile needs a server	Для профиля нужен сервер
+You	Вы
+Top artists	Топ исполнителей
+Tells your own server what you are playing now, so the other people on it can see it, and shows you what they play. Switch it off and nothing is sent or asked.	Сообщает вашему серверу, что вы слушаете сейчас, чтобы другие это видели, и показывает, что слушают они. Если выключить, ничего не отправляется и не запрашивается.
+now	сейчас
+{} min ago	{} мин назад
+{} h ago	{} ч назад
+{} d ago	{} дн. назад
+{} plays	Прослушиваний: {}
+1 liked song	1 любимая песня
+{} liked songs	Любимых песен: {}
+1 playlist	1 плейлист
+{} playlists	Плейлистов: {}
+Nothing played yet.	Пока ничего не слушали.
+Play liked songs	Включить любимые песни
+Shuffle liked songs	Перемешать любимые песни
+Online activity is on: click to switch it off	Онлайн-активность включена: нажмите, чтобы выключить
+Online activity is off: click to switch it on	Онлайн-активность выключена: нажмите, чтобы включить
+Most played artists	Самые прослушиваемые исполнители
+Most played genres	Самые прослушиваемые жанры
+Liked songs	Любимые песни
+Press the star on a song and it shows up here.	Нажмите на звезду у песни, и она появится здесь.
+On this server	На этом сервере
+Now playing	Сейчас играет
+Add to “{}”	Добавить в «{}»
+It is already in “{}”.	Это уже есть в «{}».
+Added to “{}”.	Добавлено в «{}».
+“{}” is already pinned.	«{}» уже закреплено.
+This song has no album to pin.	У этой песни нет альбома для закрепления.
+Pin its album	Закрепить альбом
+New playlist with this song	Новый плейлист с этой песней
+Open the playlist	Открыть плейлист
+“{}” could not be played, so it was skipped.	«{}» не удалось воспроизвести, она пропущена.
+“{}” could not be played. Nothing after it can be played now.	«{}» не удалось воспроизвести. После неё сейчас нечего воспроизвести.
+{} songs could not be played, so they were skipped.	Не удалось воспроизвести песен: {}. Они пропущены.
+{} songs could not be played. Nothing after them can be played now.	Не удалось воспроизвести песен: {}. После них сейчас нечего воспроизвести.
+Nothing after it can be played now.	После неё сейчас нечего воспроизвести.
+The sound device was disconnected. Vizamba goes on when one is available.	Звуковое устройство отключено. Vizamba продолжит, когда появится устройство.
+Playing on the sound device in use now.	Воспроизведение на текущем звуковом устройстве.
+The picture for this artist is too large to show.	Изображение этого исполнителя слишком велико для показа.
+The sound device was disconnected, so playback was paused.	Звуковое устройство отключено, поэтому воспроизведение приостановлено.
+This song could not be played. Try it again	Эту песню не удалось воспроизвести. Попробовать снова
+GitHub allows only a few update checks an hour from one network. Try again in {} minutes.	GitHub разрешает лишь несколько проверок обновлений в час из одной сети. Попробуйте снова через {} мин.
+LRCLIB is made by one developer. You can support them:	LRCLIB делает один разработчик. Вы можете его поддержать:
+Activity service	Сервис активности
+Optional: the address of a Vizamba Activity service that runs next to your server and carries live presence. It sees your login's token (not your password) and what you play. Leave it empty to use the server only.	Необязательно: адрес сервиса Vizamba Activity, который работает рядом с вашим сервером и передаёт статус в реальном времени. Он видит токен вашего входа (не пароль) и то, что вы слушаете. Оставьте пустым, чтобы использовать только сервер.
+Connected to the activity service.	Подключено к сервису активности.
+The activity service could not be used: {}	Не удалось использовать сервис активности: {}
+That address is not valid.	Этот адрес недействителен.
+Use https for the activity service unless it is on your own network.	Используйте https для сервиса активности, если он не в вашей собственной сети.
+FOLLOWING	ПОДПИСКИ
+Blocked people	Заблокированные
+UNBLOCK	РАЗБЛОКИРОВАТЬ
+Blocked {}.	{} заблокирован.
+Unblocked {}.	{} разблокирован.
+Block {}	Заблокировать {}
+Unblock {}	Разблокировать {}
+Follow {}	Подписаться на {}
+Stop following {}	Отписаться от {}
+React to {}	Отреагировать на {}
+Like	Нравится
+Fire	Огонь
+Sad	Грусть
+Laugh	Смех
+Set its address in Settings > Online.	Укажите его адрес в разделе «Настройки > Онлайн».
+Nobody you follow is listening	Никто из ваших подписок сейчас не слушает
+Follow people with the button on their row, or switch FOLLOWING off to see everyone.	Подписывайтесь на людей кнопкой в их строке или выключите «ПОДПИСКИ», чтобы видеть всех.
+your song	ваша песня
+The activity service is switched off. Only your server is used.	Сервис активности выключен. Используется только ваш сервер.
+Using https. Checking the activity service…	Используется https. Проверяем сервис активности…
+Checking the activity service…	Проверяем сервис активности…
+Connected to the activity service. Nobody else is listening right now.	Подключено к сервису активности. Сейчас больше никто не слушает.
+Connected to the activity service. {} listening right now.	Подключено к сервису активности. Сейчас слушают: {}.
+Set the address of the activity service in Settings > Online to see profiles.	Укажите адрес сервиса активности в разделе «Настройки > Онлайн», чтобы видеть профили.
+Paused	Пауза
+They share these numbers. Their liked songs and playlists stay private.	Эти цифры открыты для всех. Любимые песни и плейлисты остаются приватными.
+This person shares no profile (or the activity service cannot be reached).	Этот человек не делится профилем (или сервис активности недоступен).
+Loading…	Загрузка…
+{} reacted with {} to “{}”.	{}: реакция {} на «{}».
+Cut all	Вырезать всё
+Copy all	Копировать всё
+Paste	Вставить
+Select all	Выделить всё
+Change your picture	Изменить ваше изображение
+Remove your picture	Убрать ваше изображение
+Choose your picture	Выберите изображение
+Your picture was saved. Everyone using the activity service sees it.	Ваше изображение сохранено. Его видят все, кто пользуется сервисом активности.
+Your picture was removed from the activity service.	Ваше изображение удалено из сервиса активности.
+Set the address of the activity service in Settings > Online to change your picture.	Чтобы изменить изображение, укажите адрес сервиса активности в разделе «Настройки > Онлайн».
+Today	Сегодня
+ACCEPT	ПРИНЯТЬ
+DECLINE	ОТКЛОНИТЬ
+Notifications	Уведомления
+Invite people you follow to listen together.	Приглашайте тех, на кого подписаны, слушать вместе.
+Invite someone you follow	Пригласить того, на кого вы подписаны
+Invite to party	Пригласить на вечеринку
+Invite to the party	Пригласить на вечеринку
+Invite {} to your party	Пригласить {} в вашу вечеринку
+Invited {} to the party.	{} приглашён на вечеринку.
+Leave the party	Покинуть вечеринку
+Make {} the DJ	Сделать {} диджеем
+Nobody to invite. Follow someone first.	Некого приглашать. Сначала подпишитесь на кого-нибудь.
+Open {}'s profile	Открыть профиль {}
+Party	Вечеринка
+Remove {} from the party	Убрать {} из вечеринки
+The party has ended.	Вечеринка закончилась.
+The party is full.	На вечеринке больше нет мест.
+You are the DJ now.	Теперь вы диджей.
+You are the DJ: what you play, everyone hears.	Вы диджей: все слышат то, что включаете вы.
+{} (DJ)	{} (диджей)
+{} invited you to a party	{} приглашает вас на вечеринку
+{} invited you to a party.	{} приглашает вас на вечеринку.
+{} is the DJ now.	Теперь диджей — {}.
+{} is the DJ: you hear what they play.	Диджей — {}: вы слышите то, что он включает.
+{} joined the party.	{}: теперь на вечеринке.
+{} left the party.	{}: больше не на вечеринке.
+Sent {} to {}.	Отправлено: {} → {}.
+More emojis	Ещё эмодзи
+You can't block yourself.	Нельзя заблокировать самого себя.
+Suggestions need the activity service.	Для предложений нужен сервис активности.
+Suggested “{}” to {}.	«{}» предложено: {}.
+{} suggests “{}”.	{} предлагает «{}».
+Suggest to someone	Предложить кому-то
+Suggest to	Предложить:
+Nobody else is in the party.	Больше на вечеринке никого нет.
+Nobody to suggest it to. Follow someone first.	Некому предложить. Сначала подпишитесь на кого-нибудь.
+PLAY	ВОСПРОИЗВЕСТИ
+OPEN	ОТКРЫТЬ
+It was not sent: {}	Не отправлено: {}
+Play	Воспроизвести
+No emoji found.	Эмодзи не найдены.
+Search emoji	Поиск эмодзи
+Nothing new.	Ничего нового.
+Faces	Лица
+People and hands	Люди и руки
+Hearts and signs	Сердца и знаки
+Animals and nature	Животные и природа
+Food and drink	Еда и напитки
+Music and things	Музыка и предметы
+EAT	ПОГЛОТИТЬ
+More	Ещё
+Eat the widget on the left	Поглотить виджет слева
+Eat the widget on the right	Поглотить виджет справа
+Shrink the bar toward the left, giving room back to the widget on the right	Сжать панель влево, вернув место виджету справа
+Shrink the bar toward the right, giving room back to the widget on the left	Сжать панель вправо, вернув место виджету слева
+under {} and {}	под {} и {}
+Open the party widget	Открыть виджет вечеринки
+Close the party widget	Закрыть виджет вечеринки
+There is no room for the party widget. Make the window wider, or narrow another widget first.	Для виджета вечеринки нет места. Расширьте окно или сначала сузьте другой виджет.
+Play “{}”	Воспроизвести «{}»
+Open {}	Открыть {}
+Add the {} widget	Добавить виджет «{}»
+Click to switch it on or off	Нажмите, чтобы включить или выключить
+Click to dismiss	Нажмите, чтобы закрыть
+Play from the matching line	Воспроизвести с найденной строки
+Jump to this line	Перейти к этой строке
+These lyrics have no times	У этого текста нет временных меток
+Seek: click or drag	Перемотка: нажмите или перетащите
+Hide the queue	Скрыть очередь
+Show the queue	Показать очередь
+Move the queue to the right	Переместить очередь вправо
+Move the queue to the left	Переместить очередь влево
+Clear all notifications	Очистить все уведомления
+Open your profile	Открыть ваш профиль
+Open your profile (right-click: leave the party)	Открыть ваш профиль (правый щелчок: покинуть вечеринку)
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your system keyring, not in a file.	Работает с Navidrome, другими серверами OpenSubsonic и Jellyfin. Пароль хранится в системном хранилище ключей, а не в файле.
+This folder cannot be read.	Не удаётся прочитать эту папку.
+1 genre	1 жанр
+{} genres	Жанров: {}
+Plays	Прослушивания
+You are already on this page.	Вы уже на этой странице.
+The shortcut is hidden. Switch it on again in Settings > Appearance.	Кнопка скрыта. Включите её снова в разделе «Настройки > Внешний вид».
+Shrink to the shortcut	Свернуть в кнопку
+{} is already on screen	{} уже на экране
+Shortcut options	Параметры кнопки виджета
+Widget shortcut	Кнопка виджета
+Popup size	Размер окна
+Small	Маленький
+Medium	Средний
+Large	Большой
+HIDE THE SHORTCUT	СКРЫТЬ КНОПКУ
+Background	Фон
+Default	По умолчанию
+Accent	Акцент
+Hide while open	Скрывать, пока открыто
+A button at the bottom right of the page that opens a widget (the equalizer, the lyrics...) in a popup.	Кнопка внизу справа на странице, которая открывает виджет (эквалайзер, текст песни...) во всплывающем окне.
+Close on page click	Закрывать по щелчку на странице
+QR CODE FOR YOUR PHONE	QR-КОД ДЛЯ ТЕЛЕФОНА
+The password is not in the keyring, so there is nothing to put in a code. Press RECONNECT first.	Пароля нет в хранилище ключей, поэтому поместить в код нечего. Сначала нажмите «ПОДКЛЮЧИТЬ СНОВА».
+The code could not be made.	Не удалось создать код.
+Include the Activity service	Добавить сервис активности
+The code holds your password. Anyone who sees it can sign in to your server: close this window when you are done and do not share a picture of it.	Код содержит ваш пароль. Любой, кто его увидит, сможет войти на ваш сервер: закройте это окно, когда закончите, и не делитесь его снимком.
+SIGN IN WITH YOUR PHONE	ВОЙТИ С ПОМОЩЬЮ ТЕЛЕФОНА
+Sign in with your phone	Войти с помощью телефона
+Waiting for your phone…	Ожидание телефона…
+The login goes through {} sealed with a key that is only in this code: the service cannot read it.	Данные входа идут через {}, запечатанные ключом, который есть только в этом коде: сервис не может их прочитать.
+Your phone sent a login. Connect with it?	Телефон прислал данные входа. Подключиться с ними?
+{} as {}	{}, пользователь {}
+Activity service: {}	Сервис активности: {}
+What the phone sent could not be opened. Try again.	Не удалось открыть то, что прислал телефон. Попробуйте ещё раз.
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	Сервис активности слишком старый для передачи входа. Нужна версия 0.3.1 или новее.
+The phone did not answer in five minutes. Close this window and try again.	Телефон не ответил за пять минут. Закройте это окно и попробуйте снова.
+CLOSE	ЗАКРЫТЬ
+Pause between songs	Пауза между песнями
+Silence after a song ends by itself, before the next one starts; up to 5 minutes, 0 is off. Play or Next skips it.	Тишина после того, как песня закончилась сама, перед началом следующей; до 5 минут, 0 — выключено. «Воспроизвести» или «Следующая» её пропускает.
+Fade out and in	Плавное затухание и нарастание
+Overlap	Наложение
+The end of a song plays over the start of the next. Choosing it turns fading off.	Конец одной песни звучит поверх начала следующей. Этот выбор отключает затухание.
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	Песни не могут накладываться через паузу. Чтобы включить наложение, поставьте паузу на 0.
+Next song in {}	Следующая песня через {}
+Click to type the volume	Нажмите, чтобы ввести громкость
+Paused · next song in {}	Пауза · следующая песня через {}
+Repeats in {}	Повтор через {}
+Paused · repeats in {}	Пауза · повтор через {}
+Sign in with a code	Вход по коду
+Set up your phone	Настроить телефон
+Shows a code your phone scans: the address, user name and password are typed in for it.	Показывает код для сканирования телефоном: адрес, имя пользователя и пароль введутся сами.
+Connect to a server first.	Сначала подключитесь к серверу.
+Shows a code your phone scans to send its login here; nothing is typed on this computer.	Показывает код, который сканирует телефон, чтобы прислать сюда свои данные входа; на этом компьютере ничего вводить не нужно.
+Press “Sign in a computer” and point the camera at this code.	Нажмите «Войти на компьютере» и наведите камеру на этот код.
+Open Vizamba on your phone.	Откройте Vizamba на телефоне.
+On its first screen press “Scan a code from your computer” and point the camera here.	На первом экране нажмите «Сканировать код с компьютера» и наведите камеру сюда.
+The login is typed in for you: press Connect on the phone.	Данные входа введутся сами: нажмите «Подключить» на телефоне.
+Computer	Компьютер
+Phone	Телефон
+Your other device	Ваше другое устройство
+Nothing is playing here.	Здесь ничего не играет.
+Music files on this computer cannot move to another device.	Музыкальные файлы с этого компьютера нельзя перенести на другое устройство.
+{} sent its music here.	{}: музыка передана сюда.
+{} is not there any more.	{} больше не на связи.
+Could not reach your other device: {}	Не удалось связаться с другим устройством: {}
+Asked {} for its music.	Запрошена музыка с устройства {}.
+Play on another device	Воспроизвести на другом устройстве
+Play “{}” on	Воспроизвести «{}» на
+The Activity service needs version 0.4.0 or newer for this.	Для этого нужен сервис активности версии 0.4.0 или новее.
+No other device is here. Open Vizamba on your phone, signed in as you.	Других устройств нет. Откройте Vizamba на телефоне под своей учётной записью.
+Paused: {}	На паузе: {}
+PLAY THERE	ИГРАТЬ ТАМ
+PLAY HERE	ИГРАТЬ ЗДЕСЬ
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	Переносите музыку между компьютером и телефоном. Имя этого устройства и текущая песня отправляются в ваш сервис активности, даже если онлайн-активность выключена; их видит только ваша учётная запись.
+Show this device to my other devices	Показывать это устройство другим моим устройствам
+Name of this device	Имя этого устройства
+What your other devices call it.	Так его называют ваши другие устройства.
+Play on…	Воспроизвести на…
+Your devices	Ваши устройства
+Nothing came from {}.	От {} ничего не пришло.
+Sent your music to {}.	Музыка отправлена на {}.
+If it does not start, open Vizamba there.	Если не заиграет, откройте там Vizamba.
+{} songs stayed here (music files, or over 200).	Остались здесь (музыкальные файлы или сверх 200): {}.
+Looking for your devices…	Поиск ваших устройств…
+Needs a server and the Activity service: set its address in Settings > Online.	Нужны сервер и сервис активности: укажите его адрес в разделе «Настройки > Онлайн».
+On your phone open Vizamba: Profile, the gear, Sign in with a code.	Откройте Vizamba на телефоне: «Профиль», шестерёнка, «Вход по коду».
+Press Send on the phone, then Connect here.	Нажмите «Отправить» на телефоне, затем «Подключить» здесь.
+Puts {} in the code too.	Добавляет в код и {}.
+Sent “{}” to {}.	«{}» отправлено на {}.
+This replaces {} as {} on this computer.	Это заменит {} (пользователь {}) на этом компьютере.
+Song menu	Меню песни
+Put away until the window is wider: {}	Убрано, пока окно не станет шире: {}
+Player bar animation	Анимация панели плеера
+How the colour behind the player bar moves.	Как движется цвет за панелью плеера.
+Aurora	Северное сияние
+Orbit	Орбита
+Waves	Волны
+Breathe	Дыхание
+Accent, moving colour and the player bar	Акцент, движущийся цвет и панель плеера
+Activity	Активность
+Automatic actions	Автоматические действия
+Biographies, pictures and lyrics from the internet	Биографии, изображения и тексты из интернета
+Colour behind the player bar, the full-screen lyrics and the small window.	Цвет за панелью плеера, полноэкранным текстом и маленьким окном.
+Connection	Подключение
+Defaults restored.	Значения по умолчанию восстановлены.
+Folder	Папка
+Glow strength	Сила свечения
+How big everything is drawn	Насколько крупно всё отображается
+How often Vizamba fetches new songs, albums and artists from your server. An empty library is always filled when you start Vizamba.	Как часто Vizamba получает новые песни, альбомы и исполнителей с вашего сервера. Пустая медиатека всегда заполняется при запуске Vizamba.
+How strong the player bar's colour is.	Насколько насыщен цвет панели плеера.
+Information lookups	Поиск информации
+Library sync	Синхронизация медиатеки
+Loudness levelling	Выравнивание громкости
+Move music between your own devices	Перенос музыки между вашими устройствами
+Moving colour	Движущийся цвет
+Animations	Анимация
+Things move to their new place instead of jumping.	Элементы плавно переезжают на новое место, а не перескакивают.
+Pointer light	Подсветка указателя
+The edges of buttons light up near the pointer.	Края кнопок подсвечиваются рядом с указателем.
+Pets	Питомцы
+Show a pet	Показывать питомца
+A cat or a dog follows your pointer.	Кошка или собака ходит за указателем.
+Which pet	Какой питомец
+Cats	Кошки
+Dogs	Собаки
+Ginger cat	Рыжая кошка
+Black cat	Чёрная кошка
+Brown and cream cat	Коричнево-кремовая кошка
+Grey and pink cat	Серо-розовая кошка
+White cat	Белая кошка
+Silver tabby cat	Серебристая полосатая кошка
+Golden retriever	Золотистый ретривер
+Akita	Акита
+Great Dane	Немецкий дог
+Schnauzer	Шнауцер
+Saint Bernard	Сенбернар
+Siberian husky	Сибирский хаски
+Speed	Скорость
+Slow	Медленно
+Normal	Обычно
+Fast	Быстро
+Distance from the pointer	Расстояние до указателя
+Near	Близко
+Far	Далеко
+Switch Show a pet on to choose.	Чтобы выбрать, включите «Показывать питомца».
+Music files on this computer	Музыкальные файлы на этом компьютере
+Music sources	Источники музыки
+Next release	Следующая версия
+No folder is chosen.	Папка не выбрана.
+Offline files	Офлайн-файлы
+Pass a login between your computer and phone	Передача входа между компьютером и телефоном
+Pause when the output goes away	Пауза при отключении вывода звука
+Pauses, fades and overlaps between songs	Паузы, затухания и наложения между песнями
+Player bar glow	Свечение панели плеера
+Previous versions	Предыдущие версии
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain: выравнивает громкость между песнями, по трекам или по альбомам.
+Restore defaults	Вернуть значения по умолчанию
+Sound quality	Качество звука
+Storage	Хранилище
+Switch Moving colour on to choose one.	Чтобы выбрать, включите «Движущийся цвет».
+Switch Player bar glow on to choose one.	Чтобы выбрать, включите «Свечение панели плеера».
+Switch Player bar glow on to set it.	Чтобы настроить, включите «Свечение панели плеера».
+The colour behind covers, headers and the player bar keeps moving.	Цвет за обложками, заголовками и панелью плеера остаётся в движении.
+The language of every word	Язык всех текстов
+The room songs may take on this computer	Сколько места песни могут занимать на этом компьютере
+Transitions	Переходы
+Unplugging the headphones, or losing the sound device, pauses the music. Off: it goes on through the device in use then.	Если отключить наушники или потерять звуковое устройство, музыка встанет на паузу. Выключено: она продолжит играть на том устройстве, которое используется.
+What Vizamba does by itself	Что Vizamba делает сама
+What is kept to play without the server	Что хранится для воспроизведения без сервера
+What others see, and the Activity service	Что видят другие, и сервис активности
+When your library is fetched from the server	Когда медиатека загружается с сервера
+Your server, user name and password	Ваш сервер, имя пользователя и пароль
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	Команда «стоп» с гарнитуры, из машины или другой программы ничего не делает; пауза по-прежнему работает.
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	Песня затихает в конце, а следующая плавно нарастает. Этот выбор отключает наложение и умное затухание.
+By album	По альбому
+By track	По треку
+Converted format	Формат преобразования
+Custom	Свой
+Custom bit rate	Свой битрейт
+Ignore remote stop	Игнорировать удалённую остановку
+Keep Repeat One	Сохранять повтор одной песни
+Levelling preamp	Предусиление выравнивания
+Longest smart fade	Самое долгое умное затухание
+Loudness levelling and streaming quality	Выравнивание громкости и качество потока
+Makes levelled songs louder or quieter.	Делает выровненные песни громче или тише.
+Next and Previous while paused stay paused.	«Следующая» и «Предыдущая» на паузе не снимают паузу.
+Off	Выкл.
+On	Вкл.
+Original (no limit)	Оригинал (без ограничения)
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	Подбирает каждое наложение по громкости конца одной песни и начала следующей. Пока песня не измерена, действует «Наложение»; альбомы без пауз не затрагиваются.
+Remember it	Запомнить
+Repeat One after closing	Повтор одной песни после закрытия
+Repeat all	Повторять всё
+Skipping keeps the pause	Переход сохраняет паузу
+Skipping with Repeat One	Переход при повторе одной песни
+Smart fade	Умное затухание
+Stop after this song	Остановить после этой песни
+Streaming quality	Качество потока
+Switch Smart fade on to set it.	Чтобы настроить, включите «Умное затухание».
+The format the server converts to when a limit applies.	Формат, в который сервер преобразует песни, если задано ограничение.
+The highest bit rate asked of the server. Original sends your files as they are.	Наибольший битрейт, запрашиваемый у сервера. «Оригинал» отправляет файлы как есть.
+Turn it off	Выключить
+What Next or Previous does to Repeat One.	Что «Следующая» или «Предыдущая» делает с повтором одной песни.
+Whether it is still on the next time Vizamba starts.	Останется ли он включён при следующем запуске Vizamba.
+Outputs	Выводы звука
+Own settings for headphones, speakers and other outputs	Свои настройки для наушников, колонок и других выводов
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	Вывод без своих настроек использует настройки страниц «Переходы» и «Качество звука», а также эквалайзер.
+Looking for your outputs…	Поиск выводов звука…
+Own settings	Свои настройки
+Uses the default settings	Использует настройки по умолчанию
+In use	Используется
+Use the default settings	Использовать настройки по умолчанию
+Off: this output has its own transitions, levelling and equalizer.	Выключено: у этого вывода свои переходы, выравнивание и эквалайзер.
+Equalizer bands	Полосы эквалайзера
+Gives this output the bands the equalizer shows now.	Задаёт этому выводу те полосы, что эквалайзер показывает сейчас.
+USE THE CURRENT ONES	ВЗЯТЬ ТЕКУЩИЕ
+Advanced	Дополнительно
+All offline files	Все офлайн-файлы
+All settings are back to their defaults.	Все настройки сброшены к значениям по умолчанию.
+Artist details	Сведения об исполнителях
+CANCEL WAITING	ОТМЕНИТЬ ОЖИДАЮЩИЕ
+CLEAR	ОЧИСТИТЬ
+Choose where songs are kept	Выберите, где хранить песни
+Clean-up	Очистка
+Covers on this computer	Обложки на этом компьютере
+Detailed logging	Подробный журнал
+Diagnostics	Диагностика
+Download queue	Очередь загрузок
+Downloads	Загрузки
+Downloads at once	Одновременных загрузок
+Draws a line around every box.	Рисует линию вокруг каждого блока.
+Esc cancels.	Esc отменяет.
+Esc keeps the folder as it is.	Esc оставляет папку как есть.
+Fetched as soon as you open an album or playlist, so it starts at once.	Загружается, как только вы открываете альбом или плейлист, чтобы начать сразу.
+Files nothing refers to: {}	Файлы, которые ничем не используются: {}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline and the queue are never removed.	Прослушанные песни, которые вы можете включить снова; давно не игравшие удаляются первыми. Сохранённое офлайн и очередь никогда не удаляются.
+First song of a list you open	Первая песня открытого списка
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	Для песен, сохранённых офлайн, отдельно от качества потока. При изменении они загружаются заново.
+Free the room taken by pictures and details	Освободить место, занятое изображениями и сведениями
+Full-size covers	Полноразмерные обложки
+GO ON	ПРОДОЛЖИТЬ
+How many of the coming songs are fetched while one plays.	Сколько следующих песен загружается, пока играет текущая.
+Image cache	Кэш изображений
+Images	Изображения
+Keep chosen playlists	Хранить выбранные плейлисты
+Keep covers on this computer	Хранить обложки на этом компьютере
+Keep favourites offline	Хранить избранное офлайн
+Keep newest albums	Хранить новейшие альбомы
+Keep songs in {}? Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	Хранить песни в {}? Перенесите всё загруженное или только песни, сохранённые офлайн (остальное загрузится снова, когда понадобится).
+Kept by rule	Сохранено по правилам
+Kept by you {} · by rules {} · recently played {} · covers {}	Сохранено вами {} · по правилам {} · недавние {} · обложки {}
+Layout outlines	Контуры макета
+Loading ahead	Предзагрузка
+Logs and figures for finding problems	Журналы и показатели для поиска проблем
+MOVE EVERYTHING	ПЕРЕНЕСТИ ВСЁ
+Most space for automatic files	Предел места для автоматических файлов
+Moving the songs…	Перенос песен…
+Never	Никогда
+New favourites are downloaded.	Новое избранное загружается.
+Next songs	Следующие песни
+No limit	Без ограничения
+ONLY KEPT SONGS	ТОЛЬКО СОХРАНЁННЫЕ
+Off: covers are fetched again after Vizamba has been closed.	Выключено: после закрытия Vizamba обложки загружаются заново.
+Only recently played songs; what you keep offline stays.	Только недавно игравшие песни; сохранённое офлайн остаётся.
+PAUSE ALL	ПРИОСТАНОВИТЬ ВСЕ
+Playback figures	Показатели воспроизведения
+Put every setting back to its default?	Вернуть все настройки к значениям по умолчанию?
+Quality of kept songs and how many download at once	Качество сохранённых песен и число одновременных загрузок
+Quality of saved files	Качество сохранённых файлов
+REMOVE ALL	УДАЛИТЬ ВСЁ
+RETRY FAILED	ПОВТОРИТЬ НЕУДАЧНЫЕ
+Recently played songs	Недавно игравшие песни
+Remove every offline file ({})? This cannot be undone.	Удалить все офлайн-файлы ({})? Это нельзя отменить.
+Remove files not played for	Удалять файлы, не игравшие
+Reset	Сброс
+Reset all settings	Сбросить все настройки
+SAVE THE LOG	СОХРАНИТЬ ЖУРНАЛ
+Save the log	Сохранить журнал
+Saves a file without passwords, tokens or addresses. Nothing is sent.	Сохраняет файл без паролей, токенов и адресов. Ничего не отправляется.
+Share a log	Поделиться журналом
+Sharper covers that take more room and data.	Более чёткие обложки, которым нужно больше места и трафика.
+Shows the engine's figures in a corner.	Показывает показатели движка в углу.
+Song details from the internet	Сведения о песнях из интернета
+Space for playback	Место для воспроизведения
+Space for recently played	Место для недавно игравших
+Space used	Занятое место
+Start over with the defaults	Начать заново со значениями по умолчанию
+The albums added to your server last.	Альбомы, добавленные на сервер последними.
+The log could not be saved.	Не удалось сохранить журнал.
+The log is saved. Send it to the developer if you want to; nothing was sent.	Журнал сохранён. При желании отправьте его разработчику; сам он никуда не отправлен.
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	Текущая песня и предзагруженные: когда место закончится, предзагрузка прекратится.
+The songs are in their new place.	Песни на новом месте.
+The songs could not be moved; the folder is unchanged.	Не удалось перенести песни; папка не изменилась.
+USE THE USUAL ONE	ВЗЯТЬ ОБЫЧНУЮ
+Unused files	Неиспользуемые файлы
+Unused images	Неиспользуемые изображения
+What is fetched before it is needed	Что загружается заранее
+Where songs are kept	Где хранятся песни
+Writes much more to the log, to find a problem.	Пишет в журнал гораздо больше, чтобы найти проблему.
+{} downloading, {} waiting, {} failed	загружается: {}, ожидает: {}, с ошибкой: {}
+{} freed.	Освобождено: {}.
+{} months	Месяцев: {}
+{} on this computer	{} на этом компьютере
+{} that cannot be brought back without downloading again.	{}: без повторной загрузки это не вернуть.
+No setting matches “{}”.	Нет настроек по запросу «{}».
+Not applied yet	Ещё не применено
+Not connected	Не подключено
+Reset to default	Сбросить к значению по умолчанию
+Search settings	Поиск в настройках
+available offline	доступно офлайн
+Downloading: {} of {}	Загружается: {} из {}
+Increase	Увеличить
+Decrease	Уменьшить
+Example song	Пример песни
+Example artist	Пример исполнителя
+DISCARD	ОТМЕНИТЬ ИЗМЕНЕНИЯ
+Playlist picture saved and sent to the server. Your phone shows it after its next library sync.	Изображение плейлиста сохранено и отправлено на сервер. Телефон покажет его после следующей синхронизации медиатеки.
+Your picture was removed from this computer and from your server.	Ваше изображение удалено с этого компьютера и с сервера.
+Removed here; the server kept its copy: {}	Удалено здесь; на сервере осталась копия: {}
+Themes	Темы
+Colours, fonts and your own themes	Цвета, шрифты и ваши собственные темы
+Elegant	Элегантная
+Playful	Игривая
+Minimalist	Минимализм
+Brutalist	Брутализм
+My theme	Моя тема
+Brightness	Яркость
+Dark	Тёмная
+Light	Светлая
+Your own theme is as bright as the background you pick.	Ваша тема настолько светлая, насколько светлый выбранный вами фон.
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	Если включён «Акцентный цвет из обложки» (Внешний вид > Цвет и движение), акцент следует за песней; если выключен, берётся из темы.
+Text	Текст
+Corners	Углы
+Sharp	Острые
+Soft	Мягкие
+Round	Круглые
+Thick borders	Толстые рамки
+The text would be too hard to read on this background.	Текст на этом фоне было бы слишком трудно читать.
+The accent would hardly show on this background.	Акцент на этом фоне был бы почти не виден.
+Removed those lyrics from this song.	Этот текст убран у песни.
+Lyrics are allowed on this song again.	Для этой песни снова разрешён текст.
+Could not remove the lyrics: {}	Не удалось убрать текст: {}
+Could not bring the lyrics back: {}	Не удалось вернуть текст: {}
+Lyrics from LRCLIB. If they belong to another song, take them off this one.	Текст из LRCLIB. Если он от другой песни, уберите его отсюда.
+Lyrics from your server. Taking them off hides them on this computer; the server keeps them.	Текст с вашего сервера. Если его убрать, он скроется на этом компьютере, но останется на сервере.
+You took the lyrics off this song.	Вы убрали текст этой песни.
+You took the lyrics off this song. Song info brings them back.	Вы убрали текст этой песни. Вернуть его можно в разделе «О песне».
+REMOVE THESE LYRICS	УБРАТЬ ЭТОТ ТЕКСТ
+BRING LYRICS BACK	ВЕРНУТЬ ТЕКСТ
+Apply or discard your changes before leaving this page.	Примените или отмените изменения, прежде чем уйти с этой страницы.
+Change it or discard it before leaving this page.	Измените или отмените это, прежде чем уйти с этой страницы.
+The DJ controls the music	Музыкой управляет диджей
+The DJ controls the music. Leave the party to play your own.	Музыкой управляет диджей. Чтобы включить свою, покиньте вечеринку.
+Followers	Подписчики
+Following	Подписки
+Nobody follows you yet.	На вас пока никто не подписан.
+You follow nobody yet.	Вы пока ни на кого не подписаны.
+Nobody yet.	Пока никого.
+Set the address of the activity service in Settings > Online.	Укажите адрес сервиса активности в разделе «Настройки > Онлайн».
+The activity service has to be version 0.5.0 or newer to list another person's followers.	Чтобы показать подписчиков другого человека, нужен сервис активности версии 0.5.0 или новее.
+1 artist has no biography saved here. Get it from your server?	У 1 исполнителя здесь нет биографии. Получить её с вашего сервера?
+{} artists have no biography saved here. Get them from your server?	Исполнителей без биографии: {}. Получить их биографии с вашего сервера?
+Also save your server's lyrics for all songs	Сохранить также тексты всех песен с вашего сервера
+Artists still empty: {}.	Исполнителей без данных: {}.
+Songs without timed lyrics: {}.	Песен без синхронизированного текста: {}.
+Ask Wikipedia and TheAudioDB	Спросить Wikipedia и TheAudioDB
+Sends artists' names and switches these lookups on.	Отправляет имена исполнителей и включает эти запросы.
+Ask LRCLIB	Спросить LRCLIB
+Sends titles and artists and switches this lookup on.	Отправляет названия и исполнителей и включает этот запрос.
+Don't ask again	Больше не спрашивать
+Settings > Online > Information lookups changes this.	Это меняется в разделе «Настройки > Онлайн > Поиск информации».
+Ask	Спрашивать
+Always	Всегда
+Filling in	Заполнение
+Fill artists from your server	Заполнять исполнителей с вашего сервера
+Then from the internet	Затем из интернета
+Save lyrics for all songs ahead	Заранее сохранять тексты всех песен
+{} of {}	{} из {}
+Stop	Остановить
+Empty artists	Исполнители без данных
+Artists missing a biography or a picture: {}	Исполнителей без биографии или изображения: {}
+Get now	Получить сейчас
+Filling in stopped: the other side could not be reached. It goes on at the next start.	Заполнение остановлено: не удалось связаться с источником. Оно продолжится при следующем запуске.
+Finished filling in what was missing.	Всё недостающее заполнено.
+After a sync, for artists with nothing saved here.	После синхронизации, для исполнителей, о которых здесь ничего не сохранено.
+For what the server leaves empty, from the lookups that are switched on.	Для того, что сервер оставил пустым, с помощью включённых запросов.
+Your server's lyrics are saved on this computer, so they show at once. LRCLIB is asked as chosen above.	Тексты с вашего сервера сохраняются на этом компьютере и показываются сразу. LRCLIB запрашивается, как выбрано выше.
+GET	ПОЛУЧИТЬ
+NOT NOW	НЕ СЕЙЧАС
+STOP	ОСТАНОВИТЬ
+GET NOW	ПОЛУЧИТЬ СЕЙЧАС
+Filling now	Идёт заполнение
+Nothing is missing.	Всё на месте.
+Disconnect	Отключить
+Disconnect from {}?	Отключиться от {}?
+Esc keeps you in your party. The invitation waits in the Party widget.	Esc оставит вас на вашей вечеринке. Приглашение ждёт в виджете вечеринки.
+JOIN	ПРИСОЕДИНИТЬСЯ
+Keep playing	Продолжать воспроизведение
+Keep songs kept offline	Оставить песни, сохранённые офлайн
+LEAVE AND JOIN	ВЫЙТИ И ПРИСОЕДИНИТЬСЯ
+Leave the party you are in to join {}'s?	Покинуть вашу вечеринку и присоединиться к вечеринке {}?
+Library synced, but “{}” isn't on your server.	Медиатека синхронизирована, но «{}» нет на вашем сервере.
+Library synced. “{}” is in it now.	Медиатека синхронизирована. «{}» теперь в ней.
+Music from this server stops, and its songs leave the queue.	Музыка с этого сервера остановится, а его песни уйдут из очереди.
+STAY	ОСТАТЬСЯ
+Syncing your library…	Синхронизация медиатеки…
+Syncing your library… {}	Синхронизация медиатеки… {}
+The library can't be synced without a server.	Без сервера медиатеку не синхронизировать.
+The library could not be synced: {}	Не удалось синхронизировать медиатеку: {}
+The sound moved to another output, so playback was paused.	Звук перешёл на другой вывод, поэтому воспроизведение приостановлено.
+The sound moves to another output that is there: you chose it, the system's default changed, or a new device took over.	Звук переходит на другой доступный вывод: вы его выбрали, сменился системный вывод по умолчанию или подключилось новое устройство.
+They stay on this computer for when you connect again. Off: they are deleted.	Они останутся на этом компьютере до следующего подключения. Выключено: они удаляются.
+This computer's copy of the library is removed.	Копия медиатеки на этом компьютере удаляется.
+When the output device changes	Когда меняется устройство вывода
+You leave the party.	Вы покидаете вечеринку.
+Your saved password is deleted from the keyring.	Сохранённый пароль удаляется из хранилища ключей.
+{} suggests “{}”, but it isn't on your server.	{} предлагает «{}», но этой песни нет на вашем сервере.
+“{}” isn't on your server.	«{}» нет на вашем сервере.
+That invitation is no longer open.	Это приглашение больше не действует.
+Add from your library	Добавить из медиатеки
+Add to the end of the queue	Добавить в конец очереди
+Everyone	Все
+Like everyone	Как всем
+Nothing	Ничего
+Open the Party widget	Открыть виджет вечеринки
+Party · {} listening · DJ: {}	Вечеринка · слушают: {} · диджей: {}
+Suggest only	Только предлагать
+Suggested · {}	Предложено · {}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	Предложения ждут в очереди, пока вы их не примете или не отклоните; добавленные песни сразу встают в конец.
+Take it back	Отозвать
+The DJ isn't taking songs from the party now.	Диджей сейчас не принимает песни от вечеринки.
+Took back “{}”.	«{}» отозвано.
+Turn it down	Отклонить
+Waiting for the DJ	Ждёт диджея
+Who may add	Кто может добавлять
+Who may add to your queue	Кто может добавлять в вашу очередь
+You have {} open suggestions. Wait for the DJ, or take one back in the queue.	Ваших открытых предложений: {}. Дождитесь диджея или отзовите одно из них в очереди.
+You're the DJ · {} listening	Вы диджей · слушают: {}
+Your suggestions · {} of {}	Ваши предложения · {} из {}
+{} added “{}” to the queue.	{}: «{}» добавлено в очередь.
+{} and {} others	{} и ещё {}
+Add to the DJ's queue	Добавить в очередь диджея
+Suggest to the DJ	Предложить диджею
+{}'s queue	Очередь {}
+Cleared {} suggestions.	Убрано предложений: {}.
+Paused here · Play rejoins {}	Пауза здесь · «Воспроизвести» вернёт к {}
+SHOW ALL ({})	ПОКАЗАТЬ ВСЕ ({})
+That song couldn't be added. It stays in the list.	Не удалось добавить эту песню. Она остаётся в списке.
+The party is over. Your own queue is back.	Вечеринка закончилась. Ваша очередь вернулась.
+{} and 1 other	{} и ещё 1
+{} isn't taking songs from you now.	{} больше не принимает от вас песни.
+{} lets you add songs to the queue now.	{} теперь разрешает вам добавлять песни в очередь.
+{} lets you suggest songs now.	{} теперь разрешает вам предлагать песни.
+{} turned down “{}”.	{}: «{}» отклонено.
+Leave the party? {} becomes the DJ.	Покинуть вечеринку? Диджеем станет {}.
+LEAVE	ПОКИНУТЬ
+Esc keeps you in the party.	Esc оставит вас на вечеринке.
+A new body font takes over when Vizamba starts again; titles change at once.	Новый шрифт текста начнёт действовать после перезапуска Vizamba; заголовки меняются сразу.
+A new theme of your own, starting from the one shown	Новая собственная тема на основе показанной
+A notice on a floating surface	Уведомление на плавающей поверхности
+Body font	Шрифт текста
+Borders	Рамки
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	Встроенные темы сохраняют свои шрифты и цвета. Чтобы их изменить, нажмите «Новая тема»: она начнётся как копия показанной.
+Close the picker	Закрыть палитру
+Colours	Цвета
+Delete this theme	Удалить эту тему
+Deleted the theme “{}”.	Тема «{}» удалена.
+Effects	Эффекты
+Everything else: lists, buttons, settings.	Всё остальное: списки, кнопки, настройки.
+Faint text	Бледный текст
+Floating surfaces	Плавающие поверхности
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	Шрифты: Inter, Fraunces, Baloo 2, Space Grotesk и IBM Plex Sans, все свободные (SIL Open Font License).
+Frames and outlines twice as thick, as Brutalist has them.	Рамки и контуры вдвое толще, как в теме «Брутализм».
+Gradients	Градиенты
+How strongly they glow and whether they move is in Appearance > Colour and motion.	Сила свечения и движение настраиваются в разделе «Внешний вид > Цвет и движение».
+Midnight Radio	Полуночное радио
+Name of the theme	Название темы
+New theme	Новая тема
+Page names and the names of albums, artists and playlists.	Названия страниц, альбомов и плейлистов, имена исполнителей.
+Panels	Панели
+Pick a colour	Выбрать цвет
+Readable: at least {} : 1 is needed here.	Читается: здесь нужно не менее {} : 1.
+Shape	Форма
+Supporting text	Вспомогательный текст
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	Свечение за заголовками страниц и цвета, плывущие по панели плеера. Выключено: ровные поверхности и спокойный оттенок на панели.
+Theme {}	Тема {}
+Title font	Шрифт заголовков
+Too faint: at least {} : 1 is needed here.	Слишком бледно: здесь нужно не менее {} : 1.
+Type	Шрифты
+Use {}	Использовать {}
+Worked out from them	Получены из них
+Your theme	Ваша тема
+PRIMARY	ГЛАВНАЯ
+SECONDARY	ВТОРИЧНАЯ
+QUIET	СПОКОЙНАЯ
+Apply or discard the changes to “{}” first.	Сначала примените или отмените изменения в «{}».
+Added “{}”. Press APPLY to use it.	«{}» добавлена. Чтобы включить её, нажмите «ПРИМЕНИТЬ».
+Ocean	Океан
+Forest	Лес
+Sunset	Закат
+Neon	Неон
+Rounded	Скруглённые
+Soft corners	Мягкие углы
+Serif titles	Заголовки с засечками
+Yours	Ваши
+No theme has that yet.	Таких тем пока нет.
+All	Все
+Your picture	Ваше изображение
+Needs a server and the Activity service.	Нужны сервер и сервис активности.
+The sign-in goes through your Activity service. Type its address; your phone has to use the same one.	Вход идёт через ваш сервис активности. Введите его адрес; телефон должен использовать тот же сервис.
+SHOW CODE	ПОКАЗАТЬ КОД
+CHANGE ADDRESS	СМЕНИТЬ АДРЕС
+Set the activity service's address in Settings first.	Сначала укажите в настройках адрес сервиса активности.
+The Activity service could not be used: {}	Не удалось использовать сервис активности: {}
+Choose the folder with your music to see your songs, albums and artists here.	Выберите папку с музыкой, чтобы увидеть здесь свои песни, альбомы и исполнителей.
+Could not save the playlist.	Не удалось сохранить плейлист.
+Its files are no longer in your music folder.	Его файлов больше нет в вашей папке с музыкой.
+The server cannot hold files from this device.	Сервер не может хранить файлы с этого устройства.
+Only songs in your library can go into a playlist.	В плейлист можно добавить только песни из вашей медиатеки.
+Created “{}”.	«{}» создан.
+Removed {} from “{}”.	Убраны дубликаты: {} («{}»).
+The DJ is playing a file only they have	Диджей играет файл, который есть только у него
+LOCAL	ЛОКАЛЬНО
+CHOOSE MUSIC FOLDER	ВЫБРАТЬ ПАПКУ С МУЗЫКОЙ
+INCLUDE	ДОБАВИТЬ
+KEEP SEPARATE	ОСТАВИТЬ ОТДЕЛЬНО
+Include these songs in your library?	Добавить эти песни в медиатеку?
+Settings > Music sources > Local music can change this. Esc asks again later.	Это можно изменить в разделе «Настройки > Источники музыки > Локальная музыка». По Esc вопрос повторится позже.
+Include local music in your library	Добавлять локальную музыку в медиатеку
+Its songs show beside the server's in Home, Artists, Albums, Songs, Genres and search.	Её песни показываются рядом с песнями сервера в разделах «Главная», «Исполнители», «Альбомы», «Песни», «Жанры» и в поиске.
+Without a server your local music is your library.	Без сервера локальная музыка и есть ваша медиатека.
+Show the Local label	Показывать метку «Локально»
+Marks what is only on this computer.	Отмечает то, что есть только на этом компьютере.
+The label shows only beside a server's library.	Метка показывается только рядом с медиатекой сервера.
+Your local music stays.	Ваша локальная музыка остаётся.
+From your server	С вашего сервера
+From Wikipedia, CC BY-SA	Из Wikipedia, CC BY-SA
+From Wikipedia ({}), CC BY-SA	Из Wikipedia ({}), CC BY-SA
+Info: {}	Информация: {}
+Sound output	Вывод звука
+System’s choice	Выбор системы
+Only Vizamba’s sound moves. The system keeps its own choice.	Меняется вывод только для звука Vizamba. Система сохраняет свой выбор.
+Playing on {}.	Воспроизведение на {}.
+That output could not be used, so Vizamba uses the system's.	Этот вывод не удалось использовать, поэтому Vizamba использует системный.
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	Направляет звук Vizamba сюда. Система сохраняет свой выбор, и при следующем запуске Vizamba снова будет следовать ему.
+USE THIS OUTPUT	ИСПОЛЬЗОВАТЬ ЭТОТ ВЫВОД
+IN USE	ИСПОЛЬЗУЕТСЯ
+{} is gone, so Vizamba uses the system's output.	{}: устройство пропало, поэтому Vizamba использует системный вывод.
+Connect this output to use it.	Подключите это устройство, чтобы использовать его.
+Share my listening for mixes	Делиться прослушиваниями для миксов
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	Отправляет ваше избранное и число прослушиваний в сервис активности. Другие видят только песни, выбранные миксом.
+Make mixes from your listening?	Составлять миксы из того, что вы слушаете?
+Today's playlist	Плейлист на сегодня
+Renews every day.	Обновляется каждый день.
+The Activity service is too old for mixes.	Сервис активности слишком старый для миксов.
+Mixes need a Navidrome server.	Для миксов нужен сервер Navidrome.
+Mixes only pick songs from them, if they share.	Миксы берут песни у этого человека, только если он делится прослушиваниями.
+Deleted “{}”.	«{}» удалено.
+The layout is back to its default.	Макет снова стандартный.
+The queue was replaced.	Очередь заменена.
+The rules for keeping songs are switched off too.	Правила хранения песен тоже выключаются.
+Every setting goes back to its default. Your login, kept files, playlists, avoided list, own themes, equalizer profiles and window layout stay.	Все настройки вернутся к значениям по умолчанию. Данные входа, сохранённые файлы, плейлисты, исключённые, свои темы, профили эквалайзера и макет окна останутся.
+“{}” stopped early: its file is damaged or incomplete.	«{}» прервалась раньше времени: файл повреждён или неполный.
+“{}” stopped early. Its copy was incomplete and will be downloaded again.	«{}» прервалась раньше времени. Копия была неполной и загрузится заново.
+1 minute ago	1 минуту назад
+{} minutes ago	{} мин. назад
+1 hour ago	1 час назад
+{} hours ago	{} ч. назад
+1 day ago	1 день назад
+{} days ago	{} дн. назад
+Headset buttons	Кнопки гарнитуры
+What presses of the headset's button do	Что делают нажатия кнопки гарнитуры
+Play / pause	Воспроизведение / пауза
+Favourite	Избранное
+Repeat	Повтор
+One press	Одно нажатие
+Two presses	Два нажатия
+Three presses	Три нажатия
+The computer cannot tell a headset's button from a keyboard's play/pause key or the system's media controls, so this is for all of them. With two and three presses set to Nothing, one press acts at once.	Компьютер не отличает кнопку гарнитуры от клавиши воспроизведения на клавиатуре и системного управления медиа, поэтому настройка действует для всех. Если для двух и трёх нажатий выбрано «Ничего», одно нажатие срабатывает сразу.
+Pet pixel art by	Пиксельные питомцы:
+Home albums	Альбомы на главной
+Cards	Карточки
+Classic	Классический вид
+How the most played albums look on Home.	Как выглядят самые прослушиваемые альбомы на главной.
+Show fewer pinned items	Показать меньше закреплённого
+Show all {} pinned items	Показать всё закреплённое ({})
+WAVE	ВОЛНА
+{} files named like music were skipped: they are not music inside.	Пропущено файлов с музыкальными именами: {}. Внутри них не музыка.
+-90°	-90°
++90°	+90°
+Turn: {}°	Поворот: {}°
+Reading the picture…	Чтение изображения…
+Saving…	Сохранение…
+Drag the picture to move it. Scroll to zoom.	Перетаскивайте изображение, чтобы сдвинуть его. Прокручивайте, чтобы изменить масштаб.
+That file could not be read.	Не удалось прочитать этот файл.
+That is not an ordinary file.	Это не обычный файл.
+That picture is larger than 10 MB.	Это изображение больше 10 МБ.
+That file is not a PNG, JPEG, GIF or WebP picture.	Этот файл — не изображение PNG, JPEG, GIF или WebP.
+That picture has too many pixels (most 8192 a side).	В этом изображении слишком много пикселей (не более 8192 по стороне).
+That file is not a music file.	Этот файл — не музыка.
+could not keep the picture	не удалось сохранить изображение
+Pointer light in the accent	Подсветка указателя акцентным цветом
+Shuffle cards	Карточки перемешивания
+How the All songs, Favourites and Surprise me cards look on Home.	Как выглядят на главной карточки «Все песни», «Избранное» и «Удиви меня».
+Covers in a corner	Обложки в углу
+Covers all over	Обложки по всей карточке
+Nothing by {} is in your library yet.	В вашей медиатеке пока ничего нет от {}.
+That is not on your server.	Этого нет на вашем сервере.
+Added {} to the queue.	Добавлено в очередь: {}.
+There is nothing in it to add.	Здесь нечего добавить.
+Could not get the songs: {}	Не удалось получить песни: {}
+Open a link	Открыть ссылку
+You are going to leave Vizamba and open this address in your browser.	Вы покинете Vizamba и откроете этот адрес в браузере.
+Checking…	Проверка…
+DOWNLOAD UPDATE	СКАЧАТЬ ОБНОВЛЕНИЕ
+Downloading…	Загрузка…
+Installing…	Установка…
+Vizamba {} is available.	Доступна Vizamba {}.
+Your own pet	Ваш собственный питомец
+Your own	Свой
+Add your own pet	Добавить своего питомца
+Choose your pet's picture	Выберите изображение питомца
+Frames: {}	Кадров: {}
+Fewer frames	Меньше кадров
+More frames	Больше кадров
+Only a PNG strip of frames or an animated GIF can be a pet.	Питомцем может быть только PNG-лента с кадрами или анимированный GIF.
+That picture is too big.	Это изображение слишком большое.
+That file could not be read as a picture.	Не удалось прочитать этот файл как изображение.
+The picture's width does not divide into that many frames.	Ширина изображения не делится на столько кадров.
+A pet can have at most {} frames.	Наибольшее число кадров у питомца: {}.
+A frame can be at most {} pixels a side.	Наибольший размер кадра по стороне: {} пикс.
+A frame must be at least {} pixels a side.	Наименьший размер кадра по стороне: {} пикс.
+Nothing is drawn in that picture.	На этом изображении ничего не нарисовано.
+Your own pet could not be saved, so it stays only until Vizamba closes.	Вашего питомца не удалось сохранить, поэтому он останется только до закрытия Vizamba.
+Your own pet is ready.	Ваш питомец готов.
+Your own pet was removed.	Ваш питомец удалён.
+A PNG strip with the frames side by side, or an animated GIF: up to {} frames, each up to {} pixels a side. It walks, runs and calls with all of them and rests on the first.	PNG-лента с кадрами в ряд или анимированный GIF: кадров не более {}, каждый до {} пикс. по стороне. Питомец ходит, бегает и подаёт голос со всеми кадрами, а отдыхает на первом.
+Reading artists…	Чтение исполнителей…
+Reading albums… {} of about {}	Чтение альбомов… {} из примерно {}
+Reading albums… {}	Чтение альбомов… {}
+Reading songs… {} of about {}	Чтение песен… {} из примерно {}
+Reading songs… {}	Чтение песен… {}
+Reading playlists and favourites…	Чтение плейлистов и избранного…
+{} (going on where it stopped)	{} (продолжается с места остановки)
+Syncing the library…	Синхронизация медиатеки…
+Syncing: {} of about {} albums	Синхронизация альбомов: {} из примерно {}
+Syncing: {} albums	Синхронизация альбомов: {}
+Syncing: {} of about {} songs	Синхронизация песен: {} из примерно {}
+Syncing: {} songs	Синхронизация песен: {}
+Start radio	Запустить радио
+Share link	Поделиться ссылкой
+Made for you	Для вас
+A radio needs a server.	Для радио нужен сервер.
+A radio cannot start from a file on this computer.	Радио нельзя запустить от файла на этом компьютере.
+Looking for songs like “{}”…	Поиск песен, похожих на «{}»…
+Could not start a radio: {}	Не удалось запустить радио: {}
+Your server found no songs like “{}”.	Сервер не нашёл песен, похожих на «{}».
+Share links need a server.	Чтобы делиться ссылками, нужен сервер.
+A file on this computer cannot be shared as a link.	Файлом на этом компьютере нельзя поделиться по ссылке.
+Making a link…	Создание ссылки…
+Link to “{}” copied: {}	Ссылка на «{}» скопирована: {}
+Your server does not offer share links. Switch sharing on in its settings.	Ваш сервер не поддерживает общие ссылки. Включите их в его настройках.
+Your server does not let you make share links.	Сервер не разрешает вам создавать общие ссылки.
+Could not make a link: {}	Не удалось создать ссылку: {}
+The link no longer works.	Ссылка больше не работает.
+Could not take the link back: {}	Не удалось отозвать ссылку: {}
+Radio	Радио
+1 station	1 станция
+{} stations	Станций: {}
+Radio needs a server	Для радио нужен сервер
+Your radio stations are kept on your music server.	Ваши радиостанции хранятся на музыкальном сервере.
+Could not read the stations	Не удалось прочитать станции
+Your server did not give the stations: {}	Сервер не передал станции: {}
+RELOAD	ОБНОВИТЬ
+Looking for your stations…	Поиск ваших станций…
+No radio stations	Нет радиостанций
+Add stations on your server (in Navidrome, under Radios), then reload this page.	Добавьте станции на сервере (в Navidrome — раздел «Радио») и обновите эту страницу.
+Reload the stations	Обновить станции
+On air	В эфире
+Internet radio	Интернет-радио
+LIVE	ЭФИР
+Live: a station cannot be sought	Прямой эфир: станцию нельзя перемотать
+“{}” stopped: {}	«{}» остановлено: {}
+“{}” stopped sending.	«{}» прекратила вещание.
+Leave the party to listen to the radio.	Чтобы слушать радио, покиньте вечеринку.
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Этот адрес работает только дома. Чтобы слушать вне дома, используйте VPN, например Tailscale, или доступ к серверу по HTTPS.
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Этот адрес работает только дома и не зашифрован. Чтобы слушать вне дома, используйте VPN, например Tailscale, или доступ к серверу по HTTPS.
+Reached {} in {} ms, and the login works.	{}: ответ за {} мс, вход работает.
+Reached the server, but it does not accept this user name and password.	Сервер доступен, но не принимает это имя пользователя и пароль.
+The server answered, but said: {}	Сервер ответил, но сообщил: {}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	Что-то ответило, но это не музыкальный сервер. Проверьте адрес: возможно, нужен путь вроде /navidrome.
+The web server answered with the error {}. Check the address: it may need a path such as /navidrome.	Веб-сервер ответил ошибкой {}. Проверьте адрес: возможно, нужен путь вроде /navidrome.
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	По этому адресу ничего не ответило. Он работает только в домашней сети: вы сейчас в ней? Вне дома нужен VPN, например Tailscale.
+Nothing answered at this address. Check the address, and that the server is running.	По этому адресу ничего не ответило. Проверьте адрес и то, что сервер запущен.
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	Сервер не ответил вовремя. Этот адрес работает только в домашней сети: вы сейчас в ней? Вне дома нужен VPN, например Tailscale.
+The server did not answer in time. Check the address, and that the server is running.	Сервер не ответил вовремя. Проверьте адрес и то, что сервер запущен.
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	Сервер ответил, но его сертификату нет доверия (возможно, он истёк, самоподписан или выдан на другое имя).
+This address cannot be used: {}	Этот адрес нельзя использовать: {}
+Could not reach the server: {}	Не удалось связаться с сервером: {}
+TESTING…	ПРОВЕРКА…
+TEST	ПРОВЕРИТЬ
+NEW SMART PLAYLIST	НОВЫЙ УМНЫЙ ПЛЕЙЛИСТ
+EDIT RULES	ИЗМЕНИТЬ ПРАВИЛА
+Smart playlist	Умный плейлист
+Updates itself.	Обновляется сам.
+This server cannot change smart playlists.	Этот сервер не может изменять умные плейлисты.
+The server does not let you do that to this playlist.	Сервер не разрешает вам делать это с этим плейлистом.
+This playlist is not on the server any more.	Этого плейлиста больше нет на сервере.
+The server did not accept these rules.	Сервер не принял эти правила.
+Smart playlists need an https address: the server's own login sends your password.	Для умных плейлистов нужен адрес https: собственный вход сервера передаёт ваш пароль.
+The server said: {}	Ответ сервера: {}
+Album artist	Исполнитель альбома
+Comment	Комментарий
+File path	Путь к файлу
+File type	Тип файла
+Year	Год
+Track number	Номер дорожки
+Disc number	Номер диска
+Play count	Прослушивания
+Length (seconds)	Длительность (секунды)
+Bitrate (kbps)	Битрейт (кбит/с)
+Beats per minute	Ударов в минуту
+Date added	Дата добавления
+Date changed	Дата изменения
+Last played	Последнее прослушивание
+Date favourited	Дата добавления в избранное
+Compilation	Сборник
+Has a cover	Есть обложка
+Random	Случайно
+is	равно
+is not	не равно
+contains	содержит
+does not contain	не содержит
+starts with	начинается с
+ends with	заканчивается на
+is more than	больше
+is less than	меньше
+is between	между
+is before	раньше
+is after	позже
+was in the last	за последние
+was not in the last	не за последние
+{} is yes	{}: да
+{} is no	{}: нет
+{} is {}	{}: {}
+{} is not {}	{}: не {}
+{} does not contain {}	{} не содержит {}
+{} starts with {}	{} начинается с {}
+{} ends with {}	{} заканчивается на {}
+{} contains {}	{} содержит {}
+{} is more than {}	{} больше {}
+{} is less than {}	{} меньше {}
+{} is between {} and {}	{} между {} и {}
+{} is before {}	{} раньше {}
+{} is after {}	{} позже {}
+{} was not in the last {} days	{}: не за последние {} дн.
+{} was in the last {} days	{}: за последние {} дн.
+ and 	 и 
+ or 	 или 
+Songs where {}.	Песни, для которых верно: {}.
+Add a rule to say which songs belong.	Добавьте правило, чтобы указать, какие песни подходят.
+random order	случайный порядок
+{}, lowest first	{}, по возрастанию
+{}, highest first	{}, по убыванию
+Sorted by {}.	Сортировка: {}.
+At most {} songs.	Не более {} песен.
+Add at least one rule.	Добавьте хотя бы одно правило.
+That is more rules than the editor holds.	Столько правил в редактор не помещается.
+needs a value.	нужно значение.
+is too long.	слишком длинно.
+needs a number.	нужно число.
+starts after it ends.	начало позже конца.
+needs a date like 2024-03-31.	нужна дата вида 2024-03-31.
+needs a whole number of days, one or more.	нужно целое число дней, один или больше.
+The limit is a whole number, at least one.	Ограничение — целое число, не меньше единицы.
+Rule {}: {}	Правило {}: {}
+Days	Дни
+YYYY-MM-DD	ГГГГ-ММ-ДД
+From	От
+To	До
+A number	Число
+Value	Значение
+Yes	Да
+No	Нет
+This rule is not finished.	Это правило не завершено.
+Remove this rule	Удалить это правило
+HIGHEST FIRST	ПО УБЫВАНИЮ
+LOWEST FIRST	ПО ВОЗРАСТАНИЮ
+Reverse the order	Обратный порядок
+Remove this sorting	Удалить эту сортировку
+Rules of “{}”	Правила «{}»
+Rules	Правила
+New smart playlist	Новый умный плейлист
+Reading the rules…	Чтение правил…
+Only the person who made this playlist can change its rules.	Изменять правила этого плейлиста может только тот, кто его создал.
+These rules have a group inside a group, or more than the editor shows. They are left as they are.	В этих правилах есть группа внутри группы или больше, чем показывает редактор. Они остаются как есть.
+These rules use “{}”, which the editor does not have yet. They are left as they are.	В этих правилах используется «{}», чего в редакторе пока нет. Они остаются как есть.
+The rules of this playlist could not be read. They are left as they are.	Не удалось прочитать правила этого плейлиста. Они остаются как есть.
+Songs must follow	Песни должны соответствовать
+ALL RULES	ВСЕМ ПРАВИЛАМ
+ANY RULE	ЛЮБОМУ ПРАВИЛУ
+Add a rule	Добавить правило
+Sorted by	Сортировка
+Add a sorting	Добавить сортировку
+Limit	Ограничение
+SAVING…	СОХРАНЕНИЕ…
+Saved the rules of “{}”.	Правила «{}» сохранены.
+{} stopped answering, so the music plays here again.	{} больше не отвечает, поэтому музыка снова играет здесь.
+Casting a song of your server needs the server.	Чтобы транслировать песню с сервера, нужен сервер.
+{} cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	{} не может связаться с вашим сервером по адресу «{}». Укажите адрес сервера в вашей сети в разделе «Настройки > Сервер».
+The speaker cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	Колонка не может связаться с вашим сервером по адресу «{}». Укажите адрес сервера в вашей сети в разделе «Настройки > Сервер».
+Look for speakers and screens on your network (Chromecast and UPnP/DLNA)? This sends searches to your local network, and nothing to the internet.	Искать колонки и экраны в вашей сети (Chromecast и UPnP/DLNA)? Запросы отправляются только в локальную сеть, в интернет ничего не уходит.
+LOOK FOR SPEAKERS	НАЙТИ КОЛОНКИ
+Looking for speakers and screens…	Поиск колонок и экранов…
+No speakers or screens found. They must be on the same network as this computer.	Колонки и экраны не найдены. Они должны быть в одной сети с этим компьютером.
+Playing there	Играет там
+Paused there	Там на паузе
+Starting…	Запуск…
+Connected	Подключено
+Songs are sent one after another. There is no gapless or crossfade on a speaker.	Песни отправляются одна за другой. На колонке нет воспроизведения без пауз и наложения.
+Playing on {}	Воспроизведение на {}
+UPnP speaker	Колонка UPnP
+Speakers and screens	Колонки и экраны
+Play on speakers and screens on your network	Воспроизведение на колонках и экранах в вашей сети
+Look for speakers on the network	Искать колонки в сети
+Looks for speakers and screens that Vizamba can play to (Chromecast and UPnP/DLNA) while the list of devices is open. It sends searches to your local network and nothing to the internet.	Ищет колонки и экраны, на которых может играть Vizamba (Chromecast и UPnP/DLNA), пока открыт список устройств. Запросы отправляются в локальную сеть, в интернет ничего не уходит.
+A speaker fetches the song itself, from your server’s address (not “localhost”) or, for a file of this computer, from a small web server that runs only while that song is cast.	Колонка сама загружает песню: с адреса вашего сервера (не «localhost») или, если это файл с этого компьютера, с небольшого веб-сервера, который работает только во время трансляции этой песни.
+The server’s address, your user name and a login token are in the address the speaker is given; on a UPnP speaker they travel over your network unencrypted.	Адрес, который получает колонка, содержит адрес сервера, ваше имя пользователя и токен входа; у колонки UPnP они идут по вашей сети без шифрования.
+Songs are sent one after another: no gapless, crossfade or equalizer while casting.	Песни отправляются одна за другой: при трансляции нет воспроизведения без пауз, наложения и эквалайзера.
+No random numbers to make an address.	Не удалось получить случайные числа для адреса.
+That is not a file.	Это не файл.
+The device closed the connection.	Устройство закрыло соединение.
+The device could not be reached.	Не удалось связаться с устройством.
+The device could not play the song.	Устройство не смогло воспроизвести песню.
+The device could not start its player.	Устройство не смогло запустить свой плеер.
+The device did not answer.	Устройство не ответило.
+The device did not start its player.	Устройство не запустило свой плеер.
+The device is still starting the song.	Устройство всё ещё запускает песню.
+The device refused the connection.	Устройство отклонило соединение.
+The device sent something that is not Cast.	Устройство отправило что-то, что не относится к Cast.
+The device stopped answering.	Устройство перестало отвечать.
+The file is not there any more.	Файла больше нет.
+The speaker cannot do that right now.	Колонка сейчас не может это сделать.
+The speaker cannot play this kind of file.	Колонка не воспроизводит файлы этого типа.
+The speaker could not be reached.	Не удалось связаться с колонкой.
+The speaker could not find the song at its address.	Колонка не нашла песню по её адресу.
+The speaker could not play the song.	Колонка не смогла воспроизвести песню.
+The speaker could not reach the address of the song.	Колонка не смогла открыть адрес песни.
+The speaker did not answer.	Колонка не ответила.
+The speaker is busy with something else.	Колонка занята чем-то другим.
+The speaker refused the request.	Колонка отклонила запрос.
+The speaker's address is not usable.	Адрес колонки нельзя использовать.
+The speaker's answer could not be read.	Не удалось прочитать ответ колонки.
+The speaker's answer was not what was expected.	Ответ колонки оказался неожиданным.
+The speaker's answer was too long.	Ответ колонки слишком длинный.
+This speaker has no volume control to use.	У этой колонки нет доступной регулировки громкости.
+This computer has no network connection to the speaker.	У этого компьютера нет сетевого подключения к колонке.
+Animated covers	Анимированные обложки
+An album's large cover moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	Большая обложка альбома движется, если её файл анимирован (GIF или WebP). Списки и маленькие обложки всегда неподвижны.
+Server type	Тип сервера
+Find out when connecting	Определить при подключении
+Navidrome or another Subsonic server	Navidrome или другой сервер Subsonic
+The Activity service works with Navidrome and other Subsonic servers only.	Сервис активности работает только с Navidrome и другими серверами Subsonic.
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	Ваш сервер Jellyfin не работает с сервисом активности: для него нужен Navidrome или другой сервер Subsonic.
+Tells your own server what you are playing now. Switch it off and nothing is sent.	Сообщает вашему серверу, что вы сейчас слушаете. Если выключить, ничего не отправляется.
+A speaker cannot play songs from a Jellyfin server yet.	Колонка пока не может воспроизводить песни с сервера Jellyfin.
+Bars	Полосы
+Wave	Волна
+Circle	Круг
+Mirror	Зеркало
+Ripples	Круги на воде
+Spectrogram	Спектрограмма
+Dots	Точки
+Terrain	Рельеф
+Particles	Частицы
+Horizon	Горизонт
+Pool	Пруд
+Layers	Слои
+Vortex	Вихрь
+Show the visualizer	Показать визуализатор
+Show the lyrics	Показать текст песни
+Full screen visualizer	Визуализатор на весь экран
+Vizamba was updated to version {}.	Vizamba обновлена до версии {}.
+Open Settings	Открыть настройки
+Scroll up a page	Прокрутить на страницу вверх
+Scroll down a page	Прокрутить на страницу вниз
+Go to the top	В начало
+Go to the bottom	В конец
+Quit Vizamba	Выйти из Vizamba
+Forward	Вперёд
+Pages	Страницы
+move around outside Edit Mode	перемещение вне режима правки
+CONNECTING…	ПОДКЛЮЧЕНИЕ…
+Using {} as {}	Используется {}, пользователь {}
+Motion	Движение
+Colour	Цвет
+Select widget to the left	Выбрать виджет слева
+Select widget to the right	Выбрать виджет справа
+Select widget above	Выбрать виджет выше
+Select widget below	Выбрать виджет ниже
+Move widget left	Переместить виджет влево
+Move widget right	Переместить виджет вправо
+Move widget up	Переместить виджет вверх
+Move widget down	Переместить виджет вниз
+Eat bar row (panel)	Поглотить строку панели плеера (панель)
+Eat left (bar) / eat bar row (panel)	Поглотить слева (плеер) / поглотить строку плеера (панель)
+Eat right (bar) / eat bar row (panel)	Поглотить справа (плеер) / поглотить строку плеера (панель)
+Pull the left edge in (bar) / stop eating	Сдвинуть левый край внутрь (плеер) / перестать поглощать
+Pull the right edge in (bar) / stop eating	Сдвинуть правый край внутрь (плеер) / перестать поглощать
+Stop eating the bar row	Перестать поглощать строку плеера
+Cancel drag / close popup / leave	Отменить перетаскивание / закрыть окно / выйти
+Apply layout and leave Edit Mode	Применить макет и выйти из режима правки
+Delete selected widget	Удалить выбранный виджет
+Enter / leave Edit Mode	Войти в режим правки / выйти из него
+Undo the last layout change	Отменить последнее изменение макета
+Redo it	Вернуть его
+Play / pause (hold: 2x speed)	Воспроизведение / пауза (удерживать: скорость 2x)
+Rewind 5 s	Назад на 5 с
+Forward 5 s	Вперёд на 5 с
+Next song	Следующая песня
+Previous song	Предыдущая песня
+Volume up	Громче
+Volume down	Тише
+Show / hide lyrics	Показать / скрыть текст песни
+Zoom in	Увеличить масштаб
+Zoom out	Уменьшить масштаб
+Zoom: back to 100%	Масштаб: вернуть 100 %
+Select	Выбор
+pick a widget	выбрать виджет
+Move	Перемещение
+move the selected widget	переместить выбранный виджет
+Eat	Поглощение
+eat the widget next to it, in the direction you press	поглотить соседний виджет в нажатом направлении
+Eat itself	Отступление
+the widget retreats the way you press (→ pulls its left edge in)	виджет отступает в нажатом направлении (→ сдвигает левый край внутрь)
+outside Edit Mode: Space taps play/pause, holds 2x	вне режима правки: пробел — воспроизведение/пауза, удержание — 2x
+View	Вид
+everything on screen, bigger or smaller	всё на экране, крупнее или мельче
+Other	Другое
+finish, delete, undo and redo, enter Edit Mode	завершить, удалить, отменить и вернуть, войти в режим правки
+{} is already used by “{}”, so “{}” did not get it.	{} уже используется действием «{}», поэтому «{}» его не получило.
+{} is already used by “{}”.	{} уже используется действием «{}».
+The activity service cannot be reached.	Не удаётся связаться с сервисом активности.
+No matches	Нет совпадений
+Browse albums	Смотреть альбомы
+Browse songs	Смотреть песни
+No most played albums yet	Самых прослушиваемых альбомов пока нет
+Make one to keep songs together.	Создайте плейлист, чтобы собрать песни вместе.
+Nothing added yet	Пока ничего не добавлено
+No artists yet	Исполнителей пока нет
+Nothing ranked yet	Рейтинга пока нет
+Add them back to fill your Home page.	Верните их, чтобы заполнить главную страницу.
+No favourites yet	Избранного пока нет
+Add songs from any song’s menu.	Добавляйте песни из меню любой песни.
+Nothing here yet	Здесь пока ничего нет
+CONNECT A SERVER	ПОДКЛЮЧИТЬ СЕРВЕР
+SHOW EVERYONE	ПОКАЗАТЬ ВСЕХ
+People who follow you show up here.	Здесь появятся ваши подписчики.
+Follow people from the list of who is listening.	Подписывайтесь на людей из списка тех, кто сейчас слушает.
+They show up here.	Они появятся здесь.
+What you play most shows up here.	Здесь появится то, что вы слушаете чаще всего.
+Your library shows here once you connect.	После подключения здесь появится ваша медиатека.
+A song shows up here once you have listened to half of it.	Песня появится здесь, когда вы прослушаете её половину.
+The queue is empty	Очередь пуста
+Play a song, or add one with Add to queue.	Включите песню или добавьте её через «Добавить в очередь».
+SET ITS ADDRESS	УКАЗАТЬ ЕГО АДРЕС
+Updates and invitations show up here.	Здесь появляются обновления и приглашения.
+Nothing kept offline yet	Пока ничего не сохранено офлайн
+The download icon on an album keeps it.	Значок загрузки у альбома сохраняет его.
+Choose another filter, or show them all.	Выберите другой фильтр или покажите все.
+artist	исполнитель
+album	альбом
+song	песня
+Stop avoiding this {}	Больше не исключать: {}
+Avoid this {}: it is never suggested	Исключить ({}): никогда не предлагать
+Version {} is available. This copy cannot update itself.	Доступна версия {}. Эта копия не может обновиться сама.
+RELEASES PAGE	СТРАНИЦА ВЫПУСКОВ
+under {}	под: {}
+Library: {}	Медиатека: {}
+{} at a time	по {} за раз
+A random album	Случайный альбом
+Keep these songs offline	Сохранить эти песни офлайн
+{} min	{} мин
+by {}	от {}
+Songs you add are replaced. KEEP saves a copy.	Добавленные вами песни заменяются. «СОХРАНИТЬ» сохраняет копию.
+Disc {}	Диск {}
+All genres	Все жанры
+From {}	Источник: {}
+Try again	Повторить попытку
+{} times	{}×
+{} of 5	{} из 5
+Go to {}	Перейти: {}
+Avoid {}	Исключить: {}
+“{}” is already kept.	«{}» уже сохранён.
+Making today's playlist…	Составляется плейлист на сегодня…
+There is nothing to make today's playlist from yet.	Плейлист на сегодня пока не из чего составить.
+NO THANKS	НЕТ, СПАСИБО
+Stop sharing your listening for mixes?	Перестать делиться прослушиваниями для миксов?
+SWITCH OFF	ВЫКЛЮЧИТЬ
+Today's playlist is deleted, and the Activity service forgets what you shared.	Плейлист на сегодня удаляется, а сервис активности забывает то, чем вы поделились.
+{} back in the queue.	Снова в очереди: {}.
+Connected: {}	Подключено: {}
+No music files were found in {}.	В папке {} не найдено музыкальных файлов.
+Playing “{}”.	Воспроизводится «{}».
+Rated “{}” {} of 5.	«{}»: оценка {} из 5.
+The equalizer is set to “{}”.	Эквалайзер установлен на «{}».
+Notifications cleared.	Уведомления очищены.
+{} songs in it are avoided. Play them too, or leave them out?	Исключённых песен внутри: {}. Воспроизвести и их или пропустить?
+1 song of “{}” is in the queue. Remove it from the queue?	1 песня из «{}» в очереди. Убрать её из очереди?
+{} songs of “{}” are in the queue. Remove them from the queue?	В очереди песен: {} (из «{}»). Убрать их из очереди?
+Your login, kept files, playlists, avoided list, own themes, equalizer profiles, Activity address, music folder and window layout stay.	Данные входа, сохранённые файлы, плейлисты, исключённые, свои темы, профили эквалайзера, адрес сервиса активности, папка с музыкой и макет окна останутся.
+Restarting stops the music.	Перезапуск остановит музыку.
+Forgot “{}”.	«{}» забыто.
+FORGET	ЗАБЫТЬ
+Forget this output	Забыть этот вывод
+Takes it out of the list, with its own settings.	Убирает его из списка вместе с его настройками.
+This session is logged in through the VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS environment variables. Connect or Disconnect here makes the app ignore them from now on.	В этом сеансе вход выполнен через переменные окружения VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS. Если подключиться или отключиться здесь, приложение больше не будет их учитывать.
+1 result left out because you avoid it. You can also check the avoided list:	1 результат скрыт, потому что вы его исключили. Можно посмотреть и список исключённых:
+{} results left out because you avoid them. You can also check the avoided list:	Скрыто исключённых вами результатов: {}. Можно посмотреть и список исключённых:
+Zoom {}%	Масштаб {} %
+The last theme cannot be deleted.	Последнюю тему нельзя удалить.
+1 month	1 месяц
+Tight	Плотно
+Loose	Свободно
+Flat	Ровно
+Bass boost	Больше басов
+Treble boost	Больше высоких
+Vocal	Вокал
+Rock	Рок
+Electronic	Электроника
+Acoustic	Акустика
+Loudness	Тонкомпенсация
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks. Settings > Online can change this.	Отправляет ваше избранное и число прослушиваний в сервис активности. Другие видят только песни, выбранные миксом. Это меняется в разделе «Настройки > Онлайн».
+Clear the queue	Очистить очередь
+Shortcut {} removed from “{}”.	Сочетание {} убрано у действия «{}».
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	Другие вас не видят: в вашем сервисе активности это выключено с другого устройства. Выключите и снова включите здесь, чтобы опять делиться.
+Until the light	Пока не рассвело
+Avoided: you avoid {}	Исключено: вы исключили {}
+FOCUS MODE > {}	РЕЖИМ ФОКУСА > {}
+Keys: {} select, Shift + key moves. More under Info and Shortcuts in the bar above.	Клавиши: {} — выбор, Shift + клавиша — перемещение. Подробнее в разделах «Инфо» и «Сочетания клавиш» на панели выше.
+Sends the artist's name (and its MusicBrainz id, if the server has one) to {}	Отправляет имя исполнителя (и его идентификатор MusicBrainz, если он есть на сервере) в {}
+Stop avoiding {}	Больше не исключать: {}
+Nothing is playing. Type a song, album or artist to play one.	Ничего не играет. Введите песню, альбом или исполнителя, чтобы включить.
+The prohibit icon on an artist or an album page, and Avoid in a song's menu, add to this list.	Значок запрета на странице исполнителя или альбома и пункт «Исключить» в меню песни добавляют записи в этот список.
+Suggested to you	Предложено вам
+Parties need the activity service	Для вечеринок нужен сервис активности
+Open “{}”	Открыть «{}»
+Listening	Слушают
+Vizamba {} is ready. Restarting stops the music.	Vizamba {} готова. Перезапуск остановит музыку.
+QUIT	ВЫЙТИ
+Vizamba cannot open its database, so it cannot start. Details are in the log file: {}	Vizamba не может открыть свою базу данных и поэтому не запускается. Подробности в файле журнала: {}
+arrows	стрелки
+{} (installed)	{} (установлена)
+working	работает
+System media controls and media keys: {}	Системное управление медиа и мультимедийные клавиши: {}
+KRunner (KDE's search, Alt+Space): {}	KRunner (поиск KDE, Alt+Пробел): {}
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Esc	Esc
+Space	Пробел
+Page Up	Page Up
+Page Down	Page Down
+Home (key)	Home
+End	End
+Enter (key)	Enter
+Delete (key)	Delete
+Give the profile a name.	Дайте профилю имя.
+That name belongs to a built-in profile. Choose another name.	Это имя встроенного профиля. Выберите другое.
+{} and {}	{} и {}
+Settings were unreadable ({}); the old file was kept as {}	Не удалось прочитать настройки ({}); старый файл сохранён как {}
+Settings were unreadable ({}); {} is left as it is and nothing is saved until Vizamba starts again	Не удалось прочитать настройки ({}); {} остаётся как есть, и до следующего запуска Vizamba ничего не сохраняется
+Shuffle on or off	Включить или выключить перемешивание
+Set the volume	Установить громкость
+Search Vizamba: type a song, an album or an artist	Поиск в Vizamba: введите песню, альбом или исполнителя
+Search Vizamba for “{}”	Искать «{}» в Vizamba
+Search Vizamba for :q:	Искать :q: в Vizamba
+Control Vizamba and play songs, albums and artists from your library	Управление Vizamba и воспроизведение песен, альбомов и исполнителей из вашей библиотеки
+KRunner is for KDE on Linux	KRunner предназначен для KDE в Linux
+Open in Vizamba	Открыть в Vizamba
+Music player for your OpenSubsonic server	Музыкальный плеер для вашего сервера OpenSubsonic
+there is no home folder	нет домашней папки
+could not write to {}: {}	не удалось записать в {}: {}
+not available on this system	в этой системе недоступно
+could not create the helper window	не удалось создать вспомогательное окно
+Windows refused the media session ({})	Windows отклонила сеанс мультимедиа ({})
+could not enable the buttons ({})	не удалось включить кнопки ({})
+no answer from the media thread	нет ответа от потока мультимедиа
+paused	пауза
+playing	играет
+{} · {} / {} s · queue {} · downloading {} · waiting {} · output {}	{} · {} / {} с · очередь {} · загружается {} · ожидает {} · выход {}

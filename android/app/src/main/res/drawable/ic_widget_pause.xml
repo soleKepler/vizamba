@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phosphor "pause" (regular), the same glyph the app draws; tinted by the widget. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M800 128H640Q613 128 594.5 146.5Q576 165 576 192V832Q576 859 594.5 877.5Q613 896 640 896H800Q827 896 845.5 877.5Q864 859 864 832V192Q864 165 845.5 146.5Q827 128 800 128ZM800 832H640V192H800ZM384 128H224Q197 128 178.5 146.5Q160 165 160 192V832Q160 859 178.5 877.5Q197 896 224 896H384Q411 896 429.5 877.5Q448 859 448 832V192Q448 165 429.5 146.5Q411 128 384 128ZM384 832H224V192H384Z" />
+</vector>

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+version="$1"; binary="$2"; out="$3"
+here="$(cd "$(dirname "$0")" && pwd)"
+name="Vizamba-${version}-linux-x86_64"
+work="$(mktemp -d)"
+dir="$work/$name"
+mkdir -p "$dir" "$out"
+install -m 755 "$binary" "$dir/vizamba"
+install -m 644 "$here/vizamba.desktop" "$dir/vizamba.desktop"
+install -m 644 "$here/../vizamba.png" "$dir/vizamba.png"
+install -m 755 "$here/install.sh" "$dir/install.sh"
+install -m 755 "$here/uninstall.sh" "$dir/uninstall.sh"
+tar --sort=name --owner=0 --group=0 --numeric-owner --mtime='2020-01-01 00:00:00' -C "$work" -czf "$out/$name.tar.gz" "$name"
+rm -rf "$work"

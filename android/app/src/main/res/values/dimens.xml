@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xxs">4dp</dimen>
+    <dimen name="space_xs">8dp</dimen>
+    <dimen name="space_s">12dp</dimen>
+    <dimen name="type_caption">11sp</dimen>
+    <dimen name="type_body">14sp</dimen>
+    <dimen name="stroke_rail">2dp</dimen>
+    <dimen name="widget_target">44dp</dimen>
+    <dimen name="widget_target_h">48dp</dimen>
+    <dimen name="widget_cover">52dp</dimen>
+</resources>

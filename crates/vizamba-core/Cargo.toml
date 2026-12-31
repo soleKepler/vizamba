@@ -1,0 +1,26 @@
+[package]
+name = "vizamba-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+aes-gcm = "0.10.3"
+base64 = "0.22.1"
+md5 = "0.8.1"
+minisign-verify = "0.2"
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "rustls", "multipart", "gzip"] }
+futures-util = { version = "0.3.34", default-features = false, features = ["std", "async-await-macro"] }
+vizamba-storage = { path = "../vizamba-storage", default-features = false }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+vizamba-audio = { path = "../vizamba-audio" }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["time"] }
+url = "2.5.8"
+
+[dev-dependencies]
+flate2 = "1.1.11"
+tokio = { version = "1.54.1", features = ["rt", "rt-multi-thread", "macros", "net", "io-util"] }

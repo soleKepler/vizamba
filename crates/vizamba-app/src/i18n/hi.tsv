@@ -1,0 +1,1853 @@
+Home	होम
+Artists	कलाकार
+Albums	एल्बम
+Songs	गाने
+Playlists	प्लेलिस्ट
+Genres	शैलियाँ
+Settings	सेटिंग्स
+Server	सर्वर
+Playback	प्लेबैक
+Appearance	रूप-रंग
+Library	लाइब्रेरी
+Online	ऑनलाइन
+Kept offline	ऑफ़लाइन सहेजे गए
+Avoided	टाले गए
+Window	विंडो
+Shortcuts	शॉर्टकट
+Updates	अपडेट
+About	परिचय
+Queue	कतार
+History	इतिहास
+Lyrics	बोल
+Previous	पिछला
+Next	अगला
+Play	चलाएँ
+Pause	रोकें
+Shuffle: on	शफ़ल: चालू
+Shuffle: off	शफ़ल: बंद
+Shuffle the queue and play it again	कतार को शफ़ल करके फिर से चलाएँ
+Repeat: off. Click to repeat all	दोहराव: बंद। सभी दोहराने के लिए क्लिक करें
+Repeat: all. Click to repeat one song	दोहराव: सभी। एक गाना दोहराने के लिए क्लिक करें
+Repeat: one song. Click to turn repeat off	दोहराव: एक गाना। दोहराव बंद करने के लिए क्लिक करें
+Full screen lyrics	फ़ुल स्क्रीन बोल
+Leave full screen	फ़ुल स्क्रीन से बाहर निकलें
+Lyrics in a small window	छोटी विंडो में बोल
+Close the small lyrics window	बोल की छोटी विंडो बंद करें
+Minimize	छोटा करें
+Maximize	बड़ा करें
+Restore	पहले जैसा करें
+Quit	बाहर निकलें
+Close to the tray	बंद करने पर ट्रे में जाए
+Keep above other windows	अन्य विंडो के ऊपर रखें
+Stop keeping above other windows	अन्य विंडो के ऊपर रखना बंद करें
+Not possible on Wayland	Wayland पर संभव नहीं
+Connect to your music server to get started.	शुरू करने के लिए अपने म्यूज़िक सर्वर से जुड़ें।
+Server address, e.g. https://music.example.com	सर्वर का पता, जैसे https://music.example.com
+User name	उपयोगकर्ता नाम
+Password	पासवर्ड
+CONNECT	जुड़ें
+RECONNECT	दोबारा जुड़ें
+DISCONNECT	डिस्कनेक्ट करें
+SYNC LIBRARY	लाइब्रेरी सिंक करें
+Make it yours	इसे अपना बनाएँ
+You can change all of this later in Settings.	यह सब आप बाद में सेटिंग्स में बदल सकते हैं।
+Language	भाषा
+Zoom	ज़ूम
+Accent from the cover	कवर से एक्सेंट रंग
+Background motion	बैकग्राउंड मोशन
+Accent on the logo	लोगो पर एक्सेंट रंग
+Own title bar	अलग टाइटल बार
+Sync automatically	अपने-आप सिंक करें
+Grow with the window	विंडो के साथ बढ़ें
+Lyrics from LRCLIB	LRCLIB से बोल
+Close button hides to the tray	बंद करने का बटन ट्रे में छिपाता है
+Only when I press it	केवल जब मैं दबाऊँ
+At every start	हर बार शुरू होने पर
+Every hour	हर घंटे
+Every 2 hours	हर 2 घंटे
+Every 6 hours	हर 6 घंटे
+Every 12 hours	हर 12 घंटे
+Every day	हर दिन
+ (the window is too small for more)	 (विंडो इतनी छोटी है कि और नहीं दिख सकता)
+ Wikipedia is switched off in Settings > Online.	 Wikipedia सेटिंग्स > ऑनलाइन में बंद है।
++ NEW WIDGET	+ नया विजेट
+1 play	1 बार चलाया
+1 song in it is avoided. Play it too, or leave it out?	इसका 1 गाना टाला गया है। उसे भी चलाएँ, या छोड़ दें?
+1 time	1 बार
+A big window or an ultra-wide screen draws everything larger, so it stays easy to read.	बड़ी विंडो या अल्ट्रा-वाइड स्क्रीन पर सब कुछ बड़ा दिखता है, ताकि पढ़ना आसान रहे।
+A music player for your OpenSubsonic server (Navidrome and others).	आपके OpenSubsonic सर्वर (Navidrome और अन्य) के लिए म्यूज़िक प्लेयर।
+A new version is looked for at start. With this on it is downloaded and checked for you, and you choose when to restart.	शुरू होने पर नया संस्करण खोजा जाता है। इसे चालू रखने पर वह आपके लिए डाउनलोड और जाँचा जाता है, और दोबारा शुरू करने का समय आप चुनते हैं।
+A note under the results says so and links here.	नतीजों के नीचे एक टिप्पणी यह बताती है और यहाँ तक लाती है।
+A random genre	कोई भी शैली
+APPLY	लागू करें
+ARRANGE HOME	होम पेज सजाएँ
+Add another shortcut	एक और शॉर्टकट जोड़ें
+Add back	वापस जोड़ें
+Add to favourites	पसंदीदा में जोड़ें
+Add to playlist	प्लेलिस्ट में जोड़ें
+Add to queue	कतार में जोड़ें
+Add to the queue	कतार में जोड़ें
+Added Vizamba to your application menu. You can turn this off under Settings > Window.	Vizamba आपके एप्लिकेशन मेनू में जोड़ दिया गया। इसे आप सेटिंग्स > विंडो में बंद कर सकते हैं।
+Added a picture for the artist.	कलाकार की तस्वीर जोड़ी गई।
+Added to your favourites.	आपके पसंदीदा में जोड़ा गया।
+Adding to a playlist needs a server.	प्लेलिस्ट में जोड़ने के लिए सर्वर चाहिए।
+Adds Vizamba and its icon to ~/.local/share/applications and ~/.local/share/icons, pointing at this AppImage, so the menu and taskbar show the icon. Turning it off removes them. Turn it off before deleting the AppImage.	Vizamba और उसका आइकन ~/.local/share/applications और ~/.local/share/icons में जोड़ता है और उन्हें इसी AppImage से जोड़ता है, ताकि मेनू और टास्कबार में आइकन दिखे। बंद करने पर ये हट जाते हैं। AppImage हटाने से पहले इसे बंद कर दें।
+Album	एल्बम
+Albums you keep offline stay playable without the server. Letting one go leaves its files until the cache needs the room.	ऑफ़लाइन रखे गए एल्बम सर्वर के बिना भी चलते हैं। किसी को छोड़ने पर उसकी फ़ाइलें तब तक रहती हैं जब तक कैश को जगह की ज़रूरत न पड़े।
+All shortcuts are back to their defaults.	सभी शॉर्टकट अपने डिफ़ॉल्ट पर लौट आए हैं।
+All songs	सभी गाने
+Already in it	पहले से इसमें है
+Also send it to the server	सर्वर को भी भेजें
+Application menu entry	एप्लिकेशन मेनू में प्रविष्टि
+Artist	कलाकार
+Artist pictures from TheAudioDB	TheAudioDB से कलाकारों की तस्वीरें
+Artists show up here once the library is synced.	लाइब्रेरी सिंक होने के बाद कलाकार यहाँ दिखेंगे।
+Ask each time, play them anyway, or leave them out.	हर बार पूछें, फिर भी चलाएँ, या छोड़ दें।
+Ask each time, take its songs out of the queue, or keep them there.	हर बार पूछें, उसके गाने कतार से हटाएँ, या कतार में रहने दें।
+Asks your own server for an artist's biography when you open the artist (the server may ask Last.fm itself).	कलाकार खोलने पर आपके अपने सर्वर से उसकी जीवनी माँगता है (सर्वर खुद Last.fm से पूछ सकता है)।
+Automatic, as songs play, when your server has no lyrics or only lyrics without times (also for files on this computer): sends the title, artist, album and length to LRCLIB. Lyrics that are found are kept on this computer, never sent to your server.	अपने-आप, गाने चलते समय, जब आपके सर्वर के पास बोल न हों या केवल बिना समय वाले बोल हों (इस कंप्यूटर की फ़ाइलों के लिए भी): शीर्षक, कलाकार, एल्बम और अवधि LRCLIB को भेजता है। मिले हुए बोल इसी कंप्यूटर पर रखे जाते हैं, आपके सर्वर को कभी नहीं भेजे जाते।
+Available offline (click to remove)	ऑफ़लाइन उपलब्ध (हटाने के लिए क्लिक करें)
+Avoid this album	इस एल्बम को टालें
+Avoid this artist	इस कलाकार को टालें
+Avoid this song	इस गाने को टालें
+Avoiding something that is in the queue	कतार में मौजूद चीज़ को टालना
+Back	वापस
+Back to the current line	मौजूदा पंक्ति पर वापस
+Back to the default look	डिफ़ॉल्ट रूप पर वापस
+Back to the playing song	चल रहे गाने पर वापस
+Back to the queue	कतार पर वापस
+Bar to the bottom	बार को नीचे ले जाएँ
+Bar to the top	बार को ऊपर ले जाएँ
+Biographies are switched off.	जीवनियाँ बंद हैं।
+Biographies are switched off. Turn a source on in Settings > Online.	जीवनियाँ बंद हैं। सेटिंग्स > ऑनलाइन में कोई स्रोत चालू करें।
+Biography from Wikipedia	Wikipedia से जीवनी
+Biography from your server	आपके सर्वर से जीवनी
+Bit depth	बिट डेप्थ
+Bit rate	बिट रेट
+Bold	मोटे अक्षर
+Boost on (+3.5 dB). Click to mute, hold to turn the boost off	बूस्ट चालू (+3.5 dB)। म्यूट करने के लिए क्लिक करें, बूस्ट बंद करने के लिए दबाए रखें
+CANCEL	रद्द करें
+CHECK AGAIN	फिर जाँचें
+CHECK FOR UPDATES	अपडेट जाँचें
+CHOOSE FILE…	फ़ाइल चुनें…
+CLEAR CACHE	कैश साफ़ करें
+CLEAR LYRICS	बोल साफ़ करें
+CREATE	बनाएँ
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	सावधान: यह पता https नहीं, http है। लॉगिन टोकन समेत सब कुछ रास्ते में पढ़ा जा सकता है। जब तक सर्वर आपके अपने नेटवर्क में न हो, https इस्तेमाल करें।
+Change how the sound is drawn	ध्वनि दिखाने का तरीका बदलें
+Change them, or add more, in Settings > Shortcuts.	इन्हें सेटिंग्स > शॉर्टकट में बदलें या और जोड़ें।
+Changelog	बदलावों की सूची
+Channels	चैनल
+Choose a picture	तस्वीर चुनें
+Choose a playlist picture	प्लेलिस्ट की तस्वीर चुनें
+Clear search	खोज साफ़ करें
+Clear the rating	रेटिंग हटाएँ
+Click a shortcut to change it, + adds another. A key that already means something is refused, and you can go to it.	बदलने के लिए किसी शॉर्टकट पर क्लिक करें, + से दूसरा जोड़ें। जो कुंजी पहले से किसी काम की है, वह अस्वीकार होती है और आप उस तक जा सकते हैं।
+Click, then press the new keys (Esc cancels)	क्लिक करें, फिर नई कुंजियाँ दबाएँ (Esc से रद्द)
+Close	बंद करें
+Close search	खोज बंद करें
+Codec	कोडेक
+Coming later.	बाद में आएगा।
+Connect to a server first	पहले किसी सर्वर से जुड़ें
+Connecting…	जुड़ रहा है…
+Could not add the song.	गाना जोड़ा नहीं जा सका।
+Could not bring the playlist back.	प्लेलिस्ट वापस नहीं लाई जा सकी।
+Could not create the playlist.	प्लेलिस्ट बनाई नहीं जा सकी।
+Could not delete the playlist.	प्लेलिस्ट हटाई नहीं जा सकी।
+Could not follow the singing in this song.	इस गाने की गायकी का मिलान नहीं हो सका।
+Could not listen to this song.	इस गाने का विश्लेषण नहीं हो सका।
+Could not reach LRCLIB	LRCLIB तक पहुँच नहीं हो सकी
+Could not remove the duplicates.	दोहराए गए गाने हटाए नहीं जा सके।
+Could not remove the song.	गाना हटाया नहीं जा सका।
+DELETE	हटाएँ
+DISMISS	बंद करें
+DONE	हो गया
+Defaults	डिफ़ॉल्ट
+Delete	हटाएँ
+Delete playlist	प्लेलिस्ट हटाएँ
+Delete this profile	यह प्रोफ़ाइल हटाएँ
+Delete this widget	यह विजेट हटाएँ
+Disconnected.	डिस्कनेक्ट हो गया।
+Download updates automatically	अपडेट अपने-आप डाउनलोड करें
+Downloading for offline…	ऑफ़लाइन के लिए डाउनलोड हो रहा है…
+Drag	खींचें
+Drag a widget to move it, drag an edge to resize it. Esc or Enter when you are done.	किसी विजेट को खिसकाने के लिए उसे खींचें, आकार बदलने के लिए उसका किनारा खींचें। पूरा होने पर Esc या Enter दबाएँ।
+Drag to move. The lock keeps a place. X removes a widget.	खिसकाने के लिए खींचें। ताला जगह को पक्का रखता है। X विजेट हटाता है।
+Drop a side widget on the top or bottom of another to stack them. Drag the line between them to resize.	दो साइड विजेट को एक के ऊपर एक रखने के लिए एक को दूसरे के ऊपरी या निचले हिस्से पर छोड़ें। आकार बदलने के लिए उनके बीच की रेखा खींचें।
+EAT DOWN	नीचे निगलें
+EAT UP	ऊपर निगलें
+EATING DOWN	नीचे निगल रहा है
+EATING UP	ऊपर निगल रहा है
+EDIT	संपादित करें
+EDIT LAYOUT	लेआउट बदलें
+EDIT MODE	संपादन मोड
+Eat down	नीचे निगलें
+Eat left	बाएँ निगलें
+Eat right	दाएँ निगलें
+Eat up	ऊपर निगलें
+Edit Mode	संपादन मोड
+Edit mode shortcuts	संपादन मोड के शॉर्टकट
+Edit the biography	जीवनी बदलें
+Edited by you	आपके द्वारा संपादित
+Equalizer	इक्वलाइज़र
+Equalizer off	इक्वलाइज़र बंद
+Equalizer on	इक्वलाइज़र चालू
+Esc or DONE leaves focus mode.	फ़ोकस मोड से निकलने के लिए Esc या “हो गया” दबाएँ।
+Every widget is already on screen.	हर विजेट पहले से स्क्रीन पर है।
+Every widget is hidden.	हर विजेट छिपा है।
+Everything in it is avoided, so nothing was played.	इसमें सब कुछ टाला गया है, इसलिए कुछ नहीं चला।
+Favourites	पसंदीदा
+File size	फ़ाइल का आकार
+Fill in the address, user name and password.	पता, उपयोगकर्ता नाम और पासवर्ड भरें।
+Focus in	फ़ोकस करें
+Focus mode	फ़ोकस मोड
+Focus out	फ़ोकस से बाहर
+Following the singing in this song.	इस गाने की गायकी का मिलान हो रहा है।
+Format	फ़ॉर्मैट
+Found a version of these lyrics with times (from LRCLIB).	इन बोलों का समय वाला संस्करण मिला (LRCLIB से)।
+GET A PICTURE	तस्वीर लाएँ
+GET THE BIOGRAPHY	जीवनी लाएँ
+Genre	शैली
+Get one from Wikipedia: Settings > Online	Wikipedia से पाएँ: सेटिंग्स > ऑनलाइन
+Getting ready to listen to this song…	इस गाने के विश्लेषण की तैयारी हो रही है…
+Give the playlist a name.	प्लेलिस्ट को कोई नाम दें।
+Go to the album	एल्बम पर जाएँ
+Go to the artist	कलाकार पर जाएँ
+Hide avoided things in search	खोज में टाली गई चीज़ें छिपाएँ
+History: the songs played last	इतिहास: हाल में चलाए गए गाने
+How the lyrics look	बोल कैसे दिखें
+INFO	जानकारी
+In playlists	प्लेलिस्ट में
+Info	जानकारी
+It is kept offline with its album: let the album go to change that.	यह अपने एल्बम के साथ ऑफ़लाइन रखा गया है: इसे बदलने के लिए एल्बम को छोड़ें।
+Jumping to a line plays	पंक्ति पर जाने से गाना चलता है
+KEEP	रखें
+Keep them	सब रखें
+Karaoke	कराओके
+Keep offline	ऑफ़लाइन रखें
+Keeping a song offline needs a server.	गाना ऑफ़लाइन रखने के लिए सर्वर चाहिए।
+Keeps a widget in its place; the others move around it.	विजेट को उसकी जगह पर रखता है; बाकी उसके आसपास खिसकते हैं।
+Kept offline with its album	अपने एल्बम के साथ ऑफ़लाइन रखा गया
+Kept offline. Click to let it go	ऑफ़लाइन रखा गया। छोड़ने के लिए क्लिक करें
+LATER	बाद में
+Leave them out	छोड़ दें
+LEAVE THEM OUT	छोड़ दें
+Length	अवधि
+Line height	पंक्ति की ऊँचाई
+Line spacing	पंक्ति की दूरी
+Listening to this song…	इस गाने का विश्लेषण हो रहा है…
+Listens to the song to time each word.	हर शब्द का समय तय करने के लिए गाने का विश्लेषण करता है।
+Loading lyrics…	बोल लोड हो रहे हैं…
+Loading the library…	लाइब्रेरी लोड हो रही है…
+Local file	स्थानीय फ़ाइल
+Lock	लॉक करें
+Looking for a newer version…	नया संस्करण खोजा जा रहा है…
+Looking for lyrics…	बोल खोजे जा रहे हैं…
+Looking…	खोज रहा है…
+Lyric options are back as they were.	बोल के विकल्प पहले जैसे हो गए।
+Lyric options are back to the default.	बोल के विकल्प डिफ़ॉल्ट पर लौट आए।
+Lyrics kept from LRCLIB	LRCLIB से सहेजे गए बोल
+Lyrics need the server	बोल के लिए सर्वर चाहिए
+Makes everything bigger or smaller. Ctrl and plus or minus do the same from anywhere, Ctrl and 0 goes back to 100%.	सब कुछ बड़ा या छोटा करता है। कहीं से भी Ctrl के साथ प्लस या माइनस यही करता है, और Ctrl के साथ 0 वापस 100% पर लाता है।
+Mono	मोनो
+Move a widget up or down; the others make room.	किसी विजेट को ऊपर या नीचे ले जाएँ; बाकी जगह बना देते हैं।
+Move here	यहाँ ले जाएँ
+Move here, after	यहाँ ले जाएँ, इसके बाद
+Move here, before	यहाँ ले जाएँ, इससे पहले
+MusicBrainz, Wikidata and Wikipedia	MusicBrainz, Wikidata और Wikipedia
+Muted. Click to unmute	म्यूट है। अनम्यूट करने के लिए क्लिक करें
+NEW PLAYLIST	नई प्लेलिस्ट
+NEW PLAYLIST WITH THIS SONG	इस गाने के साथ नई प्लेलिस्ट
+New playlist	नई प्लेलिस्ट
+New widget	नया विजेट
+Newest version	सबसे नया संस्करण
+No file chosen	कोई फ़ाइल नहीं चुनी गई
+No lyrics for this song	इस गाने के बोल नहीं हैं
+No lyrics for this song. Settings > Online can look them up.	इस गाने के बोल नहीं हैं। सेटिंग्स > ऑनलाइन में उन्हें खोजा जा सकता है।
+No playlists yet.	अभी कोई प्लेलिस्ट नहीं।
+None	कोई नहीं
+Not connected to a server.	किसी सर्वर से जुड़ा नहीं है।
+Nothing further in the queue can be played now.	कतार में आगे का कुछ भी अभी नहीं चलाया जा सकता।
+Nothing is playing	कुछ नहीं चल रहा
+Nothing is playing.	कुछ नहीं चल रहा।
+Nothing is sent unless its switch is on. Whatever is asked, the service sees your IP address.	जब तक संबंधित स्विच चालू न हो, कुछ नहीं भेजा जाता। जो भी पूछा जाए, सेवा को आपका IP पता दिखता है।
+Nothing of this artist is in the local library yet.	इस कलाकार का कुछ भी अभी स्थानीय लाइब्रेरी में नहीं है।
+Nothing playing	कुछ नहीं चल रहा
+OPEN IN SETTINGS	सेटिंग्स में खोलें
+On the list	सूची में
+Only a widget at the left or right edge can eat the bar's row	केवल बाएँ या दाएँ किनारे का विजेट ही बार की पंक्ति निगल सकता है
+Opens the same actions as a menu, and Reset widgets to default.	वही क्रियाएँ मेनू के रूप में खोलता है, साथ में “विजेट डिफ़ॉल्ट पर लौटाएँ”।
+Play them	उन्हें चलाएँ
+PLAY THEM TOO	उन्हें भी चलाएँ
+Pictures	तस्वीरें
+Pin position	जगह पिन करें
+Pin to the sidebar	साइडबार में पिन करें
+Pinned	पिन किया हुआ
+Pinned: keeps its place	पिन किया हुआ: अपनी जगह रखता है
+Play album	एल्बम चलाएँ
+Play all songs	सभी गाने चलाएँ
+Play favourites	पसंदीदा चलाएँ
+Play from here	यहाँ से चलाएँ
+Play next	इसके बाद चलाएँ
+Play now	अभी चलाएँ
+Play playlist	प्लेलिस्ट चलाएँ
+Play these songs	ये गाने चलाएँ
+Played here	यहाँ चलाया गया
+Playing	चल रहा है
+Playing an album or playlist with avoided songs	टाले गए गानों वाला एल्बम या प्लेलिस्ट चलाना
+Playing the album	एल्बम चल रहा है
+Playing the artist	कलाकार चल रहा है
+Playing the playlist	प्लेलिस्ट चल रही है
+Playlist	प्लेलिस्ट
+Playlist deleted.	प्लेलिस्ट हटा दी गई।
+Playlist name	प्लेलिस्ट का नाम
+Playlist picture	प्लेलिस्ट की तस्वीर
+Playlist picture saved on this computer.	प्लेलिस्ट की तस्वीर इस कंप्यूटर पर सहेजी गई।
+Press a key…	कोई कुंजी दबाएँ…
+Profile name	प्रोफ़ाइल का नाम
+REFRESH	ताज़ा करें
+REMOVE	हटाएँ
+REMOVE MY PICTURE	मेरी तस्वीर हटाएँ
+Remove them	उन्हें हटाएँ
+RESET	रीसेट
+RESET ALL	सब रीसेट करें
+RESET TO DEFAULT	डिफ़ॉल्ट पर लौटाएँ
+RESTART TO UPDATE	अपडेट के लिए रीस्टार्ट करें
+Rating	रेटिंग
+Rating a song needs a server.	गाने को रेटिंग देने के लिए सर्वर चाहिए।
+Recently added albums show up here.	हाल में जोड़े गए एल्बम यहाँ दिखेंगे।
+Remove from favourites	पसंदीदा से हटाएँ
+Remove from the queue	कतार से हटाएँ
+Remove this shortcut	यह शॉर्टकट हटाएँ
+Remove widget (you can add it back)	विजेट हटाएँ (आप उसे वापस जोड़ सकते हैं)
+Removed Vizamba from your application menu.	Vizamba आपके एप्लिकेशन मेनू से हटा दिया गया।
+Removed from your favourites.	आपके पसंदीदा से हटाया गया।
+Removed the lyrics kept from LRCLIB.	LRCLIB से सहेजे गए बोल हटा दिए गए।
+Removed the lyrics kept from LRCLIB. They are looked up again as songs play while the switch is on.	LRCLIB से सहेजे गए बोल हटा दिए गए। स्विच चालू रहने पर गाने चलते समय उन्हें फिर खोजा जाता है।
+Removed: click + to add back	हटाया गया: वापस जोड़ने के लिए + क्लिक करें
+Removes a widget. It stays in the list below, to add back.	विजेट हटाता है। वह नीचे की सूची में रहता है, वापस जोड़ने के लिए।
+Removes them from this computer.	इन्हें इस कंप्यूटर से हटाता है।
+Reset layout to default	लेआउट डिफ़ॉल्ट पर लौटाएँ
+Reset widgets to default	विजेट डिफ़ॉल्ट पर लौटाएँ
+Right click	राइट क्लिक
+SAVE	सहेजें
+SHORTCUTS	शॉर्टकट
+SHOW ALL	सब दिखाएँ
+SHOW IT	उसे दिखाएँ
+SHOW LESS	कम दिखाएँ
+SHRINK	सिकोड़ें
+SYNCING…	सिंक हो रहा है…
+Sample rate	सैंपल रेट
+Save the equalizer profile	इक्वलाइज़र प्रोफ़ाइल सहेजें
+Save these settings as a profile	इन सेटिंग्स को प्रोफ़ाइल के रूप में सहेजें
+Saved your changes to the biography.	जीवनी में आपके बदलाव सहेजे गए।
+Search	खोजें
+Search albums	एल्बम खोजें
+Search artists, albums, songs	कलाकार, एल्बम, गाने खोजें
+Search avoided	टाले गए में खोजें
+Search results leave out what is avoided.	खोज के नतीजों में टाली गई चीज़ें शामिल नहीं होतीं।
+Search this album	इस एल्बम में खोजें
+Search this playlist	इस प्लेलिस्ट में खोजें
+Server, saved on this computer	सर्वर, इस कंप्यूटर पर सहेजा हुआ
+Server, streamed	सर्वर, स्ट्रीमिंग
+Settings > Avoided	सेटिंग्स > टाले गए
+Settings > Avoided can answer this for you.	इसका जवाब सेटिंग्स > टाले गए में पहले से तय किया जा सकता है।
+Settings > Online	सेटिंग्स > ऑनलाइन
+Shrink toward the left	बाईं ओर सिकोड़ें
+Shrink toward the right	दाईं ओर सिकोड़ें
+Shuffle album	एल्बम शफ़ल करें
+Shuffle all songs	सभी गाने शफ़ल करें
+Shuffle favourites	पसंदीदा शफ़ल करें
+Shuffle playlist	प्लेलिस्ट शफ़ल करें
+Shuffle these songs	ये गाने शफ़ल करें
+Sing along now	अब साथ-साथ गाएँ
+Size on the server	सर्वर पर आकार
+Song info	गाने की जानकारी
+Songs on this computer	इस कंप्यूटर पर गाने
+Songs you play will be ranked here.	आप जो गाने चलाएँगे, वे यहाँ क्रम से दिखेंगे।
+Vizamba draws its own title bar and window buttons instead of the system's. Takes effect at once.	Vizamba सिस्टम के बजाय अपना टाइटल बार और विंडो बटन खुद बनाता है। तुरंत लागू होता है।
+Vizamba lyrics	Vizamba के बोल
+Source	स्रोत
+Stack above	ऊपर स्टैक करें
+Stack below	नीचे स्टैक करें
+Star a song in the player bar, or in its menu, to add it here.	प्लेयर बार में या गाने के मेनू में गाने पर तारा लगाएँ, वह यहाँ जुड़ जाएगा।
+Stays here	यहीं रहता है
+Stereo	स्टीरियो
+Stop avoiding it	टालना बंद करें
+Stop avoiding this album	इस एल्बम को टालना बंद करें
+Stop avoiding this artist	इस कलाकार को टालना बंद करें
+Stop avoiding this song	इस गाने को टालना बंद करें
+Stop eating	निगलना बंद करें
+Stop keeping it offline	ऑफ़लाइन रखना बंद करें
+Surprise me	कुछ भी सुनाओ
+Swap places in the stack	स्टैक में जगह बदलें
+Swap with	इससे अदला-बदली करें
+Switch Karaoke on to use it.	इसे इस्तेमाल करने के लिए कराओके चालू करें।
+Syncing…	सिंक हो रहा है…
+TRY AGAIN	फिर कोशिश करें
+Tell me when search hides something	खोज कुछ छिपाए तो मुझे बताएँ
+Text size	अक्षर का आकार
+That album is not in the local library and there is no server.	वह एल्बम स्थानीय लाइब्रेरी में नहीं है और कोई सर्वर नहीं है।
+That playlist is not in the local library and there is no server.	वह प्लेलिस्ट स्थानीय लाइब्रेरी में नहीं है और कोई सर्वर नहीं है।
+The accent colour follows the cover of the song that is playing.	एक्सेंट रंग चल रहे गाने के कवर के साथ बदलता है।
+The albums you play most will show up here.	आप जो एल्बम सबसे ज़्यादा चलाते हैं, वे यहाँ दिखेंगे।
+The bar cannot grow or shrink this way (it is pinned, or needs room for its controls)	बार इस तरह बड़ा या छोटा नहीं हो सकता (वह पिन है, या उसके नियंत्रणों को जगह चाहिए)
+The bar needs room for its controls	बार को अपने नियंत्रणों के लिए जगह चाहिए
+The bar or this widget is pinned in place	बार या यह विजेट अपनी जगह पर पिन है
+The biography cannot be empty.	जीवनी खाली नहीं हो सकती।
+The desktop did not keep the window above the others.	डेस्कटॉप ने विंडो को दूसरों के ऊपर नहीं रखा।
+The library has no songs yet.	लाइब्रेरी में अभी कोई गाना नहीं है।
+The library has not loaded yet.	लाइब्रेरी अभी लोड नहीं हुई है।
+The library is empty	लाइब्रेरी खाली है
+The logo's plate and name take the accent colour.	लोगो की पृष्ठभूमि और नाम एक्सेंट रंग लेते हैं।
+The password is kept in your system keyring (for example KDE Wallet), not in a file.	पासवर्ड आपके सिस्टम की कीरिंग (जैसे KDE Wallet) में रखा जाता है, किसी फ़ाइल में नहीं।
+The picture is kept here and uploaded to your server.	तस्वीर यहाँ रखी जाती है और आपके सर्वर पर अपलोड की जाती है।
+The picture stays on this computer only.	तस्वीर केवल इस कंप्यूटर पर रहती है।
+The server accepted the change but its favourites list does not show it.	सर्वर ने बदलाव स्वीकार किया, पर उसकी पसंदीदा सूची में वह नहीं दिखता।
+The server changed while the library was being fetched.	लाइब्रेरी लाते समय सर्वर बदल गया।
+The server sent no songs, so the library was kept as it was.	सर्वर ने कोई गाना नहीं भेजा, इसलिए लाइब्रेरी जैसी थी वैसी रखी गई।
+The songs on your server have no genre information.	आपके सर्वर के गानों में शैली की जानकारी नहीं है।
+There are no favourites to play.	चलाने के लिए कोई पसंदीदा नहीं है।
+There are no favourites to shuffle.	शफ़ल करने के लिए कोई पसंदीदा नहीं है।
+There is no biography for this artist yet.	इस कलाकार की अभी कोई जीवनी नहीं है।
+There is no room for it. Make the window wider, or delete or narrow another widget first.	इसके लिए जगह नहीं है। विंडो को चौड़ा करें, या पहले किसी और विजेट को हटाएँ या संकरा करें।
+There is nothing to shuffle.	शफ़ल करने के लिए कुछ नहीं है।
+This address is not encrypted (http): use https if the server is not on your own network.	यह पता एन्क्रिप्टेड नहीं है (http): अगर सर्वर आपके अपने नेटवर्क पर नहीं है तो https इस्तेमाल करें।
+This artist isn't in your library yet.	यह कलाकार अभी आपकी लाइब्रेरी में नहीं है।
+This playlist is empty.	यह प्लेलिस्ट खाली है।
+This song has no lyrics.	इस गाने के बोल नहीं हैं।
+This song's lyrics already have word times.	इस गाने के बोल में पहले से शब्दों का समय है।
+This song's lyrics have no times.	इस गाने के बोल में समय नहीं है।
+Time	समय
+Title	शीर्षक
+Turning a switch off stops new lookups. Biographies, pictures and lyrics that are already saved stay on this computer.	स्विच बंद करने से नई खोजें रुक जाती हैं। पहले से सहेजी जीवनियाँ, तस्वीरें और बोल इस कंप्यूटर पर रहते हैं।
+UNDO	पूर्ववत करें
+Unknown	अज्ञात
+Unpin	पिन हटाएँ
+Unpin position	जगह का पिन हटाएँ
+Unstack	स्टैक हटाएँ
+Unstack it first (right-click it), then move it.	पहले इसे स्टैक से निकालें (राइट क्लिक करें), फिर खिसकाएँ।
+Unstack, after	स्टैक हटाएँ, इसके बाद
+Unstack, before	स्टैक हटाएँ, इससे पहले
+Updates are not available on this system.	इस सिस्टम पर अपडेट उपलब्ध नहीं हैं।
+Visualizer	विज़ुअलाइज़र
+Volume on. Click to mute, hold to boost	आवाज़ चालू है। म्यूट करने के लिए क्लिक करें, बूस्ट के लिए दबाए रखें
+Waiting for the lyrics…	बोल का इंतज़ार है…
+Wayland does not let a program keep its own window on top. Use your desktop's own "keep above" (for example the window's right-click menu).	Wayland किसी प्रोग्राम को अपनी विंडो ऊपर रखने नहीं देता। अपने डेस्कटॉप का “ऊपर रखें” इस्तेमाल करें (जैसे विंडो का राइट-क्लिक मेनू)।
+What is avoided is never suggested: it is left out of Home, of the shuffles and of Surprise me. You can still open and play it yourself.	जो टाला गया है उसे कभी सुझाया नहीं जाता: वह होम, शफ़ल और “कुछ भी सुनाओ” से बाहर रहता है। आप उसे खुद खोलकर चला सकते हैं।
+When you ask for a biography: sends the artist's name (and its MusicBrainz id) to MusicBrainz, Wikidata and Wikipedia, which gives the article in your language.	जब आप जीवनी माँगते हैं: कलाकार का नाम (और उसकी MusicBrainz आईडी) MusicBrainz, Wikidata और Wikipedia को भेजता है, जो आपकी भाषा में लेख देता है।
+When you ask for a biography: sends the artist's name to TheAudioDB for a picture, if the artist has none.	जब आप जीवनी माँगते हैं: अगर कलाकार की कोई तस्वीर न हो तो तस्वीर के लिए कलाकार का नाम TheAudioDB को भेजता है।
+You have the newest version.	आपके पास सबसे नया संस्करण है।
+Your picture was removed from this computer (a copy sent to the server stays there)	आपकी तस्वीर इस कंप्यूटर से हटा दी गई (सर्वर को भेजी गई प्रति वहीं रहती है)
+Your server has no biography for this artist.	आपके सर्वर पर इस कलाकार की कोई जीवनी नहीं है।
+duplicate song	दोहराया गया गाना
+its album	उसका एल्बम
+its artist	उसका कलाकार
+that file is not a picture the program can read	वह फ़ाइल ऐसी तस्वीर नहीं है जिसे प्रोग्राम पढ़ सके
+the installer of the update failed	अपडेट का इंस्टॉलर विफल हो गया
+the playlist has changed meanwhile; open it again	इस बीच प्लेलिस्ट बदल गई है; उसे दोबारा खोलें
+the song	गाना
+the update could not be unpacked	अपडेट को खोला नहीं जा सका
+the update has no file name	अपडेट में फ़ाइल का नाम नहीं है
+the update has no installer in it	अपडेट में इंस्टॉलर नहीं है
+this copy was not installed by Vizamba's installer or started from its AppImage, so it cannot replace itself: download the new version	यह प्रति Vizamba के इंस्टॉलर से इंस्टॉल नहीं की गई थी और न ही उसके AppImage से शुरू की गई, इसलिए यह खुद को बदल नहीं सकती: नया संस्करण डाउनलोड करें
+this song	यह गाना
+updates are not available on this system	इस सिस्टम पर अपडेट उपलब्ध नहीं हैं
+your server	आपका सर्वर
+1 album	1 एल्बम
+1 artist	1 कलाकार
+1 duplicate song	1 दोहराया गया गाना
+1 result	1 नतीजा
+1 song	1 गाना
+Add “{}” to a playlist	“{}” को प्लेलिस्ट में जोड़ें
+Added the biography. {}	जीवनी जोड़ी गई। {}
+Added “{}” to the queue.	“{}” कतार में जोड़ा गया।
+Avoiding “{}”: it will not be suggested.	“{}” को टाला जा रहा है: उसे सुझाया नहीं जाएगा।
+Cache cleared: {} freed.	कैश साफ़ हुआ: {} खाली हुआ।
+Cache folder: {}	कैश फ़ोल्डर: {}
+Choose a picture for “{}”. Without one, the playlist shows a cover made from its songs.	“{}” के लिए तस्वीर चुनें। न चुनने पर प्लेलिस्ट अपने गानों के कवर से बना कवर दिखाती है।
+Could not change the application menu entry: {}	एप्लिकेशन मेनू प्रविष्टि बदली नहीं जा सकी: {}
+Could not change the favourite: {}	पसंदीदा बदला नहीं जा सका: {}
+Could not check for updates: {}	अपडेट की जाँच नहीं हो सकी: {}
+Could not get the biography: {}.{}	जीवनी नहीं मिल सकी: {}।{}
+Could not keep the album offline: {}	एल्बम को ऑफ़लाइन नहीं रखा जा सका: {}
+Could not open it: {}	इसे खोला नहीं जा सका: {}
+Could not open the album: {}	एल्बम खोला नहीं जा सका: {}
+Could not open the playlist: {}	प्लेलिस्ट खोली नहीं जा सकी: {}
+Could not save the biography: {}	जीवनी सहेजी नहीं जा सकी: {}
+Could not save the picture: {}	तस्वीर सहेजी नहीं जा सकी: {}
+Could not save the pin: {}	पिन सहेजा नहीं जा सका: {}
+Could not save the rating: {}	रेटिंग सहेजी नहीं जा सकी: {}
+Could not shuffle: {}	शफ़ल नहीं किया जा सका: {}
+Could not update: {}	अपडेट नहीं हो सका: {}
+Could not use that picture: {}	उस तस्वीर का उपयोग नहीं हो सका: {}
+Delete “{}”? The songs stay in your library; the playlist cannot be brought back.	“{}” हटाएँ? गाने आपकी लाइब्रेरी में रहेंगे; प्लेलिस्ट वापस नहीं लाई जा सकती।
+Deleted the profile “{}”. The sliders stay where they are.	प्रोफ़ाइल “{}” हटा दी गई। स्लाइडर वैसे ही रहते हैं।
+Download failed: {}	डाउनलोड विफल: {}
+Downloading Vizamba {}…	Vizamba {} डाउनलोड हो रहा है…
+Downloading for offline: {}/{}	ऑफ़लाइन के लिए डाउनलोड हो रहा है: {}/{}
+Downloading version {}…	संस्करण {} डाउनलोड हो रहा है…
+Installing Vizamba {}…	Vizamba {} इंस्टॉल हो रहा है…
+Installing version {}…	संस्करण {} इंस्टॉल हो रहा है…
+Keeping {} offline…	{} को ऑफ़लाइन रखा जा रहा है…
+Keeping “{}” offline…	“{}” को ऑफ़लाइन रखा जा रहा है…
+Library error: {}	लाइब्रेरी त्रुटि: {}
+Library error: {}. Will try again in a few minutes.	लाइब्रेरी त्रुटि: {}। कुछ मिनट में फिर कोशिश होगी।
+Library synced: {}.	लाइब्रेरी सिंक हुई: {}।
+Library: {}  ·  last synced {}	लाइब्रेरी: {}  ·  अंतिम सिंक {}
+No longer avoiding “{}”.	“{}” को अब नहीं टाला जा रहा।
+No songs match “{}”.	“{}” से कोई गाना मेल नहीं खाता।
+Nothing avoided matches “{}”.	“{}” से टाली गई कोई चीज़ मेल नहीं खाती।
+Nothing found for “{}”.	“{}” के लिए कुछ नहीं मिला।
+Now playing failed: {}	अभी चल रहे गाने की जानकारी भेजना विफल: {}
+Playlist picture saved here; the server did not take it: {}	प्लेलिस्ट की तस्वीर यहाँ सहेजी गई; सर्वर ने उसे नहीं लिया: {}
+REMOVE 1 DUPLICATE	1 दोहराया गाना हटाएँ
+REMOVE {} DUPLICATES	{} दोहराए गाने हटाएँ
+Rating removed from “{}”.	“{}” की रेटिंग हटा दी गई।
+Remove from “{}”	“{}” से हटाएँ
+Removed from “{}”.	“{}” से हटाया गया।
+Removed {} from the queue.	कतार से {} हटाए गए।
+SHOW MORE ({} of {})	और दिखाएँ ({} / {})
+Saved the equalizer profile “{}”.	इक्वलाइज़र प्रोफ़ाइल “{}” सहेजी गई।
+Searching for “{}”…	“{}” खोजा जा रहा है…
+Vizamba {} is ready to install.	Vizamba {} इंस्टॉल के लिए तैयार है।
+The library could not be synced, so your saved library is shown: {}	लाइब्रेरी सिंक नहीं हो सकी, इसलिए आपकी सहेजी हुई लाइब्रेरी दिखाई गई है: {}
+The password could not be kept in the system keyring ({}). You will be asked for it again next time.	पासवर्ड सिस्टम कीरिंग में रखा नहीं जा सका ({})। अगली बार आपसे फिर माँगा जाएगा।
+The playlist “{}” is back.	प्लेलिस्ट “{}” वापस आ गई।
+The profile “{}” is back.	प्रोफ़ाइल “{}” वापस आ गई।
+The update could not be downloaded: {}	अपडेट डाउनलोड नहीं हो सका: {}
+The update was not installed: {}	अपडेट इंस्टॉल नहीं हुआ: {}
+This is Vizamba {}	यह Vizamba {} है
+Version {} is available.	संस्करण {} उपलब्ध है।
+Version {} is available. This copy cannot update itself: download it from the releases page.	संस्करण {} उपलब्ध है। यह प्रति खुद को अपडेट नहीं कर सकती: उसे रिलीज़ पेज से डाउनलोड करें।
+Version {} is downloaded and checked.	संस्करण {} डाउनलोड और जाँच लिया गया है।
+What is new in {}	{} में नया क्या है
+could not keep the picture: {}	तस्वीर रखी नहीं जा सकी: {}
+not available. {}	उपलब्ध नहीं। {}
+{} albums	{} एल्बम
+{} artists	{} कलाकार
+{} duplicate songs	{} दोहराए गए गाने
+{} results	{} नतीजे
+{} songs	{} गाने
+“{}” has no duplicates.	“{}” में कोई दोहराव नहीं है।
+“{}” is no longer kept offline.	“{}” अब ऑफ़लाइन नहीं रखा गया है।
+“{}” is no longer pinned.	“{}” अब पिन नहीं है।
+“{}” is not on this computer, and it cannot be fetched now.	“{}” इस कंप्यूटर पर नहीं है, और अभी लाया नहीं जा सकता।
+“{}” is pinned to the sidebar.	“{}” साइडबार में पिन किया गया।
+“{}” plays next.	इसके बाद “{}” चलेगा।
+Show / hide Vizamba	Vizamba दिखाएँ / छिपाएँ
+Most played albums	सबसे ज़्यादा चलाए गए एल्बम
+Most played songs	सबसे ज़्यादा चलाए गए गाने
+Recently added	हाल में जोड़े गए
+Navigation	नेविगेशन
+Page	पेज
+Player bar	प्लेयर बार
+just now	अभी-अभी
+Shuffle	शफ़ल
+reviewed	जाँची हुई
+not reviewed	जाँची नहीं गई
+Local music	स्थानीय संगीत
+Choose the folder with your music	अपने संगीत वाला फ़ोल्डर चुनें
+Found {} in this folder.	इस फ़ोल्डर में {} मिले।
+I'LL ADD A SERVER LATER	सर्वर बाद में जोड़ें
+Your own music files work without a server. Connect any time in Settings > Server.	आपकी अपनी संगीत फ़ाइलें बिना सर्वर के चलती हैं। कभी भी सेटिंग्स > सर्वर में जुड़ें।
+Play the music on this computer	इस कंप्यूटर का संगीत चलाएँ
+Choose the folder where your music files are. Everything in it is added here, and plays straight from the disk.	वह फ़ोल्डर चुनें जहाँ आपकी संगीत फ़ाइलें हैं। उसमें जो कुछ है, यहाँ जुड़ जाता है और सीधे डिस्क से चलता है।
+CHOOSE FOLDER	फ़ोल्डर चुनें
+CHANGE FOLDER	फ़ोल्डर बदलें
+SCAN AGAIN	फिर स्कैन करें
+Looking for music in this folder…	इस फ़ोल्डर में संगीत खोजा जा रहा है…
+Downloaded	डाउनलोड किए गए
+Songs you downloaded from your server. They play without it.	आपके सर्वर से डाउनलोड किए गए गाने। वे उसके बिना चलते हैं।
+On this computer	इस कंप्यूटर पर
+More controls	और नियंत्रण
+Showing the time left. Click to show the length	बचा हुआ समय दिख रहा है। अवधि दिखाने के लिए क्लिक करें
+Showing the length. Click to show the time left	अवधि दिख रही है। बचा हुआ समय दिखाने के लिए क्लिक करें
+Lyrics search: {} of {} songs looked at	बोल की खोज: {} / {} गाने देखे गए
+Lyrics search needs your server to look at the lyrics once.	बोल की खोज के लिए आपके सर्वर को एक बार बोल देखने होंगे।
+Playing “{}” from {}.	“{}” चल रहा है, {} से।
+Lyrics are still being gathered: {} of {} songs looked at so far.	बोल अभी जुटाए जा रहे हैं: अब तक {} / {} गाने देखे गए।
+There is no next song	कोई अगला गाना नहीं है
+Scroll to change the volume	आवाज़ बदलने के लिए स्क्रोल करें
+Gather lyrics for search	खोज के लिए बोल जुटाएँ
+Asks your own server for the lyrics of your songs, one at a time in the background, and keeps them on this computer so lyrics can be searched instantly.	पृष्ठभूमि में एक-एक करके आपके अपने सर्वर से आपके गानों के बोल माँगता है और उन्हें इस कंप्यूटर पर रखता है, ताकि बोल तुरंत खोजे जा सकें।
+{} widened so the player bar keeps its controls.	“{}” को चौड़ा किया गया ताकि प्लेयर बार के नियंत्रण बने रहें।
+Go to the search	खोज पर जाएँ
+SHOW ALL ({} of {})	सब दिखाएँ ({} / {})
+Albums by {}	{} के एल्बम
+Songs by {}	{} के गाने
+{} matches	{} मिलान
+COPY ERROR LOG	त्रुटि लॉग कॉपी करें
+COPIED	कॉपी हो गया
+Sync the library to see your songs, albums and artists here.	अपने गाने, एल्बम और कलाकार यहाँ देखने के लिए लाइब्रेरी सिंक करें।
+No genres	कोई शैली नहीं
+Nothing is avoided	कुछ भी टाला नहीं गया
+Colour and motion	रंग और मोशन
+Size	आकार
+This computer	यह कंप्यूटर
+Profile	प्रोफ़ाइल
+Online activity	ऑनलाइन गतिविधि
+Online activity needs a server	ऑनलाइन गतिविधि के लिए सर्वर चाहिए
+Online activity is off	ऑनलाइन गतिविधि बंद है
+Online activity is off.	ऑनलाइन गतिविधि बंद है।
+Switch it on to share what you listen to and to see what the others on this server listen to.	इसे चालू करें ताकि आप जो सुनते हैं वह साझा हो और आप देख सकें कि इस सर्वर पर बाकी लोग क्या सुन रहे हैं।
+SWITCH ON	चालू करें
+Could not ask the server	सर्वर से जानकारी नहीं ली जा सकी
+Nobody else is listening	कोई और नहीं सुन रहा
+When someone on your server plays a song, you will see it here.	जब आपके सर्वर पर कोई गाना चलाएगा, वह आपको यहाँ दिखेगा।
+Profile needs a server	प्रोफ़ाइल के लिए सर्वर चाहिए
+You	आप
+Top artists	सबसे ज़्यादा सुने गए कलाकार
+Tells your own server what you are playing now, so the other people on it can see it, and shows you what they play. Switch it off and nothing is sent or asked.	आपके अपने सर्वर को बताता है कि आप अभी क्या चला रहे हैं, ताकि उस पर के बाकी लोग देख सकें, और आपको दिखाता है कि वे क्या चला रहे हैं। इसे बंद करें तो कुछ भेजा या पूछा नहीं जाता।
+now	अभी
+{} min ago	{} मिनट पहले
+{} h ago	{} घंटे पहले
+{} d ago	{} दिन पहले
+{} plays	{} बार चलाया
+1 liked song	1 पसंदीदा गाना
+{} liked songs	{} पसंदीदा गाने
+1 playlist	1 प्लेलिस्ट
+{} playlists	{} प्लेलिस्ट
+Nothing played yet.	अभी कुछ नहीं चलाया गया।
+Play liked songs	पसंदीदा गाने चलाएँ
+Shuffle liked songs	पसंदीदा गाने शफ़ल करें
+Online activity is on: click to switch it off	ऑनलाइन गतिविधि चालू है: बंद करने के लिए क्लिक करें
+Online activity is off: click to switch it on	ऑनलाइन गतिविधि बंद है: चालू करने के लिए क्लिक करें
+Most played artists	सबसे ज़्यादा सुने गए कलाकार
+Most played genres	सबसे ज़्यादा सुनी गई शैलियाँ
+Liked songs	पसंदीदा गाने
+Press the star on a song and it shows up here.	किसी गाने पर तारा दबाएँ और वह यहाँ दिखेगा।
+On this server	इस सर्वर पर
+Now playing	अभी चल रहा है
+Add to “{}”	“{}” में जोड़ें
+It is already in “{}”.	यह पहले से “{}” में है।
+Added to “{}”.	“{}” में जोड़ा गया।
+“{}” is already pinned.	“{}” पहले से पिन है।
+This song has no album to pin.	इस गाने का कोई एल्बम नहीं है जिसे पिन किया जा सके।
+Pin its album	उसका एल्बम पिन करें
+New playlist with this song	इस गाने के साथ नई प्लेलिस्ट
+Open the playlist	प्लेलिस्ट खोलें
+“{}” could not be played, so it was skipped.	“{}” चल नहीं सका, इसलिए उसे छोड़ दिया गया।
+“{}” could not be played. Nothing after it can be played now.	“{}” चल नहीं सका। उसके बाद का कुछ भी अभी नहीं चलाया जा सकता।
+{} songs could not be played, so they were skipped.	{} गाने चल नहीं सके, इसलिए उन्हें छोड़ दिया गया।
+{} songs could not be played. Nothing after them can be played now.	{} गाने चल नहीं सके। उनके बाद का कुछ भी अभी नहीं चलाया जा सकता।
+Nothing after it can be played now.	उसके बाद का कुछ भी अभी नहीं चलाया जा सकता।
+The sound device was disconnected. Vizamba goes on when one is available.	साउंड डिवाइस डिस्कनेक्ट हो गया। कोई डिवाइस मिलते ही Vizamba फिर चलने लगेगा।
+Playing on the sound device in use now.	अभी उपयोग में आ रहे साउंड डिवाइस पर चल रहा है।
+The picture for this artist is too large to show.	इस कलाकार की तस्वीर दिखाने के लिए बहुत बड़ी है।
+The sound device was disconnected, so playback was paused.	साउंड डिवाइस डिस्कनेक्ट हो गया, इसलिए प्लेबैक रोक दिया गया।
+This song could not be played. Try it again	यह गाना चल नहीं सका। फिर कोशिश करें
+GitHub allows only a few update checks an hour from one network. Try again in {} minutes.	GitHub एक नेटवर्क से घंटे में केवल कुछ ही अपडेट जाँचें करने देता है। {} मिनट बाद फिर कोशिश करें।
+LRCLIB is made by one developer. You can support them:	LRCLIB को एक ही डेवलपर बनाता है। आप उसका समर्थन कर सकते हैं:
+Activity service	गतिविधि सेवा
+Optional: the address of a Vizamba Activity service that runs next to your server and carries live presence. It sees your login's token (not your password) and what you play. Leave it empty to use the server only.	वैकल्पिक: Vizamba Activity सेवा का पता, जो आपके सर्वर के बगल में चलती है और लाइव स्थिति पहुँचाती है। वह आपके लॉगिन का टोकन (पासवर्ड नहीं) और आप क्या चला रहे हैं, देखती है। केवल सर्वर इस्तेमाल करने के लिए खाली छोड़ें।
+Connected to the activity service.	गतिविधि सेवा से जुड़ गया।
+The activity service could not be used: {}	गतिविधि सेवा इस्तेमाल नहीं हो सकी: {}
+That address is not valid.	यह पता मान्य नहीं है।
+Use https for the activity service unless it is on your own network.	जब तक गतिविधि सेवा आपके अपने नेटवर्क पर न हो, https इस्तेमाल करें।
+FOLLOWING	फ़ॉलो किए
+Blocked people	ब्लॉक किए गए लोग
+UNBLOCK	अनब्लॉक करें
+Blocked {}.	{} को ब्लॉक किया गया।
+Unblocked {}.	{} को अनब्लॉक किया गया।
+Block {}	{} को ब्लॉक करें
+Unblock {}	{} को अनब्लॉक करें
+Follow {}	{} को फ़ॉलो करें
+Stop following {}	{} को फ़ॉलो करना बंद करें
+React to {}	{} पर प्रतिक्रिया दें
+Like	पसंद
+Fire	आग
+Sad	उदास
+Laugh	हँसी
+Set its address in Settings > Online.	इसका पता सेटिंग्स > ऑनलाइन में डालें।
+Nobody you follow is listening	आप जिन्हें फ़ॉलो करते हैं उनमें से कोई नहीं सुन रहा
+Follow people with the button on their row, or switch FOLLOWING off to see everyone.	किसी की पंक्ति के बटन से उन्हें फ़ॉलो करें, या सबको देखने के लिए “फ़ॉलो किए” बंद करें।
+your song	आपका गाना
+The activity service is switched off. Only your server is used.	गतिविधि सेवा बंद है। केवल आपका सर्वर इस्तेमाल हो रहा है।
+Using https. Checking the activity service…	https इस्तेमाल हो रहा है। गतिविधि सेवा जाँची जा रही है…
+Checking the activity service…	गतिविधि सेवा जाँची जा रही है…
+Connected to the activity service. Nobody else is listening right now.	गतिविधि सेवा से जुड़ गया। अभी कोई और नहीं सुन रहा।
+Connected to the activity service. {} listening right now.	गतिविधि सेवा से जुड़ गया। अभी {} लोग सुन रहे हैं।
+Set the address of the activity service in Settings > Online to see profiles.	प्रोफ़ाइल देखने के लिए सेटिंग्स > ऑनलाइन में गतिविधि सेवा का पता डालें।
+Paused	रुका हुआ
+They share these numbers. Their liked songs and playlists stay private.	वे ये आँकड़े साझा करते हैं। उनके पसंदीदा गाने और प्लेलिस्ट निजी रहते हैं।
+This person shares no profile (or the activity service cannot be reached).	यह व्यक्ति कोई प्रोफ़ाइल साझा नहीं करता (या गतिविधि सेवा तक पहुँच नहीं हो रही)।
+Loading…	लोड हो रहा है…
+{} reacted with {} to “{}”.	{} ने {} से प्रतिक्रिया दी: “{}”
+Cut all	सब काटें
+Copy all	सब कॉपी करें
+Paste	चिपकाएँ
+Select all	सब चुनें
+Change your picture	अपनी तस्वीर बदलें
+Remove your picture	अपनी तस्वीर हटाएँ
+Choose your picture	अपनी तस्वीर चुनें
+Your picture was saved. Everyone using the activity service sees it.	आपकी तस्वीर सहेजी गई। गतिविधि सेवा इस्तेमाल करने वाले सभी इसे देखते हैं।
+Your picture was removed from the activity service.	आपकी तस्वीर गतिविधि सेवा से हटा दी गई।
+Set the address of the activity service in Settings > Online to change your picture.	तस्वीर बदलने के लिए सेटिंग्स > ऑनलाइन में गतिविधि सेवा का पता डालें।
+Today	आज
+ACCEPT	स्वीकार करें
+DECLINE	अस्वीकार करें
+Notifications	सूचनाएँ
+Invite people you follow to listen together.	जिन्हें आप फ़ॉलो करते हैं, उन्हें साथ सुनने का न्योता दें।
+Invite someone you follow	अपने फ़ॉलो किए किसी व्यक्ति को न्योता दें
+Invite to party	पार्टी में न्योता दें
+Invite to the party	पार्टी में न्योता दें
+Invite {} to your party	{} को अपनी पार्टी में न्योता दें
+Invited {} to the party.	{} को पार्टी में न्योता दिया गया।
+Leave the party	पार्टी छोड़ें
+Make {} the DJ	{} को DJ बनाएँ
+Nobody to invite. Follow someone first.	न्योता देने के लिए कोई नहीं। पहले किसी को फ़ॉलो करें।
+Open {}'s profile	{} की प्रोफ़ाइल खोलें
+Party	पार्टी
+Remove {} from the party	{} को पार्टी से हटाएँ
+The party has ended.	पार्टी समाप्त हो गई।
+The party is full.	पार्टी भरी हुई है।
+You are the DJ now.	अब आप DJ हैं।
+You are the DJ: what you play, everyone hears.	आप DJ हैं: आप जो चलाते हैं, सब सुनते हैं।
+{} (DJ)	{} (DJ)
+{} invited you to a party	{} ने आपको पार्टी में बुलाया है
+{} invited you to a party.	{} ने आपको पार्टी में बुलाया है।
+{} is the DJ now.	अब {} DJ हैं।
+{} is the DJ: you hear what they play.	{} DJ हैं: वे जो चलाते हैं, वही आप सुनते हैं।
+{} joined the party.	{} पार्टी में आ गए।
+{} left the party.	{} ने पार्टी छोड़ दी।
+Sent {} to {}.	{}, {} को भेजा गया।
+More emojis	और इमोजी
+You can't block yourself.	आप खुद को ब्लॉक नहीं कर सकते।
+Suggestions need the activity service.	सुझावों के लिए गतिविधि सेवा चाहिए।
+Suggested “{}” to {}.	“{}” को {} के लिए सुझाया गया।
+{} suggests “{}”.	{} का सुझाव: “{}”।
+Suggest to someone	किसी को सुझाएँ
+Suggest to	किसे सुझाएँ
+Nobody else is in the party.	पार्टी में और कोई नहीं है।
+Nobody to suggest it to. Follow someone first.	सुझाने के लिए कोई नहीं। पहले किसी को फ़ॉलो करें।
+PLAY	चलाएँ
+OPEN	खोलें
+It was not sent: {}	भेजा नहीं गया: {}
+No emoji found.	कोई इमोजी नहीं मिला।
+Search emoji	इमोजी खोजें
+Nothing new.	कुछ नया नहीं।
+Faces	चेहरे
+People and hands	लोग और हाथ
+Hearts and signs	दिल और चिह्न
+Animals and nature	जानवर और प्रकृति
+Food and drink	खाना और पेय
+Music and things	संगीत और चीज़ें
+EAT	निगलें
+More	और
+Eat the widget on the left	बाईं ओर के विजेट को निगलें
+Eat the widget on the right	दाईं ओर के विजेट को निगलें
+Shrink the bar toward the left, giving room back to the widget on the right	बार को बाईं ओर सिकोड़ें और दाईं ओर के विजेट को जगह लौटाएँ
+Shrink the bar toward the right, giving room back to the widget on the left	बार को दाईं ओर सिकोड़ें और बाईं ओर के विजेट को जगह लौटाएँ
+under {} and {}	{} और {} के नीचे
+Open the party widget	पार्टी विजेट खोलें
+Close the party widget	पार्टी विजेट बंद करें
+There is no room for the party widget. Make the window wider, or narrow another widget first.	पार्टी विजेट के लिए जगह नहीं है। विंडो चौड़ी करें, या पहले कोई दूसरा विजेट संकरा करें।
+Play “{}”	“{}” चलाएँ
+Open {}	{} खोलें
+Add the {} widget	{} विजेट जोड़ें
+Click to switch it on or off	चालू या बंद करने के लिए क्लिक करें
+Click to dismiss	बंद करने के लिए क्लिक करें
+Play from the matching line	मिली पंक्ति से चलाएँ
+Jump to this line	इस पंक्ति पर जाएँ
+These lyrics have no times	इन बोलों में समय नहीं है
+Seek: click or drag	आगे-पीछे जाएँ: क्लिक करें या खींचें
+Hide the queue	कतार छिपाएँ
+Show the queue	कतार दिखाएँ
+Move the queue to the right	कतार को दाईं ओर ले जाएँ
+Move the queue to the left	कतार को बाईं ओर ले जाएँ
+Clear all notifications	सभी सूचनाएँ साफ़ करें
+Open your profile	अपनी प्रोफ़ाइल खोलें
+Open your profile (right-click: leave the party)	अपनी प्रोफ़ाइल खोलें (राइट-क्लिक: पार्टी छोड़ें)
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your system keyring, not in a file.	Navidrome, अन्य OpenSubsonic सर्वर और Jellyfin के साथ काम करता है। पासवर्ड किसी फ़ाइल में नहीं, आपके सिस्टम के कीरिंग में रखा जाता है।
+This folder cannot be read.	यह फ़ोल्डर पढ़ा नहीं जा सका।
+1 genre	1 शैली
+{} genres	{} शैलियाँ
+Plays	कितनी बार चला
+You are already on this page.	आप पहले से इसी पेज पर हैं।
+The shortcut is hidden. Switch it on again in Settings > Appearance.	शॉर्टकट छिपा है। इसे सेटिंग्स > रूप-रंग में फिर चालू करें।
+Shrink to the shortcut	शॉर्टकट में समेटें
+{} is already on screen	{} पहले से स्क्रीन पर है
+Shortcut options	शॉर्टकट के विकल्प
+Widget shortcut	विजेट शॉर्टकट
+Popup size	पॉपअप का आकार
+Small	छोटा
+Medium	मध्यम
+Large	बड़ा
+HIDE THE SHORTCUT	शॉर्टकट छिपाएँ
+Background	बैकग्राउंड
+Default	डिफ़ॉल्ट
+Accent	एक्सेंट
+Hide while open	खुला रहने पर छिपाएँ
+A button at the bottom right of the page that opens a widget (the equalizer, the lyrics...) in a popup.	पेज के नीचे दाईं ओर एक बटन, जो कोई विजेट (इक्वलाइज़र, बोल...) पॉपअप में खोलता है।
+Close on page click	पेज पर क्लिक करने से बंद करें
+QR CODE FOR YOUR PHONE	आपके फ़ोन के लिए QR कोड
+The password is not in the keyring, so there is nothing to put in a code. Press RECONNECT first.	पासवर्ड कीरिंग में नहीं है, इसलिए कोड में डालने को कुछ नहीं है। पहले “दोबारा जुड़ें” दबाएँ।
+The code could not be made.	कोड नहीं बन सका।
+Include the Activity service	गतिविधि सेवा शामिल करें
+The code holds your password. Anyone who sees it can sign in to your server: close this window when you are done and do not share a picture of it.	इस कोड में आपका पासवर्ड है। इसे देखने वाला कोई भी आपके सर्वर में साइन इन कर सकता है: काम पूरा होने पर यह विंडो बंद करें और इसकी तस्वीर साझा न करें।
+SIGN IN WITH YOUR PHONE	अपने फ़ोन से साइन इन करें
+Sign in with your phone	अपने फ़ोन से साइन इन करें
+Waiting for your phone…	आपके फ़ोन का इंतज़ार है…
+The login goes through {} sealed with a key that is only in this code: the service cannot read it.	लॉगिन {} से होकर जाता है और ऐसी कुंजी से सील रहता है जो सिर्फ़ इस कोड में है: सेवा इसे पढ़ नहीं सकती।
+Your phone sent a login. Connect with it?	आपके फ़ोन ने लॉगिन भेजा है। इससे जुड़ें?
+{} as {}	{}, उपयोगकर्ता {}
+Activity service: {}	गतिविधि सेवा: {}
+What the phone sent could not be opened. Try again.	फ़ोन ने जो भेजा वह खुल नहीं सका। फिर कोशिश करें।
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	गतिविधि सेवा इतनी पुरानी है कि साइन-इन नहीं भेज सकती। संस्करण 0.3.1 या नया चाहिए।
+The phone did not answer in five minutes. Close this window and try again.	फ़ोन ने पाँच मिनट में जवाब नहीं दिया। यह विंडो बंद करके फिर कोशिश करें।
+CLOSE	बंद करें
+Pause between songs	गानों के बीच विराम
+Silence after a song ends by itself, before the next one starts; up to 5 minutes, 0 is off. Play or Next skips it.	गाना अपने-आप ख़त्म होने के बाद और अगला शुरू होने से पहले की ख़ामोशी; 5 मिनट तक, 0 यानी बंद। “चलाएँ” या “अगला” इसे छोड़ देता है।
+Fade out and in	फ़ेड आउट और फ़ेड इन
+Overlap	ओवरलैप
+The end of a song plays over the start of the next. Choosing it turns fading off.	एक गाने का अंत अगले की शुरुआत के ऊपर बजता है। इसे चुनने पर फ़ेड बंद हो जाता है।
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	विराम रहने पर गाने ओवरलैप नहीं हो सकते। इसके लिए विराम 0 करें।
+Next song in {}	अगला गाना {} में
+Click to type the volume	वॉल्यूम लिखने के लिए क्लिक करें
+Paused · next song in {}	रुका हुआ · अगला गाना {} में
+Repeats in {}	{} में दोहराएगा
+Paused · repeats in {}	रुका हुआ · {} में दोहराएगा
+Sign in with a code	कोड से साइन इन करें
+Set up your phone	अपना फ़ोन सेट अप करें
+Shows a code your phone scans: the address, user name and password are typed in for it.	एक कोड दिखाता है जिसे आपका फ़ोन स्कैन करता है: पता, उपयोगकर्ता नाम और पासवर्ड अपने-आप भर जाते हैं।
+Connect to a server first.	पहले किसी सर्वर से जुड़ें।
+Shows a code your phone scans to send its login here; nothing is typed on this computer.	एक कोड दिखाता है जिसे स्कैन करके आपका फ़ोन अपना लॉगिन यहाँ भेजता है; इस कंप्यूटर पर कुछ लिखना नहीं पड़ता।
+Press “Sign in a computer” and point the camera at this code.	“कंप्यूटर में साइन इन करें” दबाएँ और कैमरा इस कोड की ओर करें।
+Open Vizamba on your phone.	अपने फ़ोन पर Vizamba खोलें।
+On its first screen press “Scan a code from your computer” and point the camera here.	इसकी पहली स्क्रीन पर “कंप्यूटर से कोड स्कैन करें” दबाएँ और कैमरा यहाँ करें।
+The login is typed in for you: press Connect on the phone.	लॉगिन अपने-आप भर जाता है: फ़ोन पर “जुड़ें” दबाएँ।
+Computer	कंप्यूटर
+Phone	फ़ोन
+Your other device	आपका दूसरा डिवाइस
+Nothing is playing here.	यहाँ कुछ नहीं चल रहा।
+Music files on this computer cannot move to another device.	इस कंप्यूटर की संगीत फ़ाइलें दूसरे डिवाइस पर नहीं जा सकतीं।
+{} sent its music here.	{} ने अपना संगीत यहाँ भेजा।
+{} is not there any more.	{} अब वहाँ नहीं है।
+Could not reach your other device: {}	आपके दूसरे डिवाइस तक पहुँच नहीं हो सकी: {}
+Asked {} for its music.	{} से उसका संगीत माँगा गया।
+Play on another device	दूसरे डिवाइस पर चलाएँ
+Play “{}” on	“{}” यहाँ चलाएँ
+The Activity service needs version 0.4.0 or newer for this.	इसके लिए गतिविधि सेवा का संस्करण 0.4.0 या नया चाहिए।
+No other device is here. Open Vizamba on your phone, signed in as you.	यहाँ कोई दूसरा डिवाइस नहीं है। अपने फ़ोन पर अपने खाते से Vizamba खोलें।
+Paused: {}	रुका हुआ: {}
+PLAY THERE	वहाँ चलाएँ
+PLAY HERE	यहाँ चलाएँ
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	संगीत को अपने कंप्यूटर और फ़ोन के बीच ले जाएँ। इस डिवाइस का नाम और चल रहा गाना आपकी गतिविधि सेवा को भेजता है, ऑनलाइन गतिविधि बंद होने पर भी; इसे सिर्फ़ आपका खाता देखता है।
+Show this device to my other devices	यह डिवाइस मेरे दूसरे डिवाइसों को दिखाएँ
+Name of this device	इस डिवाइस का नाम
+What your other devices call it.	आपके दूसरे डिवाइस इसे इसी नाम से दिखाते हैं।
+Play on…	इस पर चलाएँ…
+Your devices	आपके डिवाइस
+Nothing came from {}.	{} से कुछ नहीं आया।
+Sent your music to {}.	आपका संगीत {} को भेजा गया।
+If it does not start, open Vizamba there.	अगर शुरू न हो, तो वहाँ Vizamba खोलें।
+{} songs stayed here (music files, or over 200).	{} गाने यहीं रहे (संगीत फ़ाइलें, या 200 से ज़्यादा)।
+Looking for your devices…	आपके डिवाइस खोजे जा रहे हैं…
+Needs a server and the Activity service: set its address in Settings > Online.	सर्वर और गतिविधि सेवा चाहिए: उसका पता सेटिंग्स > ऑनलाइन में डालें।
+On your phone open Vizamba: Profile, the gear, Sign in with a code.	अपने फ़ोन पर Vizamba खोलें: प्रोफ़ाइल, गियर, कोड से साइन इन करें।
+Press Send on the phone, then Connect here.	फ़ोन पर “भेजें” दबाएँ, फिर यहाँ “जुड़ें”।
+Puts {} in the code too.	{} को भी कोड में डालता है।
+Sent “{}” to {}.	“{}” {} को भेजा गया।
+This replaces {} as {} on this computer.	यह इस कंप्यूटर पर {} (उपयोगकर्ता {}) की जगह लेगा।
+Song menu	गाने का मेनू
+Put away until the window is wider: {}	विंडो चौड़ी होने तक हटाए गए: {}
+Player bar animation	प्लेयर बार का एनिमेशन
+How the colour behind the player bar moves.	प्लेयर बार के पीछे का रंग कैसे चलता है।
+Aurora	ध्रुवीय रोशनी
+Orbit	कक्षा
+Waves	लहरें
+Breathe	साँस
+Accent, moving colour and the player bar	एक्सेंट, चलता रंग और प्लेयर बार
+Activity	गतिविधि
+Automatic actions	अपने-आप होने वाले काम
+Biographies, pictures and lyrics from the internet	इंटरनेट से जीवनी, तस्वीरें और बोल
+Colour behind the player bar, the full-screen lyrics and the small window.	प्लेयर बार, पूरी स्क्रीन के बोल और छोटी विंडो के पीछे का रंग।
+Connection	कनेक्शन
+Defaults restored.	डिफ़ॉल्ट वापस लाए गए।
+Folder	फ़ोल्डर
+Glow strength	चमक की तीव्रता
+How big everything is drawn	सब कुछ कितना बड़ा दिखता है
+How often Vizamba fetches new songs, albums and artists from your server. An empty library is always filled when you start Vizamba.	Vizamba आपके सर्वर से नए गाने, एल्बम और कलाकार कितनी बार लाता है। खाली लाइब्रेरी Vizamba शुरू होने पर हमेशा भरी जाती है।
+How strong the player bar's colour is.	प्लेयर बार का रंग कितना गहरा है।
+Information lookups	जानकारी की खोज
+Library sync	लाइब्रेरी सिंक
+Loudness levelling	आवाज़ का स्तर बराबर करना
+Move music between your own devices	संगीत को अपने डिवाइसों के बीच ले जाएँ
+Moving colour	चलता रंग
+Animations	एनिमेशन
+Things move to their new place instead of jumping.	चीज़ें कूदने के बजाय अपनी नई जगह पर सरकती हैं।
+Pointer light	पॉइंटर की रोशनी
+The edges of buttons light up near the pointer.	पॉइंटर के पास बटनों के किनारे चमकते हैं।
+Pets	पालतू
+Show a pet	पालतू दिखाएँ
+A cat or a dog follows your pointer.	एक बिल्ली या कुत्ता आपके पॉइंटर के पीछे चलता है।
+Which pet	कौन-सा पालतू
+Cats	बिल्लियाँ
+Dogs	कुत्ते
+Ginger cat	नारंगी बिल्ली
+Black cat	काली बिल्ली
+Brown and cream cat	भूरी और क्रीम बिल्ली
+Grey and pink cat	स्लेटी और गुलाबी बिल्ली
+White cat	सफ़ेद बिल्ली
+Silver tabby cat	चाँदी जैसी धारीदार बिल्ली
+Golden retriever	गोल्डन रिट्रीवर
+Akita	अकिता
+Great Dane	ग्रेट डेन
+Schnauzer	श्नाउज़र
+Saint Bernard	सेंट बर्नार्ड
+Siberian husky	साइबेरियन हस्की
+Speed	रफ़्तार
+Slow	धीमी
+Normal	सामान्य
+Fast	तेज़
+Distance from the pointer	पॉइंटर से दूरी
+Near	पास
+Far	दूर
+Switch Show a pet on to choose.	चुनने के लिए “पालतू दिखाएँ” चालू करें।
+Music files on this computer	इस कंप्यूटर की संगीत फ़ाइलें
+Music sources	संगीत के स्रोत
+Next release	अगला संस्करण
+No folder is chosen.	कोई फ़ोल्डर नहीं चुना गया।
+Offline files	ऑफ़लाइन फ़ाइलें
+Pass a login between your computer and phone	कंप्यूटर और फ़ोन के बीच लॉगिन भेजें
+Pause when the output goes away	आउटपुट हटने पर रोकें
+Pauses, fades and overlaps between songs	गानों के बीच विराम, फ़ेड और ओवरलैप
+Player bar glow	प्लेयर बार की चमक
+Previous versions	पिछले संस्करण
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain: गानों के बीच आवाज़ का फ़र्क बराबर करता है, ट्रैक या एल्बम के हिसाब से।
+Restore defaults	डिफ़ॉल्ट वापस लाएँ
+Sound quality	आवाज़ की गुणवत्ता
+Storage	स्टोरेज
+Switch Moving colour on to choose one.	चुनने के लिए “चलता रंग” चालू करें।
+Switch Player bar glow on to choose one.	चुनने के लिए “प्लेयर बार की चमक” चालू करें।
+Switch Player bar glow on to set it.	सेट करने के लिए “प्लेयर बार की चमक” चालू करें।
+The colour behind covers, headers and the player bar keeps moving.	कवर, हेडर और प्लेयर बार के पीछे का रंग चलता रहता है।
+The language of every word	हर शब्द की भाषा
+The room songs may take on this computer	इस कंप्यूटर पर गाने कितनी जगह ले सकते हैं
+Transitions	ट्रांज़िशन
+Unplugging the headphones, or losing the sound device, pauses the music. Off: it goes on through the device in use then.	हेडफ़ोन निकालने या साउंड डिवाइस हटने पर संगीत रुक जाता है। बंद होने पर: उस समय इस्तेमाल हो रहे डिवाइस पर चलता रहता है।
+What Vizamba does by itself	Vizamba जो अपने-आप करता है
+What is kept to play without the server	सर्वर के बिना चलाने के लिए क्या रखा गया है
+What others see, and the Activity service	दूसरों को क्या दिखता है, और गतिविधि सेवा
+When your library is fetched from the server	आपकी लाइब्रेरी सर्वर से कब लाई जाती है
+Your server, user name and password	आपका सर्वर, उपयोगकर्ता नाम और पासवर्ड
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	हेडसेट, कार या किसी दूसरे प्रोग्राम का “स्टॉप” कुछ नहीं करता; रोकना पहले की तरह काम करता है।
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	गाना अंत में धीमा होता है और अगला धीरे-धीरे शुरू होता है। इसे चुनने पर ओवरलैप और स्मार्ट फ़ेड बंद हो जाते हैं।
+By album	एल्बम के हिसाब से
+By track	ट्रैक के हिसाब से
+Converted format	बदला गया फ़ॉर्मैट
+Custom	कस्टम
+Custom bit rate	कस्टम बिट रेट
+Ignore remote stop	रिमोट स्टॉप को अनदेखा करें
+Keep Repeat One	“एक गाना दोहराएँ” बनाए रखें
+Levelling preamp	लेवलिंग प्रीएम्प
+Longest smart fade	सबसे लंबा स्मार्ट फ़ेड
+Loudness levelling and streaming quality	आवाज़ का स्तर और स्ट्रीमिंग गुणवत्ता
+Makes levelled songs louder or quieter.	बराबर किए गए गानों की आवाज़ बढ़ाता या घटाता है।
+Next and Previous while paused stay paused.	रुके होने पर “अगला” और “पिछला” दबाने से संगीत रुका ही रहता है।
+Off	बंद
+On	चालू
+Original (no limit)	मूल (कोई सीमा नहीं)
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	हर ओवरलैप इस हिसाब से चुनता है कि एक गाना कितनी आवाज़ में ख़त्म और अगला कितनी में शुरू होता है। गाना मापे जाने तक “ओवरलैप” लागू रहता है; लगातार चलने वाले एल्बम जैसे हैं वैसे रहते हैं।
+Remember it	याद रखें
+Repeat One after closing	बंद करने के बाद एक गाना दोहराना
+Repeat all	सभी दोहराएँ
+Skipping keeps the pause	गाना बदलने पर रुका रहे
+Skipping with Repeat One	एक गाना दोहराते समय आगे-पीछे जाना
+Smart fade	स्मार्ट फ़ेड
+Stop after this song	इस गाने के बाद रुकें
+Streaming quality	स्ट्रीमिंग गुणवत्ता
+Switch Smart fade on to set it.	सेट करने के लिए “स्मार्ट फ़ेड” चालू करें।
+The format the server converts to when a limit applies.	सीमा लागू होने पर सर्वर जिस फ़ॉर्मैट में बदलता है।
+The highest bit rate asked of the server. Original sends your files as they are.	सर्वर से माँगा जाने वाला सबसे ऊँचा बिट रेट। “मूल” आपकी फ़ाइलें जैसी हैं वैसी भेजता है।
+Turn it off	इसे बंद करें
+What Next or Previous does to Repeat One.	“अगला” या “पिछला” एक गाना दोहराने के साथ क्या करता है।
+Whether it is still on the next time Vizamba starts.	Vizamba अगली बार शुरू होने पर यह चालू रहेगा या नहीं।
+Outputs	आउटपुट
+Own settings for headphones, speakers and other outputs	हेडफ़ोन, स्पीकर और दूसरे आउटपुट के लिए अलग सेटिंग्स
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	जिस आउटपुट की अपनी सेटिंग्स नहीं हैं, वह “ट्रांज़िशन” और “आवाज़ की गुणवत्ता” पेजों की सेटिंग्स और इक्वलाइज़र इस्तेमाल करता है।
+Looking for your outputs…	आपके आउटपुट खोजे जा रहे हैं…
+Own settings	अलग सेटिंग्स
+Uses the default settings	डिफ़ॉल्ट सेटिंग्स इस्तेमाल करता है
+In use	इस्तेमाल में
+Use the default settings	डिफ़ॉल्ट सेटिंग्स इस्तेमाल करें
+Off: this output has its own transitions, levelling and equalizer.	बंद होने पर: इस आउटपुट के अपने ट्रांज़िशन, लेवलिंग और इक्वलाइज़र होते हैं।
+Equalizer bands	इक्वलाइज़र बैंड
+Gives this output the bands the equalizer shows now.	इक्वलाइज़र में अभी दिख रहे बैंड इस आउटपुट को देता है।
+USE THE CURRENT ONES	मौजूदा इस्तेमाल करें
+Advanced	उन्नत
+All offline files	सभी ऑफ़लाइन फ़ाइलें
+All settings are back to their defaults.	सभी सेटिंग्स डिफ़ॉल्ट पर लौट आईं।
+Artist details	कलाकारों की जानकारी
+CANCEL WAITING	इंतज़ार वाले रद्द करें
+CLEAR	साफ़ करें
+Choose where songs are kept	चुनें कि गाने कहाँ रखे जाएँ
+Clean-up	सफ़ाई
+Covers on this computer	इस कंप्यूटर पर कवर
+Detailed logging	विस्तृत लॉग
+Diagnostics	जाँच
+Download queue	डाउनलोड की कतार
+Downloads	डाउनलोड
+Downloads at once	एक साथ डाउनलोड
+Draws a line around every box.	हर बॉक्स के चारों ओर रेखा खींचता है।
+Esc cancels.	Esc रद्द करता है।
+Esc keeps the folder as it is.	Esc फ़ोल्डर को जैसा है वैसा रखता है।
+Fetched as soon as you open an album or playlist, so it starts at once.	एल्बम या प्लेलिस्ट खोलते ही लाया जाता है, ताकि वह तुरंत शुरू हो।
+Files nothing refers to: {}	फ़ाइलें जिनका कहीं इस्तेमाल नहीं: {}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline and the queue are never removed.	सुने जा चुके गाने जो आप फिर चला सकते हैं; सबसे पहले वे हटते हैं जो सबसे पहले चले थे। ऑफ़लाइन रखे गाने और कतार कभी नहीं हटते।
+First song of a list you open	खोली गई सूची का पहला गाना
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	ऑफ़लाइन रखे गानों के लिए, स्ट्रीमिंग गुणवत्ता से अलग। बदलने पर वे फिर से लाए जाते हैं।
+Free the room taken by pictures and details	तस्वीरों और जानकारी से घिरी जगह खाली करें
+Full-size covers	पूरे आकार के कवर
+GO ON	जारी रखें
+How many of the coming songs are fetched while one plays.	एक गाना चलते समय आगे के कितने गाने लाए जाएँ।
+Image cache	तस्वीरों का कैश
+Images	तस्वीरें
+Keep chosen playlists	चुनी हुई प्लेलिस्ट रखें
+Keep covers on this computer	कवर इस कंप्यूटर पर रखें
+Keep favourites offline	पसंदीदा ऑफ़लाइन रखें
+Keep newest albums	नए एल्बम रखें
+Keep songs in {}? Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	गाने {} में रखें? डाउनलोड की गई हर चीज़ ले जाएँ, या सिर्फ़ ऑफ़लाइन रखे गाने (बाकी ज़रूरत पड़ने पर फिर लाए जाते हैं)।
+Kept by rule	नियम से रखे गए
+Kept by you {} · by rules {} · recently played {} · covers {}	आपके रखे {} · नियमों से {} · हाल में चले {} · कवर {}
+Layout outlines	लेआउट की रूपरेखा
+Loading ahead	पहले से लोड करना
+Logs and figures for finding problems	समस्याएँ खोजने के लिए लॉग और आँकड़े
+MOVE EVERYTHING	सब कुछ ले जाएँ
+Most space for automatic files	अपने-आप आई फ़ाइलों के लिए अधिकतम जगह
+Moving the songs…	गाने ले जाए जा रहे हैं…
+Never	कभी नहीं
+New favourites are downloaded.	नए पसंदीदा डाउनलोड होते हैं।
+Next songs	अगले गाने
+No limit	कोई सीमा नहीं
+ONLY KEPT SONGS	सिर्फ़ रखे गए गाने
+Off: covers are fetched again after Vizamba has been closed.	बंद होने पर: Vizamba बंद करने के बाद कवर फिर से लाए जाते हैं।
+Only recently played songs; what you keep offline stays.	सिर्फ़ हाल में चले गाने; जो आप ऑफ़लाइन रखते हैं वह रहता है।
+PAUSE ALL	सभी रोकें
+Playback figures	प्लेबैक के आँकड़े
+Put every setting back to its default?	हर सेटिंग को डिफ़ॉल्ट पर लौटाएँ?
+Quality of kept songs and how many download at once	रखे गए गानों की गुणवत्ता और एक साथ कितने डाउनलोड
+Quality of saved files	सहेजी गई फ़ाइलों की गुणवत्ता
+REMOVE ALL	सभी हटाएँ
+RETRY FAILED	विफल फिर आज़माएँ
+Recently played songs	हाल में चले गाने
+Remove every offline file ({})? This cannot be undone.	सभी ऑफ़लाइन फ़ाइलें ({}) हटाएँ? इसे वापस नहीं लाया जा सकता।
+Remove files not played for	इतने समय से न चली फ़ाइलें हटाएँ
+Reset	रीसेट
+Reset all settings	सभी सेटिंग्स रीसेट करें
+SAVE THE LOG	लॉग सहेजें
+Save the log	लॉग सहेजें
+Saves a file without passwords, tokens or addresses. Nothing is sent.	बिना पासवर्ड, टोकन या पते की फ़ाइल सहेजता है। कुछ भी भेजा नहीं जाता।
+Share a log	लॉग साझा करें
+Sharper covers that take more room and data.	ज़्यादा साफ़ कवर, जो ज़्यादा जगह और डेटा लेते हैं।
+Shows the engine's figures in a corner.	इंजन के आँकड़े एक कोने में दिखाता है।
+Song details from the internet	इंटरनेट से गानों की जानकारी
+Space for playback	प्लेबैक के लिए जगह
+Space for recently played	हाल में चले गानों के लिए जगह
+Space used	इस्तेमाल हुई जगह
+Start over with the defaults	डिफ़ॉल्ट के साथ नए सिरे से शुरू करें
+The albums added to your server last.	आपके सर्वर में सबसे हाल में जोड़े गए एल्बम।
+The log could not be saved.	लॉग सहेजा नहीं जा सका।
+The log is saved. Send it to the developer if you want to; nothing was sent.	लॉग सहेजा गया। चाहें तो डेवलपर को भेजें; कुछ भी भेजा नहीं गया है।
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	चल रहा गाना और पहले से लोड किए गए गाने: जगह भरने पर और कुछ पहले से लोड नहीं होता।
+The songs are in their new place.	गाने अपनी नई जगह पर हैं।
+The songs could not be moved; the folder is unchanged.	गाने ले जाए नहीं जा सके; फ़ोल्डर वैसा ही है।
+USE THE USUAL ONE	सामान्य वाला इस्तेमाल करें
+Unused files	बेकार फ़ाइलें
+Unused images	बेकार तस्वीरें
+What is fetched before it is needed	ज़रूरत से पहले क्या लाया जाता है
+Where songs are kept	गाने कहाँ रखे जाते हैं
+Writes much more to the log, to find a problem.	समस्या खोजने के लिए लॉग में बहुत ज़्यादा लिखता है।
+{} downloading, {} waiting, {} failed	{} डाउनलोड हो रहे, {} इंतज़ार में, {} विफल
+{} freed.	{} जगह खाली हुई।
+{} months	{} महीने
+{} on this computer	इस कंप्यूटर पर {}
+{} that cannot be brought back without downloading again.	{}, जो फिर डाउनलोड किए बिना वापस नहीं आएँगी।
+No setting matches “{}”.	“{}” से कोई सेटिंग मेल नहीं खाती।
+Not applied yet	अभी लागू नहीं हुआ
+Not connected	जुड़ा नहीं है
+Reset to default	डिफ़ॉल्ट पर लौटाएँ
+Search settings	सेटिंग्स में खोजें
+available offline	ऑफ़लाइन उपलब्ध
+Downloading: {} of {}	डाउनलोड हो रहा है: {} / {}
+Increase	बढ़ाएँ
+Decrease	घटाएँ
+Example song	नमूना गाना
+Example artist	नमूना कलाकार
+DISCARD	छोड़ें
+Playlist picture saved and sent to the server. Your phone shows it after its next library sync.	प्लेलिस्ट की तस्वीर सहेजकर सर्वर को भेज दी गई। आपका फ़ोन इसे अगले लाइब्रेरी सिंक के बाद दिखाएगा।
+Your picture was removed from this computer and from your server.	आपकी तस्वीर इस कंप्यूटर और आपके सर्वर से हटा दी गई।
+Removed here; the server kept its copy: {}	यहाँ से हटाई गई; सर्वर ने अपनी कॉपी रखी: {}
+Themes	थीम
+Colours, fonts and your own themes	रंग, फ़ॉन्ट और आपकी अपनी थीम
+Elegant	सुरुचिपूर्ण
+Playful	चंचल
+Minimalist	मिनिमलिस्ट
+Brutalist	ब्रूटलिस्ट
+My theme	मेरी थीम
+Brightness	उजाला
+Dark	गहरा
+Light	हल्का
+Your own theme is as bright as the background you pick.	आपकी अपनी थीम उतनी ही हल्की होती है जितना आपका चुना बैकग्राउंड।
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	“कवर से एक्सेंट रंग” चालू होने पर (रूप-रंग > रंग और मोशन) एक्सेंट गाने के साथ बदलता है; बंद होने पर थीम का रहता है।
+Text	टेक्स्ट
+Corners	कोने
+Sharp	नुकीले
+Soft	नरम
+Round	गोल
+Thick borders	मोटी किनारी
+The text would be too hard to read on this background.	इस बैकग्राउंड पर टेक्स्ट पढ़ना बहुत मुश्किल होगा।
+The accent would hardly show on this background.	इस बैकग्राउंड पर एक्सेंट मुश्किल से दिखेगा।
+Removed those lyrics from this song.	वे बोल इस गाने से हटाए गए।
+Lyrics are allowed on this song again.	इस गाने पर बोल फिर से चालू हैं।
+Could not remove the lyrics: {}	बोल हटाए नहीं जा सके: {}
+Could not bring the lyrics back: {}	बोल वापस नहीं लाए जा सके: {}
+Lyrics from LRCLIB. If they belong to another song, take them off this one.	LRCLIB से बोल। अगर ये किसी दूसरे गाने के हैं, तो इन्हें इससे हटाएँ।
+Lyrics from your server. Taking them off hides them on this computer; the server keeps them.	आपके सर्वर से बोल। हटाने पर ये इस कंप्यूटर पर छिप जाते हैं; सर्वर पर रहते हैं।
+You took the lyrics off this song.	आपने इस गाने के बोल हटा दिए।
+You took the lyrics off this song. Song info brings them back.	आपने इस गाने के बोल हटा दिए। गाने की जानकारी से इन्हें वापस ला सकते हैं।
+REMOVE THESE LYRICS	ये बोल हटाएँ
+BRING LYRICS BACK	बोल वापस लाएँ
+Apply or discard your changes before leaving this page.	यह पेज छोड़ने से पहले अपने बदलाव लागू करें या छोड़ें।
+Change it or discard it before leaving this page.	यह पेज छोड़ने से पहले इसे बदलें या छोड़ें।
+The DJ controls the music	संगीत DJ के हाथ में है
+The DJ controls the music. Leave the party to play your own.	संगीत DJ के हाथ में है। अपना संगीत चलाने के लिए पार्टी छोड़ें।
+Followers	फ़ॉलोअर
+Following	फ़ॉलो कर रहे
+Nobody follows you yet.	अभी आपको कोई फ़ॉलो नहीं करता।
+You follow nobody yet.	आप अभी किसी को फ़ॉलो नहीं करते।
+Nobody yet.	अभी कोई नहीं।
+Set the address of the activity service in Settings > Online.	गतिविधि सेवा का पता सेटिंग्स > ऑनलाइन में डालें।
+The activity service has to be version 0.5.0 or newer to list another person's followers.	किसी और के फ़ॉलोअर दिखाने के लिए गतिविधि सेवा का संस्करण 0.5.0 या नया होना चाहिए।
+1 artist has no biography saved here. Get it from your server?	1 कलाकार की जीवनी यहाँ सहेजी नहीं है। अपने सर्वर से लाएँ?
+{} artists have no biography saved here. Get them from your server?	{} कलाकारों की जीवनी यहाँ सहेजी नहीं है। अपने सर्वर से लाएँ?
+Also save your server's lyrics for all songs	आपके सर्वर से सभी गानों के बोल भी सहेजें
+Artists still empty: {}.	कलाकार जो अब भी खाली हैं: {}।
+Songs without timed lyrics: {}.	बिना समय वाले बोल के गाने: {}।
+Ask Wikipedia and TheAudioDB	Wikipedia और TheAudioDB से पूछें
+Sends artists' names and switches these lookups on.	कलाकारों के नाम भेजता है और ये खोजें चालू करता है।
+Ask LRCLIB	LRCLIB से पूछें
+Sends titles and artists and switches this lookup on.	शीर्षक और कलाकार भेजता है और यह खोज चालू करता है।
+Don't ask again	फिर न पूछें
+Settings > Online > Information lookups changes this.	इसे सेटिंग्स > ऑनलाइन > जानकारी की खोज में बदला जा सकता है।
+Ask	पूछें
+Always	हमेशा
+Filling in	जानकारी भरी जा रही है
+Fill artists from your server	कलाकारों की जानकारी अपने सर्वर से भरें
+Then from the internet	फिर इंटरनेट से
+Save lyrics for all songs ahead	सभी गानों के बोल पहले से सहेजें
+{} of {}	{} / {}
+Stop	रोकें
+Empty artists	बिना जानकारी वाले कलाकार
+Artists missing a biography or a picture: {}	बिना जीवनी या तस्वीर वाले कलाकार: {}
+Get now	अभी लाएँ
+Filling in stopped: the other side could not be reached. It goes on at the next start.	जानकारी भरना रुक गया: दूसरी ओर से संपर्क नहीं हो सका। अगली बार शुरू होने पर जारी रहेगा।
+Finished filling in what was missing.	जो कमी थी वह पूरी हो गई।
+After a sync, for artists with nothing saved here.	सिंक के बाद, उन कलाकारों के लिए जिनके बारे में यहाँ कुछ सहेजा नहीं है।
+For what the server leaves empty, from the lookups that are switched on.	सर्वर जो खाली छोड़ता है उसके लिए, चालू की गई खोजों से।
+Your server's lyrics are saved on this computer, so they show at once. LRCLIB is asked as chosen above.	आपके सर्वर के बोल इस कंप्यूटर पर सहेजे जाते हैं, इसलिए तुरंत दिखते हैं। LRCLIB से ऊपर के चुनाव के हिसाब से पूछा जाता है।
+GET	लाएँ
+NOT NOW	अभी नहीं
+STOP	रोकें
+GET NOW	अभी लाएँ
+Filling now	जानकारी भरी जा रही है
+Nothing is missing.	कोई कमी नहीं है।
+Disconnect	डिस्कनेक्ट करें
+Disconnect from {}?	{} से डिस्कनेक्ट करें?
+Esc keeps you in your party. The invitation waits in the Party widget.	Esc दबाने पर आप अपनी पार्टी में रहते हैं। न्योता पार्टी विजेट में इंतज़ार करता है।
+JOIN	शामिल हों
+Keep playing	चलने दें
+Keep songs kept offline	ऑफ़लाइन रखे गाने रहने दें
+LEAVE AND JOIN	छोड़कर शामिल हों
+Leave the party you are in to join {}'s?	{} की पार्टी में शामिल होने के लिए अपनी मौजूदा पार्टी छोड़ें?
+Library synced, but “{}” isn't on your server.	लाइब्रेरी सिंक हुई, पर “{}” आपके सर्वर पर नहीं है।
+Library synced. “{}” is in it now.	लाइब्रेरी सिंक हुई। “{}” अब उसमें है।
+Music from this server stops, and its songs leave the queue.	इस सर्वर का संगीत रुक जाता है और इसके गाने कतार से हट जाते हैं।
+STAY	यहीं रहें
+Syncing your library…	आपकी लाइब्रेरी सिंक हो रही है…
+Syncing your library… {}	आपकी लाइब्रेरी सिंक हो रही है… {}
+The library can't be synced without a server.	सर्वर के बिना लाइब्रेरी सिंक नहीं हो सकती।
+The library could not be synced: {}	लाइब्रेरी सिंक नहीं हो सकी: {}
+The sound moved to another output, so playback was paused.	आवाज़ दूसरे आउटपुट पर चली गई, इसलिए प्लेबैक रोक दिया गया।
+The sound moves to another output that is there: you chose it, the system's default changed, or a new device took over.	आवाज़ किसी दूसरे उपलब्ध आउटपुट पर जाती है: आपने उसे चुना, सिस्टम का डिफ़ॉल्ट बदला, या कोई नया डिवाइस आ गया।
+They stay on this computer for when you connect again. Off: they are deleted.	दोबारा जुड़ने तक ये इस कंप्यूटर पर रहते हैं। बंद होने पर: हटा दिए जाते हैं।
+This computer's copy of the library is removed.	इस कंप्यूटर पर मौजूद लाइब्रेरी की कॉपी हटाई जाती है।
+When the output device changes	आउटपुट डिवाइस बदलने पर
+You leave the party.	आप पार्टी छोड़ देते हैं।
+Your saved password is deleted from the keyring.	आपका सहेजा गया पासवर्ड कीरिंग से हटा दिया जाता है।
+{} suggests “{}”, but it isn't on your server.	{} “{}” सुझा रहे हैं, पर यह आपके सर्वर पर नहीं है।
+“{}” isn't on your server.	“{}” आपके सर्वर पर नहीं है।
+That invitation is no longer open.	वह न्योता अब मान्य नहीं है।
+Add from your library	अपनी लाइब्रेरी से जोड़ें
+Add to the end of the queue	कतार के अंत में जोड़ें
+Everyone	सभी
+Like everyone	सबकी तरह
+Nothing	कुछ नहीं
+Open the Party widget	पार्टी विजेट खोलें
+Party · {} listening · DJ: {}	पार्टी · {} सुन रहे हैं · DJ: {}
+Suggest only	सिर्फ़ सुझाव
+Suggested · {}	सुझाए गए · {}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	सुझाव आपकी कतार में रुके रहते हैं जब तक आप उन्हें लें या ठुकराएँ; जोड़े गए गाने सीधे अंत में जाते हैं।
+Take it back	वापस लें
+The DJ isn't taking songs from the party now.	DJ अभी पार्टी से गाने नहीं ले रहे हैं।
+Took back “{}”.	“{}” वापस लिया गया।
+Turn it down	ठुकराएँ
+Waiting for the DJ	DJ का इंतज़ार
+Who may add	कौन जोड़ सकता है
+Who may add to your queue	आपकी कतार में कौन जोड़ सकता है
+You have {} open suggestions. Wait for the DJ, or take one back in the queue.	आपके {} सुझाव बाकी हैं। DJ का इंतज़ार करें, या कतार में एक वापस लें।
+You're the DJ · {} listening	आप DJ हैं · {} सुन रहे हैं
+Your suggestions · {} of {}	आपके सुझाव · {} / {}
+{} added “{}” to the queue.	{} ने “{}” कतार में जोड़ा।
+{} and {} others	{} और {} अन्य
+Add to the DJ's queue	DJ की कतार में जोड़ें
+Suggest to the DJ	DJ को सुझाएँ
+{}'s queue	{} की कतार
+Cleared {} suggestions.	{} सुझाव हटाए गए।
+Paused here · Play rejoins {}	यहाँ रुका हुआ · चलाने पर {} के साथ फिर जुड़ेंगे
+SHOW ALL ({})	सभी दिखाएँ ({})
+That song couldn't be added. It stays in the list.	वह गाना जोड़ा नहीं जा सका। वह सूची में बना रहेगा।
+The party is over. Your own queue is back.	पार्टी ख़त्म हुई। आपकी अपनी कतार वापस आ गई।
+{} and 1 other	{} और 1 अन्य
+{} isn't taking songs from you now.	{} अब आपसे गाने नहीं ले रहे हैं।
+{} lets you add songs to the queue now.	{} अब आपको कतार में गाने जोड़ने देते हैं।
+{} lets you suggest songs now.	{} अब आपको गाने सुझाने देते हैं।
+{} turned down “{}”.	{} ने “{}” ठुकरा दिया।
+Leave the party? {} becomes the DJ.	पार्टी छोड़ें? {} DJ बनेंगे।
+LEAVE	छोड़ें
+Esc keeps you in the party.	Esc दबाने पर आप पार्टी में रहते हैं।
+A new body font takes over when Vizamba starts again; titles change at once.	नया टेक्स्ट फ़ॉन्ट Vizamba दोबारा शुरू होने पर लागू होता है; शीर्षक तुरंत बदलते हैं।
+A new theme of your own, starting from the one shown	दिखाई जा रही थीम से शुरू होने वाली आपकी अपनी नई थीम
+A notice on a floating surface	तैरती सतह पर एक सूचना
+Body font	टेक्स्ट का फ़ॉन्ट
+Borders	किनारी
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	पहले से मौजूद थीम अपने फ़ॉन्ट और रंग रखती हैं। उन्हें बदलने के लिए “नई थीम” दबाएँ: वह दिखाई जा रही थीम की कॉपी से शुरू होती है।
+Close the picker	रंग चयनकर्ता बंद करें
+Colours	रंग
+Delete this theme	यह थीम मिटाएँ
+Deleted the theme “{}”.	थीम “{}” मिटाई गई।
+Effects	इफ़ेक्ट
+Everything else: lists, buttons, settings.	बाकी सब कुछ: सूचियाँ, बटन, सेटिंग्स।
+Faint text	फीका टेक्स्ट
+Floating surfaces	तैरती सतहें
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	फ़ॉन्ट: Inter, Fraunces, Baloo 2, Space Grotesk और IBM Plex Sans, सभी मुफ़्त (SIL Open Font License)।
+Frames and outlines twice as thick, as Brutalist has them.	फ़्रेम और रूपरेखा दोगुनी मोटी, जैसी “ब्रूटलिस्ट” में है।
+Gradients	ग्रेडिएंट
+How strongly they glow and whether they move is in Appearance > Colour and motion.	ये कितने चमकते हैं और चलते हैं या नहीं, यह रूप-रंग > रंग और मोशन में है।
+Midnight Radio	आधी रात का रेडियो
+Name of the theme	थीम का नाम
+New theme	नई थीम
+Page names and the names of albums, artists and playlists.	पेजों के नाम और एल्बम, कलाकार व प्लेलिस्ट के नाम।
+Panels	पैनल
+Pick a colour	रंग चुनें
+Readable: at least {} : 1 is needed here.	पढ़ने लायक: यहाँ कम से कम {} : 1 चाहिए।
+Shape	आकृति
+Supporting text	सहायक टेक्स्ट
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	पेज हेडर के पीछे की चमक और प्लेयर बार पर बहते रंग। बंद होने पर: सपाट सतहें और बार पर हल्का रंग।
+Theme {}	थीम {}
+Title font	शीर्षक का फ़ॉन्ट
+Too faint: at least {} : 1 is needed here.	बहुत फीका: यहाँ कम से कम {} : 1 चाहिए।
+Type	फ़ॉन्ट
+Use {}	{} इस्तेमाल करें
+Worked out from them	इनसे निकाले गए
+Your theme	आपकी थीम
+PRIMARY	मुख्य
+SECONDARY	द्वितीयक
+QUIET	हल्का
+Apply or discard the changes to “{}” first.	पहले “{}” के बदलाव लागू करें या छोड़ें।
+Added “{}”. Press APPLY to use it.	“{}” जोड़ी गई। इस्तेमाल करने के लिए “लागू करें” दबाएँ।
+Ocean	सागर
+Forest	जंगल
+Sunset	सूर्यास्त
+Neon	नियॉन
+Rounded	गोल
+Soft corners	नरम कोने
+Serif titles	सेरिफ़ शीर्षक
+Yours	आपकी
+No theme has that yet.	अभी ऐसी कोई थीम नहीं है।
+All	सभी
+Your picture	आपकी तस्वीर
+Needs a server and the Activity service.	सर्वर और गतिविधि सेवा चाहिए।
+The sign-in goes through your Activity service. Type its address; your phone has to use the same one.	साइन-इन आपकी गतिविधि सेवा से होकर जाता है। उसका पता लिखें; आपके फ़ोन को भी वही सेवा इस्तेमाल करनी होगी।
+SHOW CODE	कोड दिखाएँ
+CHANGE ADDRESS	पता बदलें
+Set the activity service's address in Settings first.	पहले सेटिंग्स में गतिविधि सेवा का पता डालें।
+The Activity service could not be used: {}	गतिविधि सेवा इस्तेमाल नहीं हो सकी: {}
+Choose the folder with your music to see your songs, albums and artists here.	अपने गाने, एल्बम और कलाकार यहाँ देखने के लिए अपने संगीत का फ़ोल्डर चुनें।
+Could not save the playlist.	प्लेलिस्ट सहेजी नहीं जा सकी।
+Its files are no longer in your music folder.	इसकी फ़ाइलें अब आपके संगीत फ़ोल्डर में नहीं हैं।
+The server cannot hold files from this device.	सर्वर इस डिवाइस की फ़ाइलें नहीं रख सकता।
+Only songs in your library can go into a playlist.	प्लेलिस्ट में सिर्फ़ आपकी लाइब्रेरी के गाने जा सकते हैं।
+Created “{}”.	“{}” बनाई गई।
+Removed {} from “{}”.	{} हटाए गए (“{}”)।
+The DJ is playing a file only they have	DJ ऐसी फ़ाइल चला रहे हैं जो सिर्फ़ उनके पास है
+LOCAL	स्थानीय
+CHOOSE MUSIC FOLDER	संगीत फ़ोल्डर चुनें
+INCLUDE	शामिल करें
+KEEP SEPARATE	अलग रखें
+Include these songs in your library?	ये गाने अपनी लाइब्रेरी में शामिल करें?
+Settings > Music sources > Local music can change this. Esc asks again later.	इसे सेटिंग्स > संगीत के स्रोत > स्थानीय संगीत में बदला जा सकता है। Esc दबाने पर बाद में फिर पूछा जाएगा।
+Include local music in your library	स्थानीय संगीत अपनी लाइब्रेरी में शामिल करें
+Its songs show beside the server's in Home, Artists, Albums, Songs, Genres and search.	इसके गाने होम, कलाकार, एल्बम, गाने, शैलियाँ और खोज में सर्वर के गानों के साथ दिखते हैं।
+Without a server your local music is your library.	सर्वर के बिना आपका स्थानीय संगीत ही आपकी लाइब्रेरी है।
+Show the Local label	“स्थानीय” लेबल दिखाएँ
+Marks what is only on this computer.	उसे चिह्नित करता है जो सिर्फ़ इस कंप्यूटर पर है।
+The label shows only beside a server's library.	लेबल सिर्फ़ सर्वर की लाइब्रेरी के साथ दिखता है।
+Your local music stays.	आपका स्थानीय संगीत रहता है।
+From your server	आपके सर्वर से
+From Wikipedia, CC BY-SA	Wikipedia से, CC BY-SA
+From Wikipedia ({}), CC BY-SA	Wikipedia ({}) से, CC BY-SA
+Info: {}	जानकारी: {}
+Sound output	आवाज़ का आउटपुट
+System’s choice	सिस्टम की पसंद
+Only Vizamba’s sound moves. The system keeps its own choice.	सिर्फ़ Vizamba की आवाज़ बदलती है। सिस्टम अपनी पसंद बनाए रखता है।
+Playing on {}.	{} पर चल रहा है।
+That output could not be used, so Vizamba uses the system's.	वह आउटपुट इस्तेमाल नहीं हो सका, इसलिए Vizamba सिस्टम का आउटपुट इस्तेमाल करता है।
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	Vizamba की आवाज़ यहाँ भेजता है। सिस्टम अपनी पसंद बनाए रखता है, और अगली बार शुरू होने पर Vizamba फिर उसी को अपनाता है।
+USE THIS OUTPUT	यह आउटपुट इस्तेमाल करें
+IN USE	इस्तेमाल में
+{} is gone, so Vizamba uses the system's output.	{} अब नहीं है, इसलिए Vizamba सिस्टम का आउटपुट इस्तेमाल करता है।
+Connect this output to use it.	इस्तेमाल करने के लिए यह आउटपुट जोड़ें।
+Share my listening for mixes	मिक्स के लिए मेरा सुना हुआ साझा करें
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	आपके पसंदीदा और कितनी बार क्या चला, यह गतिविधि सेवा को भेजता है। दूसरों को सिर्फ़ मिक्स के चुने गाने दिखते हैं।
+Make mixes from your listening?	आपके सुने हुए से मिक्स बनाएँ?
+Today's playlist	आज की प्लेलिस्ट
+Renews every day.	हर दिन नई होती है।
+The Activity service is too old for mixes.	गतिविधि सेवा मिक्स के लिए बहुत पुरानी है।
+Mixes need a Navidrome server.	मिक्स के लिए Navidrome सर्वर चाहिए।
+Mixes only pick songs from them, if they share.	मिक्स इनके गाने तभी चुनते हैं जब ये साझा करें।
+Deleted “{}”.	“{}” मिटाया गया।
+The layout is back to its default.	लेआउट डिफ़ॉल्ट पर लौट आया।
+The queue was replaced.	कतार बदल दी गई।
+The rules for keeping songs are switched off too.	गाने रखने के नियम भी बंद हो जाते हैं।
+Every setting goes back to its default. Your login, kept files, playlists, avoided list, own themes, equalizer profiles and window layout stay.	हर सेटिंग डिफ़ॉल्ट पर लौटती है। आपका लॉगिन, रखी गई फ़ाइलें, प्लेलिस्ट, टाली गई सूची, अपनी थीम, इक्वलाइज़र प्रोफ़ाइल और विंडो का लेआउट रहते हैं।
+“{}” stopped early: its file is damaged or incomplete.	“{}” जल्दी रुक गया: उसकी फ़ाइल ख़राब या अधूरी है।
+“{}” stopped early. Its copy was incomplete and will be downloaded again.	“{}” जल्दी रुक गया। उसकी कॉपी अधूरी थी और फिर से डाउनलोड होगी।
+1 minute ago	1 मिनट पहले
+{} minutes ago	{} मिनट पहले
+1 hour ago	1 घंटा पहले
+{} hours ago	{} घंटे पहले
+1 day ago	1 दिन पहले
+{} days ago	{} दिन पहले
+Headset buttons	हेडसेट के बटन
+What presses of the headset's button do	हेडसेट का बटन दबाने पर क्या होता है
+Play / pause	चलाएँ / रोकें
+Favourite	पसंदीदा
+Repeat	दोहराएँ
+One press	एक बार दबाना
+Two presses	दो बार दबाना
+Three presses	तीन बार दबाना
+The computer cannot tell a headset's button from a keyboard's play/pause key or the system's media controls, so this is for all of them. With two and three presses set to Nothing, one press acts at once.	कंप्यूटर हेडसेट के बटन को कीबोर्ड की प्ले/पॉज़ कुंजी या सिस्टम के मीडिया कंट्रोल से अलग नहीं पहचान सकता, इसलिए यह सब पर लागू है। दो और तीन बार दबाना “कुछ नहीं” पर हो, तो एक बार दबाना तुरंत काम करता है।
+Pet pixel art by	पालतू की पिक्सेल कला:
+Home albums	होम के एल्बम
+Cards	कार्ड
+Classic	क्लासिक
+How the most played albums look on Home.	सबसे ज़्यादा चले एल्बम होम पर कैसे दिखते हैं।
+Show fewer pinned items	कम पिन किए आइटम दिखाएँ
+Show all {} pinned items	सभी {} पिन किए आइटम दिखाएँ
+WAVE	तरंग
+{} files named like music were skipped: they are not music inside.	संगीत जैसे नाम वाली {} फ़ाइलें छोड़ी गईं: उनके अंदर संगीत नहीं है।
+-90°	-90°
++90°	+90°
+Turn: {}°	घुमाव: {}°
+Reading the picture…	तस्वीर पढ़ी जा रही है…
+Saving…	सहेजा जा रहा है…
+Drag the picture to move it. Scroll to zoom.	तस्वीर को खिसकाने के लिए खींचें। ज़ूम करने के लिए स्क्रॉल करें।
+That file could not be read.	वह फ़ाइल पढ़ी नहीं जा सकी।
+That is not an ordinary file.	वह साधारण फ़ाइल नहीं है।
+That picture is larger than 10 MB.	वह तस्वीर 10 MB से बड़ी है।
+That file is not a PNG, JPEG, GIF or WebP picture.	वह फ़ाइल PNG, JPEG, GIF या WebP तस्वीर नहीं है।
+That picture has too many pixels (most 8192 a side).	उस तस्वीर में बहुत ज़्यादा पिक्सेल हैं (हर ओर अधिकतम 8192)।
+That file is not a music file.	वह फ़ाइल संगीत की फ़ाइल नहीं है।
+could not keep the picture	तस्वीर रखी नहीं जा सकी
+Pointer light in the accent	पॉइंटर की रोशनी एक्सेंट रंग में
+Shuffle cards	शफ़ल कार्ड
+How the All songs, Favourites and Surprise me cards look on Home.	होम पर “सभी गाने”, “पसंदीदा” और “कुछ भी सुनाओ” कार्ड कैसे दिखते हैं।
+Covers in a corner	कोने में कवर
+Covers all over	पूरे कार्ड पर कवर
+Nothing by {} is in your library yet.	आपकी लाइब्रेरी में अभी {} का कुछ नहीं है।
+That is not on your server.	वह आपके सर्वर पर नहीं है।
+Added {} to the queue.	कतार में जोड़ा गया: {}।
+There is nothing in it to add.	इसमें जोड़ने के लिए कुछ नहीं है।
+Could not get the songs: {}	गाने नहीं मिल सके: {}
+Open a link	लिंक खोलें
+You are going to leave Vizamba and open this address in your browser.	आप Vizamba से बाहर जाकर यह पता अपने ब्राउज़र में खोलेंगे।
+Checking…	जाँच हो रही है…
+DOWNLOAD UPDATE	अपडेट डाउनलोड करें
+Downloading…	डाउनलोड हो रहा है…
+Installing…	इंस्टॉल हो रहा है…
+Vizamba {} is available.	Vizamba {} उपलब्ध है।
+Your own pet	आपका अपना पालतू
+Your own	आपका अपना
+Add your own pet	अपना पालतू जोड़ें
+Choose your pet's picture	अपने पालतू की तस्वीर चुनें
+Frames: {}	फ़्रेम: {}
+Fewer frames	कम फ़्रेम
+More frames	ज़्यादा फ़्रेम
+Only a PNG strip of frames or an animated GIF can be a pet.	सिर्फ़ फ़्रेम की PNG पट्टी या एनिमेटेड GIF ही पालतू बन सकती है।
+That picture is too big.	वह तस्वीर बहुत बड़ी है।
+That file could not be read as a picture.	वह फ़ाइल तस्वीर के रूप में पढ़ी नहीं जा सकी।
+The picture's width does not divide into that many frames.	तस्वीर की चौड़ाई उतने फ़्रेम में बराबर नहीं बँटती।
+A pet can have at most {} frames.	पालतू में अधिकतम {} फ़्रेम हो सकते हैं।
+A frame can be at most {} pixels a side.	एक फ़्रेम की हर ओर अधिकतम {} पिक्सेल हो सकती है।
+A frame must be at least {} pixels a side.	एक फ़्रेम की हर ओर कम से कम {} पिक्सेल होनी चाहिए।
+Nothing is drawn in that picture.	उस तस्वीर में कुछ भी बना नहीं है।
+Your own pet could not be saved, so it stays only until Vizamba closes.	आपका पालतू सहेजा नहीं जा सका, इसलिए वह Vizamba बंद होने तक ही रहेगा।
+Your own pet is ready.	आपका अपना पालतू तैयार है।
+Your own pet was removed.	आपका अपना पालतू हटा दिया गया।
+A PNG strip with the frames side by side, or an animated GIF: up to {} frames, each up to {} pixels a side. It walks, runs and calls with all of them and rests on the first.	साथ-साथ रखे फ़्रेम की PNG पट्टी, या एनिमेटेड GIF: अधिकतम {} फ़्रेम, हर एक की ओर अधिकतम {} पिक्सेल। वह सभी फ़्रेम से चलता, दौड़ता और पुकारता है और पहले पर आराम करता है।
+Reading artists…	कलाकार पढ़े जा रहे हैं…
+Reading albums… {} of about {}	एल्बम पढ़े जा रहे हैं… {} / लगभग {}
+Reading albums… {}	एल्बम पढ़े जा रहे हैं… {}
+Reading songs… {} of about {}	गाने पढ़े जा रहे हैं… {} / लगभग {}
+Reading songs… {}	गाने पढ़े जा रहे हैं… {}
+Reading playlists and favourites…	प्लेलिस्ट और पसंदीदा पढ़े जा रहे हैं…
+{} (going on where it stopped)	{} (जहाँ रुका था वहीं से जारी)
+Syncing the library…	लाइब्रेरी सिंक हो रही है…
+Syncing: {} of about {} albums	सिंक हो रहा है: {} / लगभग {} एल्बम
+Syncing: {} albums	सिंक हो रहा है: {} एल्बम
+Syncing: {} of about {} songs	सिंक हो रहा है: {} / लगभग {} गाने
+Syncing: {} songs	सिंक हो रहा है: {} गाने
+Start radio	रेडियो शुरू करें
+Share link	लिंक साझा करें
+Made for you	आपके लिए
+A radio needs a server.	रेडियो के लिए सर्वर चाहिए।
+A radio cannot start from a file on this computer.	इस कंप्यूटर की फ़ाइल से रेडियो शुरू नहीं हो सकता।
+Looking for songs like “{}”…	“{}” जैसे गाने खोजे जा रहे हैं…
+Could not start a radio: {}	रेडियो शुरू नहीं हो सका: {}
+Your server found no songs like “{}”.	आपके सर्वर को “{}” जैसे गाने नहीं मिले।
+Share links need a server.	साझा करने वाले लिंक के लिए सर्वर चाहिए।
+A file on this computer cannot be shared as a link.	इस कंप्यूटर की फ़ाइल लिंक के रूप में साझा नहीं की जा सकती।
+Making a link…	लिंक बनाया जा रहा है…
+Link to “{}” copied: {}	“{}” का लिंक कॉपी हुआ: {}
+Your server does not offer share links. Switch sharing on in its settings.	आपका सर्वर साझा करने वाले लिंक नहीं देता। उसकी सेटिंग्स में साझा करना चालू करें।
+Your server does not let you make share links.	आपका सर्वर आपको साझा करने वाले लिंक बनाने नहीं देता।
+Could not make a link: {}	लिंक नहीं बन सका: {}
+The link no longer works.	लिंक अब काम नहीं करता।
+Could not take the link back: {}	लिंक वापस नहीं लिया जा सका: {}
+Radio	रेडियो
+1 station	1 स्टेशन
+{} stations	{} स्टेशन
+Radio needs a server	रेडियो के लिए सर्वर चाहिए
+Your radio stations are kept on your music server.	आपके रेडियो स्टेशन आपके संगीत सर्वर पर रखे जाते हैं।
+Could not read the stations	स्टेशन पढ़े नहीं जा सके
+Your server did not give the stations: {}	आपके सर्वर ने स्टेशन नहीं दिए: {}
+RELOAD	फिर लोड करें
+Looking for your stations…	आपके स्टेशन खोजे जा रहे हैं…
+No radio stations	कोई रेडियो स्टेशन नहीं
+Add stations on your server (in Navidrome, under Radios), then reload this page.	अपने सर्वर पर स्टेशन जोड़ें (Navidrome में “रेडियो” के अंतर्गत), फिर यह पेज दोबारा लोड करें।
+Reload the stations	स्टेशन फिर लोड करें
+On air	प्रसारण जारी
+Internet radio	इंटरनेट रेडियो
+LIVE	लाइव
+Live: a station cannot be sought	लाइव: स्टेशन को आगे-पीछे नहीं किया जा सकता
+“{}” stopped: {}	“{}” रुक गया: {}
+“{}” stopped sending.	“{}” का प्रसारण रुक गया।
+Leave the party to listen to the radio.	रेडियो सुनने के लिए पार्टी छोड़ें।
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	यह पता सिर्फ़ घर पर काम करता है। घर से बाहर सुनने के लिए Tailscale जैसा VPN इस्तेमाल करें, या अपने सर्वर तक HTTPS से पहुँचें।
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	यह पता सिर्फ़ घर पर काम करता है और एन्क्रिप्टेड नहीं है। घर से बाहर सुनने के लिए Tailscale जैसा VPN इस्तेमाल करें, या अपने सर्वर तक HTTPS से पहुँचें।
+Reached {} in {} ms, and the login works.	{} से {} मिलीसेकंड में संपर्क हुआ, और लॉगिन काम करता है।
+Reached the server, but it does not accept this user name and password.	सर्वर से संपर्क हुआ, पर वह यह उपयोगकर्ता नाम और पासवर्ड नहीं मानता।
+The server answered, but said: {}	सर्वर ने जवाब दिया, पर कहा: {}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	किसी ने जवाब दिया, पर वह संगीत सर्वर नहीं है। पता जाँचें: उसमें /navidrome जैसा पाथ चाहिए हो सकता है।
+The web server answered with the error {}. Check the address: it may need a path such as /navidrome.	वेब सर्वर ने त्रुटि {} के साथ जवाब दिया। पता जाँचें: उसमें /navidrome जैसा पाथ चाहिए हो सकता है।
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	इस पते पर कोई जवाब नहीं मिला। यह सिर्फ़ आपके घर के नेटवर्क पर काम करता है: क्या आप उससे जुड़े हैं? घर से बाहर Tailscale जैसा VPN चाहिए।
+Nothing answered at this address. Check the address, and that the server is running.	इस पते पर कोई जवाब नहीं मिला। पता जाँचें और देखें कि सर्वर चल रहा है।
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	सर्वर ने समय पर जवाब नहीं दिया। यह पता सिर्फ़ आपके घर के नेटवर्क पर काम करता है: क्या आप उससे जुड़े हैं? घर से बाहर Tailscale जैसा VPN चाहिए।
+The server did not answer in time. Check the address, and that the server is running.	सर्वर ने समय पर जवाब नहीं दिया। पता जाँचें और देखें कि सर्वर चल रहा है।
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	सर्वर ने जवाब दिया, पर उसके प्रमाणपत्र पर भरोसा नहीं है (वह समाप्त हो चुका, स्वयं हस्ताक्षरित या किसी और नाम का हो सकता है)।
+This address cannot be used: {}	यह पता इस्तेमाल नहीं हो सकता: {}
+Could not reach the server: {}	सर्वर से संपर्क नहीं हो सका: {}
+TESTING…	जाँच हो रही है…
+TEST	जाँचें
+NEW SMART PLAYLIST	नई स्मार्ट प्लेलिस्ट
+EDIT RULES	नियम बदलें
+Smart playlist	स्मार्ट प्लेलिस्ट
+Updates itself.	अपने-आप अपडेट होती है।
+This server cannot change smart playlists.	यह सर्वर स्मार्ट प्लेलिस्ट नहीं बदल सकता।
+The server does not let you do that to this playlist.	सर्वर आपको इस प्लेलिस्ट के साथ ऐसा नहीं करने देता।
+This playlist is not on the server any more.	यह प्लेलिस्ट अब सर्वर पर नहीं है।
+The server did not accept these rules.	सर्वर ने ये नियम नहीं माने।
+Smart playlists need an https address: the server's own login sends your password.	स्मार्ट प्लेलिस्ट के लिए https पता चाहिए: सर्वर का अपना लॉगिन आपका पासवर्ड भेजता है।
+The server said: {}	सर्वर ने कहा: {}
+Album artist	एल्बम कलाकार
+Comment	टिप्पणी
+File path	फ़ाइल का पाथ
+File type	फ़ाइल का प्रकार
+Year	साल
+Track number	ट्रैक नंबर
+Disc number	डिस्क नंबर
+Play count	कितनी बार चला
+Length (seconds)	लंबाई (सेकंड)
+Bitrate (kbps)	बिटरेट (kbps)
+Beats per minute	प्रति मिनट बीट
+Date added	जोड़ने की तारीख़
+Date changed	बदलने की तारीख़
+Last played	पिछली बार चला
+Date favourited	पसंदीदा बनाने की तारीख़
+Compilation	संकलन
+Has a cover	कवर है
+Random	बेतरतीब
+is	यह है
+is not	यह नहीं है
+contains	में यह है
+does not contain	में यह नहीं है
+starts with	की शुरुआत
+ends with	का अंत
+is more than	इससे ज़्यादा
+is less than	इससे कम
+is between	इनके बीच
+is before	इससे पहले
+is after	इसके बाद
+was in the last	पिछले दिनों में
+was not in the last	पिछले दिनों में नहीं
+{} is yes	{}: हाँ
+{} is no	{}: नहीं
+{} is {}	{}: {}
+{} is not {}	{}: {} नहीं
+{} does not contain {}	{} में {} नहीं है
+{} starts with {}	{} की शुरुआत {} से
+{} ends with {}	{} का अंत {} से
+{} contains {}	{} में {} है
+{} is more than {}	{} {} से ज़्यादा
+{} is less than {}	{} {} से कम
+{} is between {} and {}	{} {} और {} के बीच
+{} is before {}	{} {} से पहले
+{} is after {}	{} {} के बाद
+{} was not in the last {} days	{} पिछले {} दिनों में नहीं
+{} was in the last {} days	{} पिछले {} दिनों में
+ and 	 और 
+ or 	 या 
+Songs where {}.	वे गाने जिनमें: {}।
+Add a rule to say which songs belong.	कौन से गाने शामिल हों, यह बताने के लिए नियम जोड़ें।
+random order	बेतरतीब क्रम
+{}, lowest first	{}, सबसे कम पहले
+{}, highest first	{}, सबसे ज़्यादा पहले
+Sorted by {}.	क्रम: {}।
+At most {} songs.	अधिकतम {} गाने।
+Add at least one rule.	कम से कम एक नियम जोड़ें।
+That is more rules than the editor holds.	ये संपादक की सीमा से ज़्यादा नियम हैं।
+needs a value.	मान चाहिए।
+is too long.	बहुत लंबा है।
+needs a number.	संख्या चाहिए।
+starts after it ends.	शुरुआत अंत के बाद है।
+needs a date like 2024-03-31.	2024-03-31 जैसी तारीख़ चाहिए।
+needs a whole number of days, one or more.	दिनों की पूरी संख्या चाहिए, एक या ज़्यादा।
+The limit is a whole number, at least one.	सीमा एक पूरी संख्या है, कम से कम एक।
+Rule {}: {}	नियम {}: {}
+Days	दिन
+YYYY-MM-DD	YYYY-MM-DD
+From	से
+To	तक
+A number	संख्या
+Value	मान
+Yes	हाँ
+No	नहीं
+This rule is not finished.	यह नियम अधूरा है।
+Remove this rule	यह नियम हटाएँ
+HIGHEST FIRST	सबसे ज़्यादा पहले
+LOWEST FIRST	सबसे कम पहले
+Reverse the order	क्रम उलटें
+Remove this sorting	यह क्रम हटाएँ
+Rules of “{}”	“{}” के नियम
+Rules	नियम
+New smart playlist	नई स्मार्ट प्लेलिस्ट
+Reading the rules…	नियम पढ़े जा रहे हैं…
+Only the person who made this playlist can change its rules.	इस प्लेलिस्ट के नियम सिर्फ़ इसे बनाने वाला बदल सकता है।
+These rules have a group inside a group, or more than the editor shows. They are left as they are.	इन नियमों में समूह के अंदर समूह है, या संपादक जितना दिखाता है उससे ज़्यादा है। वे जैसे हैं वैसे रहेंगे।
+These rules use “{}”, which the editor does not have yet. They are left as they are.	ये नियम “{}” इस्तेमाल करते हैं, जो संपादक में अभी नहीं है। वे जैसे हैं वैसे रहेंगे।
+The rules of this playlist could not be read. They are left as they are.	इस प्लेलिस्ट के नियम पढ़े नहीं जा सके। वे जैसे हैं वैसे रहेंगे।
+Songs must follow	गानों को मानने होंगे
+ALL RULES	सभी नियम
+ANY RULE	कोई भी नियम
+Add a rule	नियम जोड़ें
+Sorted by	क्रम
+Add a sorting	क्रम जोड़ें
+Limit	सीमा
+SAVING…	सहेजा जा रहा है…
+Saved the rules of “{}”.	“{}” के नियम सहेजे गए।
+{} stopped answering, so the music plays here again.	{} ने जवाब देना बंद कर दिया, इसलिए संगीत फिर यहीं चल रहा है।
+Casting a song of your server needs the server.	आपके सर्वर का गाना कास्ट करने के लिए सर्वर चाहिए।
+{} cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	{} आपके सर्वर तक “{}” पर नहीं पहुँच सकता। सेटिंग्स > सर्वर में अपने नेटवर्क पर सर्वर का पता इस्तेमाल करें।
+The speaker cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	स्पीकर आपके सर्वर तक “{}” पर नहीं पहुँच सकता। सेटिंग्स > सर्वर में अपने नेटवर्क पर सर्वर का पता इस्तेमाल करें।
+Look for speakers and screens on your network (Chromecast and UPnP/DLNA)? This sends searches to your local network, and nothing to the internet.	अपने नेटवर्क पर स्पीकर और स्क्रीन (Chromecast और UPnP/DLNA) खोजें? इससे आपके स्थानीय नेटवर्क पर खोज भेजी जाती है, इंटरनेट पर कुछ नहीं।
+LOOK FOR SPEAKERS	स्पीकर खोजें
+Looking for speakers and screens…	स्पीकर और स्क्रीन खोजे जा रहे हैं…
+No speakers or screens found. They must be on the same network as this computer.	कोई स्पीकर या स्क्रीन नहीं मिली। वे इस कंप्यूटर वाले नेटवर्क पर ही होने चाहिए।
+Playing there	वहाँ चल रहा है
+Paused there	वहाँ रुका हुआ
+Starting…	शुरू हो रहा है…
+Connected	जुड़ा है
+Songs are sent one after another. There is no gapless or crossfade on a speaker.	गाने एक के बाद एक भेजे जाते हैं। स्पीकर पर बिना अंतराल प्लेबैक या क्रॉसफ़ेड नहीं होता।
+Playing on {}	{} पर चल रहा है
+UPnP speaker	UPnP स्पीकर
+Speakers and screens	स्पीकर और स्क्रीन
+Play on speakers and screens on your network	अपने नेटवर्क के स्पीकर और स्क्रीन पर चलाएँ
+Look for speakers on the network	नेटवर्क पर स्पीकर खोजें
+Looks for speakers and screens that Vizamba can play to (Chromecast and UPnP/DLNA) while the list of devices is open. It sends searches to your local network and nothing to the internet.	जब तक डिवाइसों की सूची खुली है, उन स्पीकर और स्क्रीन को खोजता है जिन पर Vizamba चला सकता है (Chromecast और UPnP/DLNA)। आपके स्थानीय नेटवर्क पर खोज भेजता है, इंटरनेट पर कुछ नहीं।
+A speaker fetches the song itself, from your server’s address (not “localhost”) or, for a file of this computer, from a small web server that runs only while that song is cast.	स्पीकर गाना खुद लाता है: आपके सर्वर के पते से (“localhost” नहीं), या इस कंप्यूटर की फ़ाइल के लिए एक छोटे वेब सर्वर से, जो सिर्फ़ वह गाना कास्ट होते समय चलता है।
+The server’s address, your user name and a login token are in the address the speaker is given; on a UPnP speaker they travel over your network unencrypted.	स्पीकर को दिए गए पते में सर्वर का पता, आपका उपयोगकर्ता नाम और लॉगिन टोकन होता है; UPnP स्पीकर पर ये आपके नेटवर्क में बिना एन्क्रिप्शन के जाते हैं।
+Songs are sent one after another: no gapless, crossfade or equalizer while casting.	गाने एक के बाद एक भेजे जाते हैं: कास्ट करते समय बिना अंतराल प्लेबैक, क्रॉसफ़ेड या इक्वलाइज़र नहीं।
+No random numbers to make an address.	पता बनाने के लिए यादृच्छिक संख्याएँ नहीं मिलीं।
+That is not a file.	वह फ़ाइल नहीं है।
+The device closed the connection.	डिवाइस ने कनेक्शन बंद कर दिया।
+The device could not be reached.	डिवाइस से संपर्क नहीं हो सका।
+The device could not play the song.	डिवाइस गाना नहीं चला सका।
+The device could not start its player.	डिवाइस अपना प्लेयर शुरू नहीं कर सका।
+The device did not answer.	डिवाइस ने जवाब नहीं दिया।
+The device did not start its player.	डिवाइस ने अपना प्लेयर शुरू नहीं किया।
+The device is still starting the song.	डिवाइस अभी गाना शुरू कर रहा है।
+The device refused the connection.	डिवाइस ने कनेक्शन ठुकरा दिया।
+The device sent something that is not Cast.	डिवाइस ने कुछ ऐसा भेजा जो Cast नहीं है।
+The device stopped answering.	डिवाइस ने जवाब देना बंद कर दिया।
+The file is not there any more.	फ़ाइल अब वहाँ नहीं है।
+The speaker cannot do that right now.	स्पीकर अभी यह नहीं कर सकता।
+The speaker cannot play this kind of file.	स्पीकर इस तरह की फ़ाइल नहीं चला सकता।
+The speaker could not be reached.	स्पीकर से संपर्क नहीं हो सका।
+The speaker could not find the song at its address.	स्पीकर को गाना उसके पते पर नहीं मिला।
+The speaker could not play the song.	स्पीकर गाना नहीं चला सका।
+The speaker could not reach the address of the song.	स्पीकर गाने के पते तक नहीं पहुँच सका।
+The speaker did not answer.	स्पीकर ने जवाब नहीं दिया।
+The speaker is busy with something else.	स्पीकर किसी और काम में व्यस्त है।
+The speaker refused the request.	स्पीकर ने अनुरोध ठुकरा दिया।
+The speaker's address is not usable.	स्पीकर का पता इस्तेमाल लायक नहीं है।
+The speaker's answer could not be read.	स्पीकर का जवाब पढ़ा नहीं जा सका।
+The speaker's answer was not what was expected.	स्पीकर का जवाब उम्मीद के मुताबिक नहीं था।
+The speaker's answer was too long.	स्पीकर का जवाब बहुत लंबा था।
+This speaker has no volume control to use.	इस स्पीकर में इस्तेमाल लायक वॉल्यूम कंट्रोल नहीं है।
+This computer has no network connection to the speaker.	इस कंप्यूटर का स्पीकर से नेटवर्क कनेक्शन नहीं है।
+Animated covers	चलते हुए कवर
+An album's large cover moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	एल्बम का बड़ा कवर तब हिलता है जब उसकी फ़ाइल एनिमेटेड हो (GIF या WebP)। सूचियाँ और छोटे कवर हमेशा स्थिर रहते हैं।
+Server type	सर्वर का प्रकार
+Find out when connecting	जुड़ते समय पता करें
+Navidrome or another Subsonic server	Navidrome या कोई दूसरा Subsonic सर्वर
+The Activity service works with Navidrome and other Subsonic servers only.	गतिविधि सेवा सिर्फ़ Navidrome और दूसरे Subsonic सर्वर के साथ काम करती है।
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	आपका Jellyfin सर्वर गतिविधि सेवा के साथ काम नहीं करता: इसके लिए Navidrome या कोई दूसरा Subsonic सर्वर चाहिए।
+Tells your own server what you are playing now. Switch it off and nothing is sent.	आपके अपने सर्वर को बताता है कि आप अभी क्या चला रहे हैं। बंद करने पर कुछ नहीं भेजा जाता।
+A speaker cannot play songs from a Jellyfin server yet.	स्पीकर अभी Jellyfin सर्वर के गाने नहीं चला सकता।
+Bars	पट्टियाँ
+Wave	तरंग
+Circle	गोला
+Mirror	दर्पण
+Ripples	लहरें
+Spectrogram	स्पेक्ट्रोग्राम
+Dots	बिंदु
+Terrain	भूभाग
+Particles	कण
+Horizon	क्षितिज
+Pool	तालाब
+Layers	परतें
+Vortex	भँवर
+Show the visualizer	विज़ुअलाइज़र दिखाएँ
+Show the lyrics	बोल दिखाएँ
+Full screen visualizer	पूरी स्क्रीन पर विज़ुअलाइज़र
+Vizamba was updated to version {}.	Vizamba संस्करण {} पर अपडेट हुआ।
+Open Settings	सेटिंग्स खोलें
+Scroll up a page	एक पेज ऊपर स्क्रॉल करें
+Scroll down a page	एक पेज नीचे स्क्रॉल करें
+Go to the top	सबसे ऊपर जाएँ
+Go to the bottom	सबसे नीचे जाएँ
+Quit Vizamba	Vizamba से बाहर निकलें
+Forward	आगे
+Pages	पेज
+move around outside Edit Mode	संपादन मोड के बाहर घूमना
+CONNECTING…	जुड़ रहा है…
+Using {} as {}	{} का इस्तेमाल {} के रूप में
+Motion	मोशन
+Colour	रंग
+Select widget to the left	बाईं ओर का विजेट चुनें
+Select widget to the right	दाईं ओर का विजेट चुनें
+Select widget above	ऊपर का विजेट चुनें
+Select widget below	नीचे का विजेट चुनें
+Move widget left	विजेट बाएँ ले जाएँ
+Move widget right	विजेट दाएँ ले जाएँ
+Move widget up	विजेट ऊपर ले जाएँ
+Move widget down	विजेट नीचे ले जाएँ
+Eat bar row (panel)	बार की पंक्ति निगलें (पैनल)
+Eat left (bar) / eat bar row (panel)	बाएँ निगलें (बार) / बार की पंक्ति निगलें (पैनल)
+Eat right (bar) / eat bar row (panel)	दाएँ निगलें (बार) / बार की पंक्ति निगलें (पैनल)
+Pull the left edge in (bar) / stop eating	बायाँ किनारा अंदर लें (बार) / निगलना रोकें
+Pull the right edge in (bar) / stop eating	दायाँ किनारा अंदर लें (बार) / निगलना रोकें
+Stop eating the bar row	बार की पंक्ति निगलना रोकें
+Cancel drag / close popup / leave	खींचना रद्द करें / पॉपअप बंद करें / बाहर निकलें
+Apply layout and leave Edit Mode	लेआउट लागू करें और संपादन मोड छोड़ें
+Delete selected widget	चुना हुआ विजेट मिटाएँ
+Enter / leave Edit Mode	संपादन मोड में जाएँ / उसे छोड़ें
+Undo the last layout change	लेआउट का पिछला बदलाव पूर्ववत करें
+Redo it	फिर से करें
+Play / pause (hold: 2x speed)	चलाएँ / रोकें (दबाए रखें: 2x गति)
+Rewind 5 s	5 सेकंड पीछे
+Forward 5 s	5 सेकंड आगे
+Next song	अगला गाना
+Previous song	पिछला गाना
+Volume up	आवाज़ बढ़ाएँ
+Volume down	आवाज़ घटाएँ
+Show / hide lyrics	बोल दिखाएँ / छिपाएँ
+Zoom in	ज़ूम बढ़ाएँ
+Zoom out	ज़ूम घटाएँ
+Zoom: back to 100%	ज़ूम: वापस 100%
+Select	चुनना
+pick a widget	कोई विजेट चुनें
+Move	खिसकाना
+move the selected widget	चुने हुए विजेट को खिसकाएँ
+Eat	निगलना
+eat the widget next to it, in the direction you press	बगल के विजेट को दबाई गई दिशा में निगलें
+Eat itself	सिमटना
+the widget retreats the way you press (→ pulls its left edge in)	विजेट दबाई गई दिशा में सिमटता है (→ उसका बायाँ किनारा अंदर लेता है)
+outside Edit Mode: Space taps play/pause, holds 2x	संपादन मोड के बाहर: स्पेस दबाने से चलाएँ/रोकें, दबाए रखने से 2x
+View	दृश्य
+everything on screen, bigger or smaller	स्क्रीन पर सब कुछ, बड़ा या छोटा
+Other	अन्य
+finish, delete, undo and redo, enter Edit Mode	पूरा करना, मिटाना, पूर्ववत और फिर से करना, संपादन मोड में जाना
+{} is already used by “{}”, so “{}” did not get it.	{} पहले से “{}” में इस्तेमाल है, इसलिए “{}” को नहीं मिला।
+{} is already used by “{}”.	{} पहले से “{}” में इस्तेमाल है।
+The activity service cannot be reached.	गतिविधि सेवा से संपर्क नहीं हो पा रहा।
+No matches	कुछ नहीं मिला
+Browse albums	एल्बम देखें
+Browse songs	गाने देखें
+No most played albums yet	अभी सबसे ज़्यादा चले एल्बम नहीं हैं
+Make one to keep songs together.	गाने साथ रखने के लिए एक बनाएँ।
+Nothing added yet	अभी कुछ नहीं जोड़ा गया
+No artists yet	अभी कोई कलाकार नहीं
+Nothing ranked yet	अभी कोई रैंकिंग नहीं
+Add them back to fill your Home page.	अपना होम पेज भरने के लिए इन्हें फिर जोड़ें।
+No favourites yet	अभी कोई पसंदीदा नहीं
+Add songs from any song’s menu.	किसी भी गाने के मेनू से गाने जोड़ें।
+Nothing here yet	यहाँ अभी कुछ नहीं है
+CONNECT A SERVER	सर्वर जोड़ें
+SHOW EVERYONE	सभी को दिखाएँ
+People who follow you show up here.	जो लोग आपको फ़ॉलो करते हैं वे यहाँ दिखते हैं।
+Follow people from the list of who is listening.	सुन रहे लोगों की सूची से लोगों को फ़ॉलो करें।
+They show up here.	वे यहाँ दिखते हैं।
+What you play most shows up here.	आप जो सबसे ज़्यादा चलाते हैं वह यहाँ दिखता है।
+Your library shows here once you connect.	जुड़ने के बाद आपकी लाइब्रेरी यहाँ दिखती है।
+A song shows up here once you have listened to half of it.	आधा सुनने के बाद गाना यहाँ दिखता है।
+The queue is empty	कतार खाली है
+Play a song, or add one with Add to queue.	कोई गाना चलाएँ, या “कतार में जोड़ें” से जोड़ें।
+SET ITS ADDRESS	इसका पता डालें
+Updates and invitations show up here.	अपडेट और न्योते यहाँ दिखते हैं।
+Nothing kept offline yet	अभी कुछ भी ऑफ़लाइन नहीं रखा गया
+The download icon on an album keeps it.	एल्बम पर डाउनलोड का आइकन उसे रख लेता है।
+Choose another filter, or show them all.	कोई दूसरा फ़िल्टर चुनें, या सभी दिखाएँ।
+artist	कलाकार
+album	एल्बम
+song	गाना
+Stop avoiding this {}	टालना बंद करें: {}
+Avoid this {}: it is never suggested	टालें ({}): कभी नहीं सुझाया जाएगा
+Version {} is available. This copy cannot update itself.	संस्करण {} उपलब्ध है। यह कॉपी खुद को अपडेट नहीं कर सकती।
+RELEASES PAGE	रिलीज़ पेज
+under {}	{} के नीचे
+Library: {}	लाइब्रेरी: {}
+{} at a time	एक बार में {}
+A random album	कोई भी एल्बम
+Keep these songs offline	ये गाने ऑफ़लाइन रखें
+{} min	{} मिनट
+by {}	{} की ओर से
+Songs you add are replaced. KEEP saves a copy.	आपके जोड़े गाने बदल दिए जाते हैं। “रखें” एक कॉपी सहेजता है।
+Disc {}	डिस्क {}
+All genres	सभी शैलियाँ
+From {}	{} से
+Try again	फिर आज़माएँ
+{} times	{} बार
+{} of 5	{} / 5
+Go to {}	{} पर जाएँ
+Avoid {}	{} को टालें
+“{}” is already kept.	“{}” पहले से रखी हुई है।
+Making today's playlist…	आज की प्लेलिस्ट बन रही है…
+There is nothing to make today's playlist from yet.	आज की प्लेलिस्ट बनाने के लिए अभी कुछ नहीं है।
+NO THANKS	नहीं, धन्यवाद
+Stop sharing your listening for mixes?	मिक्स के लिए अपना सुना हुआ साझा करना बंद करें?
+SWITCH OFF	बंद करें
+Today's playlist is deleted, and the Activity service forgets what you shared.	आज की प्लेलिस्ट मिटा दी जाती है, और गतिविधि सेवा आपका साझा किया हुआ भूल जाती है।
+{} back in the queue.	{} कतार में वापस।
+Connected: {}	जुड़ा है: {}
+No music files were found in {}.	{} में कोई संगीत फ़ाइल नहीं मिली।
+Playing “{}”.	“{}” चल रहा है।
+Rated “{}” {} of 5.	“{}” की रेटिंग: {} / 5।
+The equalizer is set to “{}”.	इक्वलाइज़र “{}” पर सेट है।
+Notifications cleared.	सूचनाएँ साफ़ हुईं।
+{} songs in it are avoided. Play them too, or leave them out?	इसके {} गाने टाले गए हैं। उन्हें भी चलाएँ, या छोड़ दें?
+1 song of “{}” is in the queue. Remove it from the queue?	“{}” का 1 गाना कतार में है। उसे कतार से हटाएँ?
+{} songs of “{}” are in the queue. Remove them from the queue?	{} गाने कतार में हैं (“{}”)। उन्हें कतार से हटाएँ?
+Your login, kept files, playlists, avoided list, own themes, equalizer profiles, Activity address, music folder and window layout stay.	आपका लॉगिन, रखी गई फ़ाइलें, प्लेलिस्ट, टाली गई सूची, अपनी थीम, इक्वलाइज़र प्रोफ़ाइल, गतिविधि सेवा का पता, संगीत फ़ोल्डर और विंडो का लेआउट रहते हैं।
+Restarting stops the music.	दोबारा शुरू करने पर संगीत रुक जाता है।
+Forgot “{}”.	“{}” को भुला दिया गया।
+FORGET	भूल जाएँ
+Forget this output	यह आउटपुट भूल जाएँ
+Takes it out of the list, with its own settings.	इसे इसकी अलग सेटिंग्स सहित सूची से हटाता है।
+This session is logged in through the VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS environment variables. Connect or Disconnect here makes the app ignore them from now on.	इस सत्र में लॉगिन VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS एनवायरनमेंट वेरिएबल से हुआ है। यहाँ जुड़ने या डिस्कनेक्ट करने पर ऐप आगे से इन्हें अनदेखा करेगा।
+1 result left out because you avoid it. You can also check the avoided list:	1 नतीजा नहीं दिखाया गया क्योंकि आप उसे टालते हैं। टाली गई सूची भी देख सकते हैं:
+{} results left out because you avoid them. You can also check the avoided list:	{} नतीजे नहीं दिखाए गए क्योंकि आप उन्हें टालते हैं। टाली गई सूची भी देख सकते हैं:
+Zoom {}%	ज़ूम {}%
+The last theme cannot be deleted.	आख़िरी थीम मिटाई नहीं जा सकती।
+1 month	1 महीना
+Tight	कम
+Loose	ज़्यादा
+Flat	सपाट
+Bass boost	ज़्यादा बेस
+Treble boost	ज़्यादा ट्रेबल
+Vocal	आवाज़
+Rock	रॉक
+Electronic	इलेक्ट्रॉनिक
+Acoustic	अकूस्टिक
+Loudness	लाउडनेस
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks. Settings > Online can change this.	आपके पसंदीदा और कितनी बार क्या चला, यह गतिविधि सेवा को भेजता है। दूसरों को सिर्फ़ मिक्स के चुने गाने दिखते हैं। इसे सेटिंग्स > ऑनलाइन में बदला जा सकता है।
+Clear the queue	कतार साफ़ करें
+Shortcut {} removed from “{}”.	शॉर्टकट {} “{}” से हटाया गया।
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	दूसरे आपको नहीं देखते: आपकी गतिविधि सेवा में यह किसी दूसरे डिवाइस से बंद किया गया है। फिर साझा करने के लिए इसे यहाँ बंद करके चालू करें।
+Until the light	उजाला होने तक
+Avoided: you avoid {}	टाला गया: आप {} को टालते हैं
+FOCUS MODE > {}	फ़ोकस मोड > {}
+Keys: {} select, Shift + key moves. More under Info and Shortcuts in the bar above.	कुंजियाँ: {} चुनती हैं, Shift + कुंजी खिसकाती है। ऊपर की बार में “जानकारी” और “शॉर्टकट” में और है।
+Sends the artist's name (and its MusicBrainz id, if the server has one) to {}	कलाकार का नाम (और सर्वर के पास हो तो उसकी MusicBrainz id) यहाँ भेजता है: {}
+Stop avoiding {}	{} को टालना बंद करें
+Nothing is playing. Type a song, album or artist to play one.	कुछ नहीं चल रहा। चलाने के लिए गाना, एल्बम या कलाकार लिखें।
+The prohibit icon on an artist or an album page, and Avoid in a song's menu, add to this list.	कलाकार या एल्बम पेज का मनाही आइकन, और गाने के मेनू में “टालें”, इस सूची में जोड़ते हैं।
+Suggested to you	आपको सुझाए गए
+Parties need the activity service	पार्टियों के लिए गतिविधि सेवा चाहिए
+Open “{}”	“{}” खोलें
+Listening	सुन रहे हैं
+Vizamba {} is ready. Restarting stops the music.	Vizamba {} तैयार है। दोबारा शुरू करने पर संगीत रुक जाता है।
+QUIT	बाहर निकलें
+Vizamba cannot open its database, so it cannot start. Details are in the log file: {}	Vizamba अपना डेटाबेस नहीं खोल सकता, इसलिए शुरू नहीं हो सकता। विवरण लॉग फ़ाइल में है: {}
+arrows	तीर कुंजियाँ
+{} (installed)	{} (इंस्टॉल किया हुआ)
+working	काम कर रहा है
+System media controls and media keys: {}	सिस्टम के मीडिया कंट्रोल और मीडिया कुंजियाँ: {}
+KRunner (KDE's search, Alt+Space): {}	KRunner (KDE की खोज, Alt+स्पेस): {}
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Esc	Esc
+Space	स्पेस
+Page Up	Page Up
+Page Down	Page Down
+Home (key)	Home
+End	End
+Enter (key)	Enter
+Delete (key)	Delete
+Give the profile a name.	प्रोफ़ाइल को एक नाम दें।
+That name belongs to a built-in profile. Choose another name.	यह नाम पहले से मौजूद एक प्रोफ़ाइल का है। कोई दूसरा नाम चुनें।
+{} and {}	{} और {}
+Settings were unreadable ({}); the old file was kept as {}	सेटिंग्स पढ़ी नहीं जा सकीं ({}); पुरानी फ़ाइल इस नाम से रखी गई है: {}
+Settings were unreadable ({}); {} is left as it is and nothing is saved until Vizamba starts again	सेटिंग्स पढ़ी नहीं जा सकीं ({}); {} वैसी ही रहेगी और Vizamba के दोबारा शुरू होने तक कुछ सहेजा नहीं जाएगा
+Shuffle on or off	शफ़ल चालू या बंद
+Set the volume	वॉल्यूम सेट करें
+Search Vizamba: type a song, an album or an artist	Vizamba में खोजें: कोई गाना, एल्बम या कलाकार लिखें
+Search Vizamba for “{}”	Vizamba में “{}” खोजें
+Search Vizamba for :q:	Vizamba में :q: खोजें
+Control Vizamba and play songs, albums and artists from your library	Vizamba को नियंत्रित करें और अपनी लाइब्रेरी के गाने, एल्बम और कलाकार चलाएँ
+KRunner is for KDE on Linux	KRunner केवल Linux पर KDE के लिए है
+Open in Vizamba	Vizamba में खोलें
+Music player for your OpenSubsonic server	आपके OpenSubsonic सर्वर के लिए म्यूज़िक प्लेयर
+there is no home folder	कोई होम फ़ोल्डर नहीं है
+could not write to {}: {}	{} में लिखा नहीं जा सका: {}
+not available on this system	इस सिस्टम पर उपलब्ध नहीं है
+could not create the helper window	सहायक विंडो नहीं बनाई जा सकी
+Windows refused the media session ({})	Windows ने मीडिया सत्र अस्वीकार कर दिया ({})
+could not enable the buttons ({})	बटन चालू नहीं किए जा सके ({})
+no answer from the media thread	मीडिया थ्रेड से कोई जवाब नहीं
+paused	रुका हुआ
+playing	चल रहा है
+{} · {} / {} s · queue {} · downloading {} · waiting {} · output {}	{} · {} / {} से. · कतार {} · डाउनलोड हो रहे {} · प्रतीक्षा में {} · आउटपुट {}

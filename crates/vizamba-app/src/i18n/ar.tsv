@@ -1,0 +1,1784 @@
+ (the window is too small for more)	 (النافذة صغيرة جدًا ولا تتسع للمزيد)
+ Wikipedia is switched off in Settings > Online.	 ويكيبيديا متوقفة في الإعدادات > عبر الإنترنت.
++ NEW WIDGET	+ ودجة جديدة
+1 play	تشغيل واحد
+1 song in it is avoided. Play it too, or leave it out?	أغنية واحدة فيها متجنَّبة. هل تُشغَّل أيضًا أم تُترك؟
+1 time	مرة واحدة
+A big window or an ultra-wide screen draws everything larger, so it stays easy to read.	في النافذة الكبيرة أو الشاشة فائقة العرض يُرسم كل شيء أكبر ليبقى سهل القراءة.
+A music player for your OpenSubsonic server (Navidrome and others).	مشغّل موسيقى لخادم OpenSubsonic الخاص بك (Navidrome وغيره).
+A new version is looked for at start. With this on it is downloaded and checked for you, and you choose when to restart.	يُبحث عن إصدار جديد عند البدء. عند تفعيله يُنزَّل ويُفحَص لأجلك، وأنت تختار متى تعيد التشغيل.
+A note under the results says so and links here.	ملاحظة أسفل النتائج تشير إلى ذلك وتنقلك إلى هنا.
+A random genre	نوع عشوائي
+APPLY	تطبيق
+ARRANGE HOME	ترتيب الرئيسية
+Add another shortcut	إضافة اختصار آخر
+Add back	إعادة الإضافة
+Add to favourites	إضافة إلى المفضلة
+Add to playlist	إضافة إلى قائمة تشغيل
+Add to queue	إضافة إلى قائمة الانتظار
+Add to the queue	إضافة إلى قائمة الانتظار
+Added Vizamba to your application menu. You can turn this off under Settings > Window.	أُضيف Vizamba إلى قائمة التطبيقات. يمكنك إيقاف ذلك من الإعدادات > النافذة.
+Added a picture for the artist.	أُضيفت صورة للفنان.
+Added to your favourites.	أُضيف إلى مفضلتك.
+Adding to a playlist needs a server.	الإضافة إلى قائمة تشغيل تحتاج إلى خادم.
+Adds Vizamba and its icon to ~/.local/share/applications and ~/.local/share/icons, pointing at this AppImage, so the menu and taskbar show the icon. Turning it off removes them. Turn it off before deleting the AppImage.	يضيف Vizamba وأيقونته إلى ~/.local/share/applications و ~/.local/share/icons مع الإشارة إلى ملف AppImage هذا، لتظهر الأيقونة في القائمة وشريط المهام. إيقافه يزيلهما. أوقفه قبل حذف ملف AppImage.
+Album	ألبوم
+Albums you keep offline stay playable without the server. Letting one go leaves its files until the cache needs the room.	الألبومات التي تحتفظ بها دون اتصال تبقى قابلة للتشغيل بلا خادم. تحرير ألبوم يترك ملفاته حتى تحتاج الذاكرة المؤقتة إلى المساحة.
+All shortcuts are back to their defaults.	عادت كل الاختصارات إلى الافتراضي.
+All songs	كل الأغاني
+Already in it	موجودة فيها بالفعل
+Also send it to the server	أرسلها إلى الخادم أيضًا
+Application menu entry	مدخل قائمة التطبيقات
+Artist	فنان
+Artist pictures from TheAudioDB	صور الفنانين من TheAudioDB
+Artists show up here once the library is synced.	يظهر الفنانون هنا بعد مزامنة المكتبة.
+Ask each time, play them anyway, or leave them out.	اسأل في كل مرة، أو شغّلها على أي حال، أو اتركها.
+Ask each time, take its songs out of the queue, or keep them there.	اسأل في كل مرة، أو أزل أغانيه من قائمة الانتظار، أو أبقِها فيها.
+Asks your own server for an artist's biography when you open the artist (the server may ask Last.fm itself).	يطلب من خادمك نبذة عن الفنان عند فتح صفحته (قد يسأل الخادم Last.fm بنفسه).
+Automatic, as songs play, when your server has no lyrics or only lyrics without times (also for files on this computer): sends the title, artist, album and length to LRCLIB. Lyrics that are found are kept on this computer, never sent to your server.	تلقائي، أثناء تشغيل الأغاني، عندما لا يملك خادمك كلمات أو يملك كلمات دون توقيت (وللملفات على هذا الحاسوب أيضًا): يرسل العنوان والفنان والألبوم والمدة إلى LRCLIB. تُحفظ الكلمات التي يُعثر عليها على هذا الحاسوب ولا تُرسل إلى خادمك أبدًا.
+Available offline (click to remove)	متاح دون اتصال (انقر للإزالة)
+Avoid this album	تجنّب هذا الألبوم
+Avoid this artist	تجنّب هذا الفنان
+Avoid this song	تجنّب هذه الأغنية
+Avoiding something that is in the queue	تجنّب شيء موجود في قائمة الانتظار
+Back	رجوع
+Back to the current line	العودة إلى السطر الحالي
+Back to the default look	العودة إلى المظهر الافتراضي
+Back to the playing song	العودة إلى الأغنية الجارية
+Back to the queue	العودة إلى قائمة الانتظار
+Bar to the bottom	الشريط إلى الأسفل
+Bar to the top	الشريط إلى الأعلى
+Biographies are switched off.	النبذات متوقفة.
+Biographies are switched off. Turn a source on in Settings > Online.	النبذات متوقفة. فعّل مصدرًا في الإعدادات > عبر الإنترنت.
+Biography from Wikipedia	نبذة من ويكيبيديا
+Biography from your server	نبذة من خادمك
+Bit depth	عمق البت
+Bit rate	معدل البت
+Bold	عريض
+Boost on (+3.5 dB). Click to mute, hold to turn the boost off	التعزيز مفعّل (+3.5 ديسيبل). انقر لكتم الصوت، واضغط مطولًا لإيقاف التعزيز
+CANCEL	إلغاء
+CHECK AGAIN	فحص مرة أخرى
+CHECK FOR UPDATES	التحقق من التحديثات
+CHOOSE FILE…	اختيار ملف…
+CLEAR CACHE	مسح الذاكرة المؤقتة
+CLEAR LYRICS	مسح الكلمات
+CREATE	إنشاء
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	تنبيه: هذا العنوان http وليس https. يمكن قراءة كل شيء، بما فيه رمز تسجيل الدخول، أثناء الطريق. استخدم https ما لم يكن الخادم على شبكتك الخاصة.
+Change how the sound is drawn	تغيير طريقة رسم الصوت
+Change them, or add more, in Settings > Shortcuts.	غيّرها أو أضف المزيد في الإعدادات > الاختصارات.
+Changelog	سجل التغييرات
+Channels	القنوات
+Choose a picture	اختيار صورة
+Choose a playlist picture	اختيار صورة لقائمة التشغيل
+Clear search	مسح البحث
+Clear the rating	مسح التقييم
+Click a shortcut to change it, + adds another. A key that already means something is refused, and you can go to it.	انقر اختصارًا لتغييره، وعلامة + تضيف آخر. يُرفض مفتاح له معنى بالفعل، ويمكنك الانتقال إليه.
+Click, then press the new keys (Esc cancels)	انقر ثم اضغط المفاتيح الجديدة (Esc للإلغاء)
+Close	إغلاق
+Close search	إغلاق البحث
+Codec	الترميز
+Coming later.	قريبًا.
+Connect to a server first	اتصل بخادم أولًا
+Connecting…	جارٍ الاتصال…
+Could not add the song.	تعذّرت إضافة الأغنية.
+Could not bring the playlist back.	تعذّرت إعادة قائمة التشغيل.
+Could not create the playlist.	تعذّر إنشاء قائمة التشغيل.
+Could not delete the playlist.	تعذّر حذف قائمة التشغيل.
+Could not follow the singing in this song.	تعذّر تتبّع الغناء في هذه الأغنية.
+Could not listen to this song.	تعذّر تحليل هذه الأغنية.
+Could not reach LRCLIB	تعذّر الوصول إلى LRCLIB
+Could not remove the duplicates.	تعذّرت إزالة المكرّرات.
+Could not remove the song.	تعذّرت إزالة الأغنية.
+DELETE	حذف
+DISMISS	إغلاق
+DONE	تم
+Defaults	الافتراضيات
+Delete	حذف
+Delete playlist	حذف قائمة التشغيل
+Delete this profile	حذف هذا الملف
+Delete this widget	حذف هذه الودجة
+Disconnected.	تم قطع الاتصال.
+Download updates automatically	تنزيل التحديثات تلقائيًا
+Downloading for offline…	جارٍ التنزيل للاستخدام دون اتصال…
+Drag	سحب
+Drag a widget to move it, drag an edge to resize it. Esc or Enter when you are done.	اسحب ودجة لنقلها، واسحب حافة لتغيير حجمها. Esc أو Enter عند الانتهاء.
+Drag to move. The lock keeps a place. X removes a widget.	اسحب للنقل. القفل يثبّت المكان. علامة X تزيل ودجة.
+Drop a side widget on the top or bottom of another to stack them. Drag the line between them to resize.	أسقط ودجة جانبية على أعلى أو أسفل أخرى لتكديسهما. اسحب الخط بينهما لتغيير الحجم.
+EAT DOWN	ابتلاع للأسفل
+EAT UP	ابتلاع للأعلى
+EATING DOWN	يبتلع للأسفل
+EATING UP	يبتلع للأعلى
+EDIT	تعديل
+EDIT LAYOUT	تعديل التخطيط
+EDIT MODE	وضع التعديل
+Eat down	ابتلاع للأسفل
+Eat left	ابتلاع لليسار
+Eat right	ابتلاع لليمين
+Eat up	ابتلاع للأعلى
+Edit Mode	وضع التعديل
+Edit mode shortcuts	اختصارات وضع التعديل
+Edit the biography	تعديل النبذة
+Edited by you	عدّلتَه أنت
+Equalizer	المعادل
+Equalizer off	المعادل متوقف
+Equalizer on	المعادل يعمل
+Esc or DONE leaves focus mode.	يمكن الخروج من وضع التركيز عبر Esc أو «تم».
+Every widget is already on screen.	كل الودجات على الشاشة بالفعل.
+Every widget is hidden.	كل الودجات مخفية.
+Everything in it is avoided, so nothing was played.	كل ما فيها متجنَّب، لذا لم يُشغَّل شيء.
+Favourites	المفضلة
+File size	حجم الملف
+Fill in the address, user name and password.	املأ العنوان واسم المستخدم وكلمة المرور.
+Focus in	تركيز
+Focus mode	وضع التركيز
+Focus out	إنهاء التركيز
+Following the singing in this song.	جارٍ تتبّع الغناء في هذه الأغنية.
+Format	الصيغة
+Found a version of these lyrics with times (from LRCLIB).	عُثر على نسخة من هذه الكلمات مع التوقيت (من LRCLIB).
+GET A PICTURE	احصل على صورة
+GET THE BIOGRAPHY	احصل على النبذة
+Genre	النوع
+Get one from Wikipedia: Settings > Online	احصل على واحدة من ويكيبيديا: الإعدادات > عبر الإنترنت
+Getting ready to listen to this song…	جارٍ التحضير لتحليل هذه الأغنية…
+Give the playlist a name.	أعطِ قائمة التشغيل اسمًا.
+Go to the album	الانتقال إلى الألبوم
+Go to the artist	الانتقال إلى الفنان
+Hide avoided things in search	إخفاء المتجنَّب في البحث
+History: the songs played last	السجل: آخر الأغاني المشغَّلة
+How the lyrics look	شكل كلمات الأغنية
+INFO	معلومات
+In playlists	في قوائم التشغيل
+Info	معلومات
+It is kept offline with its album: let the album go to change that.	محفوظة دون اتصال مع ألبومها: حرّر الألبوم لتغيير ذلك.
+Jumping to a line plays	القفز إلى سطر يبدأ التشغيل
+KEEP	إبقاء
+Keep them	إبقاؤها
+Karaoke	كاريوكي
+Keep offline	الاحتفاظ دون اتصال
+Keeping a song offline needs a server.	الاحتفاظ بأغنية دون اتصال يحتاج إلى خادم.
+Keeps a widget in its place; the others move around it.	يُبقي الودجة في مكانها؛ والبقية تتحرك حولها.
+Kept offline with its album	محفوظة دون اتصال مع ألبومها
+Kept offline. Click to let it go	محفوظة دون اتصال. انقر لتحريرها
+LATER	لاحقًا
+Leave them out	تركها
+LEAVE THEM OUT	تركها
+Length	المدة
+Line height	ارتفاع السطر
+Line spacing	تباعد الأسطر
+Listening to this song…	جارٍ تحليل هذه الأغنية…
+Listens to the song to time each word.	يحلّل الأغنية لتوقيت كل كلمة.
+Loading lyrics…	جارٍ تحميل الكلمات…
+Loading the library…	جارٍ تحميل المكتبة…
+Local file	ملف محلي
+Lock	قفل
+Looking for a newer version…	جارٍ البحث عن إصدار أحدث…
+Looking for lyrics…	جارٍ البحث عن الكلمات…
+Looking…	جارٍ البحث…
+Lyric options are back as they were.	عادت خيارات الكلمات كما كانت.
+Lyric options are back to the default.	عادت خيارات الكلمات إلى الافتراضي.
+Lyrics kept from LRCLIB	كلمات محفوظة من LRCLIB
+Lyrics need the server	الكلمات تحتاج إلى الخادم
+Makes everything bigger or smaller. Ctrl and plus or minus do the same from anywhere, Ctrl and 0 goes back to 100%.	يجعل كل شيء أكبر أو أصغر. Ctrl مع زائد أو ناقص تفعلان الشيء نفسه من أي مكان، وCtrl مع 0 يعود إلى 100%.
+Mono	أحادي
+Move a widget up or down; the others make room.	انقل ودجة للأعلى أو للأسفل؛ وتفسح البقية المجال.
+Move here	نقل إلى هنا
+Move here, after	نقل إلى هنا، بعد
+Move here, before	نقل إلى هنا، قبل
+MusicBrainz, Wikidata and Wikipedia	MusicBrainz وWikidata وويكيبيديا
+Muted. Click to unmute	الصوت مكتوم. انقر لإلغاء الكتم
+NEW PLAYLIST	قائمة تشغيل جديدة
+NEW PLAYLIST WITH THIS SONG	قائمة تشغيل جديدة بهذه الأغنية
+New playlist	قائمة تشغيل جديدة
+New widget	ودجة جديدة
+Newest version	أحدث إصدار
+No file chosen	لم يُختر ملف
+No lyrics for this song	لا كلمات لهذه الأغنية
+No lyrics for this song. Settings > Online can look them up.	لا كلمات لهذه الأغنية. يمكن البحث عنها من الإعدادات > عبر الإنترنت.
+No playlists yet.	لا قوائم تشغيل بعد.
+None	لا شيء
+Not connected to a server.	غير متصل بخادم.
+Nothing further in the queue can be played now.	لا يمكن تشغيل شيء آخر من قائمة الانتظار الآن.
+Nothing is playing	لا شيء قيد التشغيل
+Nothing is playing.	لا شيء قيد التشغيل.
+Nothing is sent unless its switch is on. Whatever is asked, the service sees your IP address.	لا يُرسل شيء ما لم يكن المفتاح الخاص به مفعّلًا. وعند أي طلب ترى الخدمة عنوان IP الخاص بك.
+Nothing of this artist is in the local library yet.	لا شيء من هذا الفنان في المكتبة المحلية بعد.
+Nothing playing	لا شيء قيد التشغيل
+OPEN IN SETTINGS	فتح الإعدادات
+On the list	في القائمة
+Only a widget at the left or right edge can eat the bar's row	ودجة على الحافة اليسرى أو اليمنى فقط يمكنها ابتلاع صف الشريط
+Opens the same actions as a menu, and Reset widgets to default.	يفتح الإجراءات نفسها كقائمة، مع إعادة تعيين الودجات.
+Play them	تشغيلها
+PLAY THEM TOO	تشغيلها أيضًا
+Pictures	الصور
+Pin position	تثبيت الموضع
+Pin to the sidebar	تثبيت في الشريط الجانبي
+Pinned	مثبّت
+Pinned: keeps its place	مثبّت: يحتفظ بمكانه
+Play album	تشغيل الألبوم
+Play all songs	تشغيل كل الأغاني
+Play favourites	تشغيل المفضلة
+Play from here	التشغيل من هنا
+Play next	تشغيل تاليًا
+Play now	تشغيل الآن
+Play playlist	تشغيل قائمة التشغيل
+Play these songs	تشغيل هذه الأغاني
+Played here	شُغّلت هنا
+Playing	قيد التشغيل
+Playing an album or playlist with avoided songs	تشغيل ألبوم أو قائمة تشغيل فيها أغانٍ متجنَّبة
+Playing the album	جارٍ تشغيل الألبوم
+Playing the artist	جارٍ تشغيل الفنان
+Playing the playlist	جارٍ تشغيل قائمة التشغيل
+Playlist	قائمة تشغيل
+Playlist deleted.	حُذفت قائمة التشغيل.
+Playlist name	اسم قائمة التشغيل
+Playlist picture	صورة قائمة التشغيل
+Playlist picture saved on this computer.	حُفظت صورة قائمة التشغيل على هذا الحاسوب.
+Press a key…	اضغط مفتاحًا…
+Profile name	اسم الملف
+REFRESH	تحديث
+REMOVE	إزالة
+REMOVE MY PICTURE	إزالة صورتي
+Remove them	إزالتها
+RESET	إعادة تعيين
+RESET ALL	إعادة تعيين الكل
+RESET TO DEFAULT	إعادة التعيين إلى الافتراضي
+RESTART TO UPDATE	إعادة التشغيل للتحديث
+Rating	التقييم
+Rating a song needs a server.	تقييم أغنية يحتاج إلى خادم.
+Recently added albums show up here.	ستظهر هنا الألبومات المضافة حديثًا.
+Remove from favourites	إزالة من المفضلة
+Remove from the queue	إزالة من قائمة الانتظار
+Remove this shortcut	إزالة هذا الاختصار
+Remove widget (you can add it back)	إزالة الودجة (يمكنك إضافتها مجددًا)
+Removed Vizamba from your application menu.	أُزيل Vizamba من قائمة التطبيقات.
+Removed from your favourites.	أُزيل من مفضلتك.
+Removed the lyrics kept from LRCLIB.	أُزيلت الكلمات المحفوظة من LRCLIB.
+Removed the lyrics kept from LRCLIB. They are looked up again as songs play while the switch is on.	أُزيلت الكلمات المحفوظة من LRCLIB. يُبحث عنها من جديد أثناء تشغيل الأغاني ما دام المفتاح مفعّلًا.
+Removed: click + to add back	أُزيلت: انقر + لإضافتها مجددًا
+Removes a widget. It stays in the list below, to add back.	يزيل ودجة. تبقى في القائمة أدناه لإضافتها مجددًا.
+Removes them from this computer.	يزيلها من هذا الحاسوب.
+Reset layout to default	إعادة تعيين التخطيط إلى الافتراضي
+Reset widgets to default	إعادة تعيين الودجات إلى الافتراضي
+Right click	نقر بالزر الأيمن
+SAVE	حفظ
+SHORTCUTS	الاختصارات
+SHOW ALL	عرض الكل
+SHOW IT	عرضه
+SHOW LESS	عرض أقل
+SHRINK	تقليص
+SYNCING…	جارٍ المزامنة…
+Sample rate	معدل العينة
+Save the equalizer profile	حفظ ملف المعادل
+Save these settings as a profile	حفظ هذه الإعدادات كملف معادل
+Saved your changes to the biography.	حُفظت تعديلاتك على النبذة.
+Search	بحث
+Search albums	بحث في الألبومات
+Search artists, albums, songs	بحث في الفنانين والألبومات والأغاني
+Search avoided	بحث في المتجنَّب
+Search results leave out what is avoided.	نتائج البحث تستثني ما هو متجنَّب.
+Search this album	بحث في هذا الألبوم
+Search this playlist	بحث في قائمة التشغيل هذه
+Server, saved on this computer	الخادم، محفوظ على هذا الحاسوب
+Server, streamed	الخادم، بالبث
+Settings > Avoided	الإعدادات > المتجنَّبة
+Settings > Avoided can answer this for you.	يمكن للإعدادات > المتجنَّبة الإجابة عن هذا نيابةً عنك.
+Settings > Online	الإعدادات > عبر الإنترنت
+Shrink toward the left	تقليص نحو اليسار
+Shrink toward the right	تقليص نحو اليمين
+Shuffle album	خلط الألبوم
+Shuffle all songs	خلط كل الأغاني
+Shuffle favourites	خلط المفضلة
+Shuffle playlist	خلط قائمة التشغيل
+Shuffle these songs	خلط هذه الأغاني
+Sing along now	غنِّ معي الآن
+Size on the server	الحجم على الخادم
+Song info	معلومات الأغنية
+Songs on this computer	الأغاني على هذا الحاسوب
+Songs you play will be ranked here.	ستُرتَّب هنا الأغاني التي تشغّلها.
+Vizamba draws its own title bar and window buttons instead of the system's. Takes effect at once.	يرسم Vizamba شريط العنوان وأزرار النافذة الخاصة به بدلًا من أزرار النظام. يسري فورًا.
+Vizamba lyrics	كلمات Vizamba
+Source	المصدر
+Stack above	تكديس فوق
+Stack below	تكديس تحت
+Star a song in the player bar, or in its menu, to add it here.	ضع نجمة على أغنية في شريط المشغّل أو في قائمتها لإضافتها هنا.
+Stays here	يبقى هنا
+Stereo	ستيريو
+Stop avoiding it	إيقاف تجنّبه
+Stop avoiding this album	إيقاف تجنّب هذا الألبوم
+Stop avoiding this artist	إيقاف تجنّب هذا الفنان
+Stop avoiding this song	إيقاف تجنّب هذه الأغنية
+Stop eating	إيقاف الابتلاع
+Stop keeping it offline	إيقاف الاحتفاظ به دون اتصال
+Surprise me	فاجئني
+Swap places in the stack	تبديل الأماكن في الكومة
+Swap with	تبديل مع
+Switch Karaoke on to use it.	فعّل الكاريوكي لاستخدامه.
+Syncing…	جارٍ المزامنة…
+TRY AGAIN	حاول مرة أخرى
+Tell me when search hides something	أخبرني عندما يخفي البحث شيئًا
+Text size	حجم النص
+That album is not in the local library and there is no server.	هذا الألبوم ليس في المكتبة المحلية ولا يوجد خادم.
+That playlist is not in the local library and there is no server.	قائمة التشغيل هذه ليست في المكتبة المحلية ولا يوجد خادم.
+The accent colour follows the cover of the song that is playing.	يتبع لون التمييز غلاف الأغنية الجارية.
+The albums you play most will show up here.	الألبومات التي تشغّلها أكثر ستظهر هنا.
+The bar cannot grow or shrink this way (it is pinned, or needs room for its controls)	لا يمكن للشريط أن يكبر أو يصغر بهذه الطريقة (هو مثبّت، أو يحتاج إلى مساحة لعناصر التحكم)
+The bar needs room for its controls	يحتاج الشريط إلى مساحة لعناصر التحكم
+The bar or this widget is pinned in place	الشريط أو هذه الودجة مثبّتة في مكانها
+The biography cannot be empty.	لا يمكن أن تكون النبذة فارغة.
+The desktop did not keep the window above the others.	لم يُبقِ سطح المكتب النافذة فوق النوافذ الأخرى.
+The library has no songs yet.	لا أغاني في المكتبة بعد.
+The library has not loaded yet.	لم تُحمَّل المكتبة بعد.
+The library is empty	المكتبة فارغة
+The logo's plate and name take the accent colour.	تأخذ خلفية الشعار واسمه لون التمييز.
+The password is kept in your system keyring (for example KDE Wallet), not in a file.	تُحفظ كلمة المرور في سلسلة مفاتيح نظامك (مثل KDE Wallet) وليس في ملف.
+The picture is kept here and uploaded to your server.	تُحفظ الصورة هنا وتُرفع إلى خادمك.
+The picture stays on this computer only.	تبقى الصورة على هذا الحاسوب فقط.
+The server accepted the change but its favourites list does not show it.	قبل الخادم التغيير لكن قائمة مفضلته لا تعرضه.
+The server changed while the library was being fetched.	تبدّل الخادم أثناء جلب المكتبة.
+The server sent no songs, so the library was kept as it was.	لم يرسل الخادم أغاني، لذا بقيت المكتبة كما هي.
+The songs on your server have no genre information.	أغاني خادمك لا تحمل معلومات النوع.
+There are no favourites to play.	لا توجد مفضلة لتشغيلها.
+There are no favourites to shuffle.	لا توجد مفضلة لخلطها.
+There is no biography for this artist yet.	لا توجد نبذة لهذا الفنان بعد.
+There is no room for it. Make the window wider, or delete or narrow another widget first.	لا توجد مساحة له. وسّع النافذة، أو احذف ودجة أخرى أو ضيّقها أولًا.
+There is nothing to shuffle.	لا شيء لخلطه.
+This address is not encrypted (http): use https if the server is not on your own network.	هذا العنوان غير مشفّر (http): استخدم https ما لم يكن الخادم على شبكتك الخاصة.
+This artist isn't in your library yet.	هذا الفنان ليس في مكتبتك بعد.
+This playlist is empty.	قائمة التشغيل هذه فارغة.
+This song has no lyrics.	لا كلمات لهذه الأغنية.
+This song's lyrics already have word times.	كلمات هذه الأغنية تحمل توقيت الكلمات بالفعل.
+This song's lyrics have no times.	كلمات هذه الأغنية بلا توقيت.
+Time	الوقت
+Title	العنوان
+Turning a switch off stops new lookups. Biographies, pictures and lyrics that are already saved stay on this computer.	إيقاف أحد المفاتيح يوقف عمليات البحث الجديدة. النبذات والصور والكلمات المحفوظة بالفعل تبقى على هذا الحاسوب.
+UNDO	تراجع
+Unknown	غير معروف
+Unpin	إلغاء التثبيت
+Unpin position	إلغاء تثبيت الموضع
+Unstack	فك التكديس
+Unstack it first (right-click it), then move it.	فكّ التكديس أولًا (بالنقر الأيمن) ثم انقل.
+Unstack, after	فك التكديس، بعد
+Unstack, before	فك التكديس، قبل
+Updates are not available on this system.	التحديثات غير متاحة على هذا النظام.
+Visualizer	المرئيات
+Volume on. Click to mute, hold to boost	الصوت يعمل. انقر للكتم، واضغط مطولًا للتعزيز
+Waiting for the lyrics…	في انتظار الكلمات…
+Wayland does not let a program keep its own window on top. Use your desktop's own "keep above" (for example the window's right-click menu).	لا يسمح Wayland للبرنامج بإبقاء نافذته فوق النوافذ الأخرى. استخدم ميزة «إبقاء فوق» في سطح المكتب لديك (مثلًا من قائمة النقر الأيمن للنافذة).
+What is avoided is never suggested: it is left out of Home, of the shuffles and of Surprise me. You can still open and play it yourself.	ما هو متجنَّب لا يُقترح أبدًا: يُستثنى من الرئيسية وعمليات الخلط و«فاجئني». يمكنك مع ذلك فتحه وتشغيله بنفسك.
+When you ask for a biography: sends the artist's name (and its MusicBrainz id) to MusicBrainz, Wikidata and Wikipedia, which gives the article in your language.	عندما تطلب نبذة: يرسل اسم الفنان (ومعرّفه في MusicBrainz) إلى MusicBrainz وWikidata وويكيبيديا، فتعطي المقال بلغتك.
+When you ask for a biography: sends the artist's name to TheAudioDB for a picture, if the artist has none.	عندما تطلب نبذة: يرسل اسم الفنان إلى TheAudioDB للحصول على صورة، إن لم تكن للفنان صورة.
+You have the newest version.	لديك أحدث إصدار.
+Your picture was removed from this computer (a copy sent to the server stays there)	أُزيلت صورتك من هذا الحاسوب (تبقى النسخة المرسلة إلى الخادم هناك)
+Your server has no biography for this artist.	ليس لدى خادمك نبذة عن هذا الفنان.
+duplicate song	أغنية مكرّرة
+its album	ألبومها
+its artist	فنانها
+that file is not a picture the program can read	هذا الملف ليس صورة يستطيع البرنامج قراءتها
+the installer of the update failed	فشل مثبّت التحديث
+the playlist has changed meanwhile; open it again	تغيّرت قائمة التشغيل في هذه الأثناء؛ افتحها من جديد
+the song	الأغنية
+the update could not be unpacked	تعذّر فك ضغط التحديث
+the update has no file name	التحديث بلا اسم ملف
+the update has no installer in it	التحديث لا يحتوي على مثبّت
+this copy was not installed by Vizamba's installer or started from its AppImage, so it cannot replace itself: download the new version	لم تُثبَّت هذه النسخة بواسطة مثبّت Vizamba ولم تبدأ من AppImage الخاص به، لذا لا يمكنها استبدال نفسها: نزّل الإصدار الجديد
+this song	هذه الأغنية
+updates are not available on this system	التحديثات غير متاحة على هذا النظام
+your server	خادمك
+1 album	ألبوم واحد
+1 artist	فنان واحد
+1 duplicate song	أغنية مكررة واحدة
+1 result	نتيجة واحدة
+1 song	أغنية واحدة
+Add “{}” to a playlist	إضافة «{}» إلى قائمة تشغيل
+Added the biography. {}	أُضيفت النبذة. {}
+Added “{}” to the queue.	أُضيفت «{}» إلى قائمة الانتظار.
+Avoiding “{}”: it will not be suggested.	تتجنّب «{}» الآن: لن يُقترح.
+Cache cleared: {} freed.	تم مسح الذاكرة المؤقتة: تحرّر {}.
+Cache folder: {}	مجلد الذاكرة المؤقتة: {}
+Choose a picture for “{}”. Without one, the playlist shows a cover made from its songs.	اختر صورة لـ«{}». بدونها تعرض قائمة التشغيل غلافًا مصنوعًا من أغانيها.
+Could not change the application menu entry: {}	تعذّر تغيير مدخل قائمة التطبيقات: {}
+Could not change the favourite: {}	تعذّر تغيير المفضلة: {}
+Could not check for updates: {}	تعذّر التحقق من التحديثات: {}
+Could not get the biography: {}.{}	تعذّر الحصول على النبذة: {}.{}
+Could not keep the album offline: {}	تعذّر حفظ الألبوم دون اتصال: {}
+Could not open it: {}	تعذّر الفتح: {}
+Could not open the album: {}	تعذّر فتح الألبوم: {}
+Could not open the playlist: {}	تعذّر فتح قائمة التشغيل: {}
+Could not save the biography: {}	تعذّر حفظ النبذة: {}
+Could not save the picture: {}	تعذّر حفظ الصورة: {}
+Could not save the pin: {}	تعذّر حفظ التثبيت: {}
+Could not save the rating: {}	تعذّر حفظ التقييم: {}
+Could not shuffle: {}	تعذّر الخلط: {}
+Could not update: {}	تعذّر التحديث: {}
+Could not use that picture: {}	تعذّر استخدام هذه الصورة: {}
+Delete “{}”? The songs stay in your library; the playlist cannot be brought back.	حذف «{}»؟ تبقى الأغاني في مكتبتك؛ ولا يمكن استعادة قائمة التشغيل.
+Deleted the profile “{}”. The sliders stay where they are.	حُذف الملف «{}». تبقى المنزلقات في أماكنها.
+Download failed: {}	فشل التنزيل: {}
+Downloading Vizamba {}…	جارٍ تنزيل Vizamba {}…
+Downloading for offline: {}/{}	جارٍ التنزيل للاستخدام دون اتصال: {}/{}
+Downloading version {}…	جارٍ تنزيل الإصدار {}…
+Installing Vizamba {}…	جارٍ تثبيت Vizamba {}…
+Installing version {}…	جارٍ تثبيت الإصدار {}…
+Keeping {} offline…	جارٍ الاحتفاظ دون اتصال: {}…
+Keeping “{}” offline…	جارٍ الاحتفاظ بـ«{}» دون اتصال…
+Library error: {}	خطأ في المكتبة: {}
+Library error: {}. Will try again in a few minutes.	خطأ في المكتبة: {}. ستتم المحاولة مجددًا بعد بضع دقائق.
+Library synced: {}.	تمت مزامنة المكتبة: {}.
+Library: {}  ·  last synced {}	المكتبة: {}  ·  آخر مزامنة {}
+No longer avoiding “{}”.	لم يعد «{}» متجنَّبًا.
+No songs match “{}”.	لا توجد أغانٍ تطابق «{}».
+Nothing avoided matches “{}”.	لا شيء من المتجنَّب يطابق «{}».
+Nothing found for “{}”.	لم يُعثر على شيء لـ«{}».
+Now playing failed: {}	فشل إرسال «قيد التشغيل»: {}
+Playlist picture saved here; the server did not take it: {}	حُفظت صورة قائمة التشغيل هنا؛ ولم يقبلها الخادم: {}
+REMOVE 1 DUPLICATE	إزالة مكرّر واحد
+REMOVE {} DUPLICATES	إزالة المكرّرات: {}
+Rating removed from “{}”.	أُزيل التقييم من «{}».
+Remove from “{}”	إزالة من «{}»
+Removed from “{}”.	أُزيلت من «{}».
+Removed {} from the queue.	أُزيل من قائمة الانتظار: {}.
+SHOW MORE ({} of {})	عرض المزيد ({} من {})
+Saved the equalizer profile “{}”.	حُفظ ملف المعادل «{}».
+Searching for “{}”…	جارٍ البحث عن «{}»…
+Vizamba {} is ready to install.	Vizamba {} جاهز للتثبيت.
+The library could not be synced, so your saved library is shown: {}	تعذّرت مزامنة المكتبة، لذا تُعرض مكتبتك المحفوظة: {}
+The password could not be kept in the system keyring ({}). You will be asked for it again next time.	تعذّر حفظ كلمة المرور في سلسلة مفاتيح النظام ({}). ستُطلب منك مجددًا في المرة القادمة.
+The playlist “{}” is back.	عادت قائمة التشغيل «{}».
+The profile “{}” is back.	عاد الملف «{}».
+The update could not be downloaded: {}	تعذّر تنزيل التحديث: {}
+The update was not installed: {}	لم يُثبَّت التحديث: {}
+This is Vizamba {}	هذا هو Vizamba {}
+Version {} is available.	الإصدار {} متاح.
+Version {} is available. This copy cannot update itself: download it from the releases page.	الإصدار {} متاح. هذه النسخة لا تستطيع تحديث نفسها: نزّلها من صفحة الإصدارات.
+Version {} is downloaded and checked.	نُزّل الإصدار {} وتم فحصه.
+What is new in {}	الجديد في {}
+could not keep the picture: {}	تعذّر حفظ الصورة: {}
+not available. {}	غير متاح. {}
+{} albums	الألبومات: {}
+{} artists	الفنانون: {}
+{} duplicate songs	الأغاني المكررة: {}
+{} results	النتائج: {}
+{} songs	الأغاني: {}
+“{}” has no duplicates.	«{}» لا يحتوي على مكررات.
+“{}” is no longer kept offline.	لم يعد «{}» محفوظًا دون اتصال.
+“{}” is no longer pinned.	لم يعد «{}» مثبّتًا.
+“{}” is not on this computer, and it cannot be fetched now.	«{}» ليس على هذا الحاسوب ولا يمكن جلبه الآن.
+“{}” is pinned to the sidebar.	«{}» مثبّت في الشريط الجانبي.
+“{}” plays next.	«{}» سيُشغَّل تاليًا.
+Show / hide Vizamba	إظهار / إخفاء Vizamba
+Most played albums	الألبومات الأكثر تشغيلًا
+Most played songs	الأغاني الأكثر تشغيلًا
+Recently added	أُضيفت مؤخرًا
+Navigation	التنقل
+Page	الصفحة
+Player bar	شريط المشغّل
+just now	الآن
+Shuffle	خلط
+reviewed	تمت المراجعة
+not reviewed	لم تتم المراجعة
+Local music	الموسيقى المحلية
+Choose the folder with your music	اختر المجلد الذي فيه موسيقاك
+Found {} in this folder.	عُثر على {} في هذا المجلد.
+I'LL ADD A SERVER LATER	سأضيف خادمًا لاحقًا
+Your own music files work without a server. Connect any time in Settings > Server.	ملفات موسيقاك الخاصة تعمل بدون خادم. اتصل في أي وقت من الإعدادات > الخادم.
+Play the music on this computer	شغّل الموسيقى الموجودة على هذا الحاسوب
+Choose the folder where your music files are. Everything in it is added here, and plays straight from the disk.	اختر المجلد الذي فيه ملفات موسيقاك. كل ما فيه يُضاف هنا ويُشغَّل مباشرة من القرص.
+CHOOSE FOLDER	اختيار مجلد
+CHANGE FOLDER	تغيير المجلد
+SCAN AGAIN	فحص مجدد
+Looking for music in this folder…	جارٍ البحث عن الموسيقى في هذا المجلد…
+Downloaded	المُنزَّل
+Songs you downloaded from your server. They play without it.	أغانٍ نزّلتَها من خادمك. تُشغَّل بدونه.
+On this computer	على هذا الحاسوب
+More controls	المزيد من عناصر التحكم
+Showing the time left. Click to show the length	يُعرض الوقت المتبقي. انقر لعرض المدة
+Showing the length. Click to show the time left	تُعرض المدة. انقر لعرض الوقت المتبقي
+Lyrics search: {} of {} songs looked at	البحث في الكلمات: فُحصت {} من {}
+Lyrics search needs your server to look at the lyrics once.	يحتاج البحث في الكلمات إلى خادمك لفحص الكلمات مرة واحدة.
+Playing “{}” from {}.	يُشغَّل «{}» من {}.
+Lyrics are still being gathered: {} of {} songs looked at so far.	ما زالت الكلمات تُجمع: فُحصت {} من {} حتى الآن.
+There is no next song	لا توجد أغنية تالية
+Scroll to change the volume	مرّر لتغيير مستوى الصوت
+Gather lyrics for search	جمع الكلمات للبحث
+Asks your own server for the lyrics of your songs, one at a time in the background, and keeps them on this computer so lyrics can be searched instantly.	يطلب من خادمك كلمات أغانيك واحدة تلو الأخرى في الخلفية ويحتفظ بها على هذا الحاسوب ليمكن البحث في الكلمات فورًا.
+{} widened so the player bar keeps its controls.	تم توسيع {} ليحتفظ شريط المشغّل بعناصر التحكم.
+Go to the search	الانتقال إلى البحث
+SHOW ALL ({} of {})	عرض الكل ({} من {})
+Albums by {}	ألبومات {}
+Songs by {}	أغاني {}
+{} matches	التطابقات: {}
+COPY ERROR LOG	نسخ سجل الخطأ
+COPIED	تم النسخ
+Sync the library to see your songs, albums and artists here.	زامن المكتبة لترى أغانيك وألبوماتك وفنانيك هنا.
+No genres	لا أنواع
+Nothing is avoided	لا شيء متجنَّب
+Colour and motion	اللون والحركة
+Size	الحجم
+This computer	هذا الحاسوب
+Profile	الملف الشخصي
+Online activity	النشاط المباشر
+Online activity needs a server	يحتاج النشاط المباشر إلى خادم
+Online activity is off	النشاط المباشر متوقف
+Online activity is off.	النشاط المباشر متوقف.
+Switch it on to share what you listen to and to see what the others on this server listen to.	شغّله لمشاركة ما تستمع إليه ورؤية ما يستمع إليه الآخرون على هذا الخادم.
+SWITCH ON	تشغيل
+Could not ask the server	تعذّر الاستعلام من الخادم
+Nobody else is listening	لا أحد آخر يستمع
+When someone on your server plays a song, you will see it here.	عندما يشغّل أحد على خادمك أغنية ستراها هنا.
+Profile needs a server	يحتاج الملف الشخصي إلى خادم
+You	أنت
+Top artists	أكثر الفنانين استماعًا
+Tells your own server what you are playing now, so the other people on it can see it, and shows you what they play. Switch it off and nothing is sent or asked.	يخبر خادمك بما تشغّله الآن ليراه الآخرون عليه، ويعرض لك ما يشغّلونه. عند إيقافه لا يُرسل شيء ولا يُطلب.
+now	الآن
+{} min ago	قبل {} د
+{} h ago	قبل {} س
+{} d ago	قبل {} ي
+{} plays	مرات التشغيل: {}
+1 liked song	أغنية مفضلة واحدة
+{} liked songs	الأغاني المفضلة: {}
+1 playlist	قائمة تشغيل واحدة
+{} playlists	قوائم التشغيل: {}
+Nothing played yet.	لم يُشغَّل شيء بعد.
+Play liked songs	تشغيل الأغاني المفضلة
+Shuffle liked songs	خلط الأغاني المفضلة
+Online activity is on: click to switch it off	النشاط المباشر يعمل: انقر لإيقافه
+Online activity is off: click to switch it on	النشاط المباشر متوقف: انقر لتشغيله
+Most played artists	أكثر الفنانين تشغيلًا
+Most played genres	أكثر الأنواع تشغيلًا
+Liked songs	الأغاني المفضلة
+Press the star on a song and it shows up here.	اضغط على النجمة في أغنية لتظهر هنا.
+On this server	على هذا الخادم
+Now playing	قيد التشغيل
+Add to “{}”	إضافة إلى «{}»
+It is already in “{}”.	هي موجودة بالفعل في «{}».
+Added to “{}”.	أُضيفت إلى «{}».
+“{}” is already pinned.	«{}» مثبّت بالفعل.
+This song has no album to pin.	لا يوجد ألبوم لهذه الأغنية لتثبيته.
+Pin its album	تثبيت ألبومها
+New playlist with this song	قائمة تشغيل جديدة بهذه الأغنية
+Open the playlist	فتح قائمة التشغيل
+“{}” could not be played, so it was skipped.	تعذّر تشغيل «{}» فتم تخطيها.
+“{}” could not be played. Nothing after it can be played now.	تعذّر تشغيل «{}». لا يمكن تشغيل شيء بعدها الآن.
+{} songs could not be played, so they were skipped.	تعذّر تشغيل أغانٍ عددها {} فتم تخطيها.
+{} songs could not be played. Nothing after them can be played now.	تعذّر تشغيل أغانٍ عددها {}. لا يمكن تشغيل شيء بعدها الآن.
+Nothing after it can be played now.	لا يمكن تشغيل شيء بعدها الآن.
+The sound device was disconnected. Vizamba goes on when one is available.	انفصل جهاز الصوت. سيتابع Vizamba عند توفّر جهاز.
+Playing on the sound device in use now.	التشغيل على جهاز الصوت المستخدم الآن.
+The picture for this artist is too large to show.	صورة هذا الفنان أكبر من أن تُعرض.
+The sound device was disconnected, so playback was paused.	انفصل جهاز الصوت، لذا أُوقف التشغيل مؤقتًا.
+This song could not be played. Try it again	تعذّر تشغيل هذه الأغنية. أعد المحاولة
+GitHub allows only a few update checks an hour from one network. Try again in {} minutes.	يسمح GitHub بعدد قليل فقط من عمليات التحقق من التحديثات كل ساعة من شبكة واحدة. حاول مجددًا بعد {} دقيقة.
+LRCLIB is made by one developer. You can support them:	يطوّر LRCLIB مطوّر واحد. يمكنك دعمه:
+Activity service	خدمة النشاط
+Optional: the address of a Vizamba Activity service that runs next to your server and carries live presence. It sees your login's token (not your password) and what you play. Leave it empty to use the server only.	اختياري: عنوان خدمة Vizamba Activity التي تعمل بجانب خادمك وتنقل الحضور المباشر. ترى رمز تسجيل دخولك (لا كلمة المرور) وما تشغّله. اتركه فارغًا لاستخدام الخادم فقط.
+Connected to the activity service.	تم الاتصال بخدمة النشاط.
+The activity service could not be used: {}	تعذّر استخدام خدمة النشاط: {}
+That address is not valid.	هذا العنوان غير صالح.
+Use https for the activity service unless it is on your own network.	استخدم https لخدمة النشاط ما لم تكن على شبكتك الخاصة.
+FOLLOWING	أتابعهم
+Blocked people	المحظورون
+UNBLOCK	إلغاء الحظر
+Blocked {}.	تم حظر {}.
+Unblocked {}.	تم إلغاء حظر {}.
+Block {}	حظر {}
+Unblock {}	إلغاء حظر {}
+Follow {}	متابعة {}
+Stop following {}	إلغاء متابعة {}
+React to {}	التفاعل مع {}
+Like	إعجاب
+Fire	نار
+Sad	حزين
+Laugh	ضحك
+Set its address in Settings > Online.	أدخل عنوانها في الإعدادات > عبر الإنترنت.
+Nobody you follow is listening	لا أحد ممن تتابعهم يستمع الآن
+Follow people with the button on their row, or switch FOLLOWING off to see everyone.	تابع الأشخاص بالزر الموجود في صفهم، أو أوقف «أتابعهم» لرؤية الجميع.
+your song	أغنيتك
+The activity service is switched off. Only your server is used.	خدمة النشاط متوقفة. يُستخدم خادمك فقط.
+Using https. Checking the activity service…	يجري استخدام https. جارٍ فحص خدمة النشاط…
+Checking the activity service…	جارٍ فحص خدمة النشاط…
+Connected to the activity service. Nobody else is listening right now.	تم الاتصال بخدمة النشاط. لا أحد آخر يستمع الآن.
+Connected to the activity service. {} listening right now.	تم الاتصال بخدمة النشاط. المستمعون الآن: {}.
+Set the address of the activity service in Settings > Online to see profiles.	أدخل عنوان خدمة النشاط في الإعدادات > عبر الإنترنت لرؤية الملفات الشخصية.
+Paused	متوقف مؤقتًا
+They share these numbers. Their liked songs and playlists stay private.	يشارك هذا الشخص هذه الأرقام. وتبقى أغانيه المفضلة وقوائم تشغيله خاصة.
+This person shares no profile (or the activity service cannot be reached).	هذا الشخص لا يشارك ملفًا شخصيًا (أو تعذّر الوصول إلى خدمة النشاط).
+Loading…	جارٍ التحميل…
+{} reacted with {} to “{}”.	تفاعل {} بـ {} مع «{}».
+Cut all	قص الكل
+Copy all	نسخ الكل
+Paste	لصق
+Select all	تحديد الكل
+Change your picture	تغيير صورتك
+Remove your picture	إزالة صورتك
+Choose your picture	اختر صورتك
+Your picture was saved. Everyone using the activity service sees it.	تم حفظ صورتك. يراها كل من يستخدم خدمة النشاط.
+Your picture was removed from the activity service.	أُزيلت صورتك من خدمة النشاط.
+Set the address of the activity service in Settings > Online to change your picture.	لتغيير صورتك أدخل عنوان خدمة النشاط في الإعدادات > عبر الإنترنت.
+Today	اليوم
+ACCEPT	قبول
+DECLINE	رفض
+Notifications	الإشعارات
+Invite people you follow to listen together.	ادعُ من تتابعهم للاستماع معًا.
+Invite someone you follow	ادعُ شخصًا تتابعه
+Invite to party	دعوة إلى الحفلة
+Invite to the party	دعوة إلى الحفلة
+Invite {} to your party	ادعُ {} إلى حفلتك
+Invited {} to the party.	تمت دعوة {} إلى الحفلة.
+Leave the party	مغادرة الحفلة
+Make {} the DJ	تعيين {} كـ DJ
+Nobody to invite. Follow someone first.	لا أحد لدعوته. تابع شخصًا أولًا.
+Open {}'s profile	فتح ملف {}
+Party	حفلة
+Remove {} from the party	إزالة {} من الحفلة
+The party has ended.	انتهت الحفلة.
+The party is full.	الحفلة ممتلئة.
+You are the DJ now.	أنت الآن الـ DJ.
+You are the DJ: what you play, everyone hears.	أنت الـ DJ: ما تشغّله يسمعه الجميع.
+{} (DJ)	{} (الـ DJ)
+{} invited you to a party	دعاك {} إلى حفلة
+{} invited you to a party.	دعاك {} إلى حفلة.
+{} is the DJ now.	{} هو الـ DJ الآن.
+{} is the DJ: you hear what they play.	{} هو الـ DJ: تسمع ما يشغّله.
+{} joined the party.	انضم {} إلى الحفلة.
+{} left the party.	غادر {} الحفلة.
+Sent {} to {}.	تم إرسال {} إلى {}.
+More emojis	المزيد من الرموز التعبيرية
+You can't block yourself.	لا يمكنك حظر نفسك.
+Suggestions need the activity service.	الاقتراحات تحتاج إلى خدمة النشاط.
+Suggested “{}” to {}.	تم اقتراح «{}» على {}.
+{} suggests “{}”.	يقترح {} «{}».
+Suggest to someone	اقتراح على شخص
+Suggest to	اقتراح على
+Nobody else is in the party.	لا أحد آخر في الحفلة.
+Nobody to suggest it to. Follow someone first.	لا أحد لاقتراحه عليه. تابع شخصًا أولًا.
+PLAY	تشغيل
+OPEN	فتح
+It was not sent: {}	لم يتم الإرسال: {}
+Play	تشغيل
+No emoji found.	لم يتم العثور على رمز تعبيري.
+Search emoji	ابحث عن رمز تعبيري
+Nothing new.	لا جديد.
+Faces	وجوه
+People and hands	أشخاص وأيدٍ
+Hearts and signs	قلوب وعلامات
+Animals and nature	حيوانات وطبيعة
+Food and drink	طعام وشراب
+Music and things	موسيقى وأشياء
+EAT	ابتلاع
+More	المزيد
+Eat the widget on the left	ابتلاع الودجة على اليسار
+Eat the widget on the right	ابتلاع الودجة على اليمين
+Shrink the bar toward the left, giving room back to the widget on the right	تقليص الشريط نحو اليسار وإعادة المساحة إلى الودجة على اليمين
+Shrink the bar toward the right, giving room back to the widget on the left	تقليص الشريط نحو اليمين وإعادة المساحة إلى الودجة على اليسار
+under {} and {}	تحت {} و{}
+Open the party widget	فتح ودجة الحفلة
+Close the party widget	إغلاق ودجة الحفلة
+There is no room for the party widget. Make the window wider, or narrow another widget first.	لا توجد مساحة لودجة الحفلة. وسّع النافذة، أو ضيّق ودجة أخرى أولًا.
+Play “{}”	تشغيل «{}»
+Open {}	فتح {}
+Add the {} widget	إضافة ودجة {}
+Click to switch it on or off	انقر للتشغيل أو الإيقاف
+Click to dismiss	انقر للإغلاق
+Play from the matching line	التشغيل من السطر المطابق
+Jump to this line	الانتقال إلى هذا السطر
+These lyrics have no times	هذه الكلمات بلا توقيت
+Seek: click or drag	الانتقال ضمن الأغنية: انقر أو اسحب
+Hide the queue	إخفاء قائمة الانتظار
+Show the queue	إظهار قائمة الانتظار
+Move the queue to the right	نقل قائمة الانتظار إلى اليمين
+Move the queue to the left	نقل قائمة الانتظار إلى اليسار
+Clear all notifications	مسح كل الإشعارات
+Open your profile	فتح ملفك الشخصي
+Open your profile (right-click: leave the party)	فتح ملفك الشخصي (انقر بالزر الأيمن لمغادرة الحفلة)
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your system keyring, not in a file.	يعمل مع Navidrome وخوادم OpenSubsonic الأخرى وJellyfin. تُحفظ كلمة المرور في حلقة مفاتيح نظامك، لا في ملف.
+This folder cannot be read.	تتعذّر قراءة هذا المجلد.
+1 genre	نوع واحد
+{} genres	الأنواع: {}
+Plays	مرات التشغيل
+You are already on this page.	أنت في هذه الصفحة بالفعل.
+The shortcut is hidden. Switch it on again in Settings > Appearance.	الاختصار مخفي. أعد تشغيله من الإعدادات > المظهر.
+Shrink to the shortcut	تصغير إلى الاختصار
+{} is already on screen	{} على الشاشة بالفعل
+Shortcut options	خيارات الاختصار
+Widget shortcut	اختصار الودجة
+Popup size	حجم النافذة المنبثقة
+Small	صغير
+Medium	متوسط
+Large	كبير
+HIDE THE SHORTCUT	إخفاء الاختصار
+Background	الخلفية
+Default	افتراضي
+Accent	لون التمييز
+Hide while open	إخفاء أثناء الفتح
+A button at the bottom right of the page that opens a widget (the equalizer, the lyrics...) in a popup.	زر أسفل الصفحة إلى اليمين يفتح ودجة (المعادل، كلمات الأغنية...) في نافذة منبثقة.
+Close on page click	إغلاق عند النقر على الصفحة
+QR CODE FOR YOUR PHONE	رمز QR لهاتفك
+The password is not in the keyring, so there is nothing to put in a code. Press RECONNECT first.	كلمة المرور ليست في حلقة المفاتيح، فلا شيء يوضع في الرمز. اضغط «إعادة الاتصال» أولًا.
+The code could not be made.	تعذّر إنشاء الرمز.
+Include the Activity service	تضمين خدمة النشاط
+The code holds your password. Anyone who sees it can sign in to your server: close this window when you are done and do not share a picture of it.	يحتوي الرمز على كلمة مرورك. يمكن لأي شخص يراه الدخول إلى خادمك: أغلق هذه النافذة عند الانتهاء ولا تشارك صورة له.
+SIGN IN WITH YOUR PHONE	تسجيل الدخول بهاتفك
+Sign in with your phone	تسجيل الدخول بهاتفك
+Waiting for your phone…	في انتظار هاتفك…
+The login goes through {} sealed with a key that is only in this code: the service cannot read it.	تمر بيانات الدخول عبر {} مختومة بمفتاح لا يوجد إلا في هذا الرمز: لا تستطيع الخدمة قراءتها.
+Your phone sent a login. Connect with it?	أرسل هاتفك بيانات دخول. هل تريد الاتصال بها؟
+{} as {}	{} باسم {}
+Activity service: {}	خدمة النشاط: {}
+What the phone sent could not be opened. Try again.	تعذّر فتح ما أرسله الهاتف. حاول مرة أخرى.
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	خدمة النشاط أقدم من أن تنقل تسجيل الدخول. يلزم الإصدار 0.3.1 أو أحدث.
+The phone did not answer in five minutes. Close this window and try again.	لم يستجب الهاتف خلال خمس دقائق. أغلق هذه النافذة وحاول مرة أخرى.
+CLOSE	إغلاق
+Pause between songs	وقفة بين الأغاني
+Silence after a song ends by itself, before the next one starts; up to 5 minutes, 0 is off. Play or Next skips it.	صمت بعد انتهاء الأغنية من تلقاء نفسها وقبل بدء التالية؛ حتى 5 دقائق، و0 يعني إيقافه. «تشغيل» أو «التالي» يتخطاه.
+Fade out and in	تلاشٍ ثم ظهور تدريجي
+Overlap	تداخل
+The end of a song plays over the start of the next. Choosing it turns fading off.	تُشغَّل نهاية الأغنية فوق بداية التالية. اختياره يوقف التلاشي.
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	لا يمكن أن تتداخل الأغاني عبر وقفة. اضبط الوقفة على 0 لاستخدامه.
+Next song in {}	الأغنية التالية خلال {}
+Click to type the volume	انقر لكتابة مستوى الصوت
+Paused · next song in {}	متوقف مؤقتًا · الأغنية التالية خلال {}
+Repeats in {}	تتكرر خلال {}
+Paused · repeats in {}	متوقف مؤقتًا · تتكرر خلال {}
+Sign in with a code	تسجيل الدخول برمز
+Set up your phone	إعداد هاتفك
+Shows a code your phone scans: the address, user name and password are typed in for it.	يعرض رمزًا يمسحه هاتفك: يُكتب العنوان واسم المستخدم وكلمة المرور نيابةً عنك.
+Connect to a server first.	اتصل بخادم أولًا.
+Shows a code your phone scans to send its login here; nothing is typed on this computer.	يعرض رمزًا يمسحه هاتفك ليرسل بيانات دخوله إلى هنا؛ لا يُكتب شيء على هذا الحاسوب.
+Press “Sign in a computer” and point the camera at this code.	اضغط «تسجيل الدخول على حاسوب» ووجّه الكاميرا إلى هذا الرمز.
+Open Vizamba on your phone.	افتح Vizamba على هاتفك.
+On its first screen press “Scan a code from your computer” and point the camera here.	في شاشته الأولى اضغط «مسح رمز من الحاسوب» ووجّه الكاميرا إلى هنا.
+The login is typed in for you: press Connect on the phone.	تُكتب بيانات الدخول نيابةً عنك: اضغط «اتصال» على الهاتف.
+Computer	حاسوب
+Phone	هاتف
+Your other device	جهازك الآخر
+Nothing is playing here.	لا شيء قيد التشغيل هنا.
+Music files on this computer cannot move to another device.	لا يمكن نقل ملفات الموسيقى الموجودة على هذا الحاسوب إلى جهاز آخر.
+{} sent its music here.	أرسل {} موسيقاه إلى هنا.
+{} is not there any more.	لم يعد {} موجودًا.
+Could not reach your other device: {}	تعذّر الوصول إلى جهازك الآخر: {}
+Asked {} for its music.	طُلبت الموسيقى من {}.
+Play on another device	تشغيل على جهاز آخر
+Play “{}” on	تشغيل «{}» على
+The Activity service needs version 0.4.0 or newer for this.	يتطلب هذا الإصدار 0.4.0 أو أحدث من خدمة النشاط.
+No other device is here. Open Vizamba on your phone, signed in as you.	لا يوجد جهاز آخر هنا. افتح Vizamba على هاتفك بحسابك.
+Paused: {}	متوقف مؤقتًا: {}
+PLAY THERE	تشغيل هناك
+PLAY HERE	تشغيل هنا
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	انقل الموسيقى بين الحاسوب والهاتف. يرسل اسم هذا الجهاز والأغنية التي يشغّلها إلى خدمة النشاط الخاصة بك، حتى مع إيقاف النشاط المباشر؛ لا يراها إلا حسابك.
+Show this device to my other devices	إظهار هذا الجهاز لأجهزتي الأخرى
+Name of this device	اسم هذا الجهاز
+What your other devices call it.	الاسم الذي تراه أجهزتك الأخرى.
+Play on…	تشغيل على…
+Your devices	أجهزتك
+Nothing came from {}.	لم يصل شيء من {}.
+Sent your music to {}.	أُرسلت موسيقاك إلى {}.
+If it does not start, open Vizamba there.	إن لم تبدأ، فافتح Vizamba هناك.
+{} songs stayed here (music files, or over 200).	أغانٍ بقيت هنا (ملفات موسيقى، أو ما زاد على 200): {}.
+Looking for your devices…	جارٍ البحث عن أجهزتك…
+Needs a server and the Activity service: set its address in Settings > Online.	يتطلب خادمًا وخدمة النشاط: اضبط عنوانها في الإعدادات > عبر الإنترنت.
+On your phone open Vizamba: Profile, the gear, Sign in with a code.	على هاتفك افتح Vizamba: الملف الشخصي، الترس، تسجيل الدخول برمز.
+Press Send on the phone, then Connect here.	اضغط «إرسال» على الهاتف، ثم «اتصال» هنا.
+Puts {} in the code too.	يضع {} في الرمز أيضًا.
+Sent “{}” to {}.	أُرسلت «{}» إلى {}.
+This replaces {} as {} on this computer.	يحل هذا محل {} باسم {} على هذا الحاسوب.
+Song menu	قائمة الأغنية
+Put away until the window is wider: {}	أُخفيت حتى تتسع النافذة: {}
+Player bar animation	حركة شريط المشغّل
+How the colour behind the player bar moves.	كيف يتحرك اللون خلف شريط المشغّل.
+Aurora	شفق
+Orbit	مدار
+Waves	أمواج
+Breathe	تنفّس
+Accent, moving colour and the player bar	لون التمييز واللون المتحرك وشريط المشغّل
+Activity	النشاط
+Automatic actions	إجراءات تلقائية
+Biographies, pictures and lyrics from the internet	النبذات والصور والكلمات من الإنترنت
+Colour behind the player bar, the full-screen lyrics and the small window.	اللون خلف شريط المشغّل والكلمات بملء الشاشة والنافذة الصغيرة.
+Connection	الاتصال
+Defaults restored.	استُعيدت الإعدادات الافتراضية.
+Folder	المجلد
+Glow strength	شدة التوهج
+How big everything is drawn	حجم عرض كل شيء
+How often Vizamba fetches new songs, albums and artists from your server. An empty library is always filled when you start Vizamba.	كم مرة يجلب Vizamba الأغاني والألبومات والفنانين الجدد من خادمك. تُملأ المكتبة الفارغة دائمًا عند بدء Vizamba.
+How strong the player bar's colour is.	مدى قوة لون شريط المشغّل.
+Information lookups	البحث عن المعلومات
+Library sync	مزامنة المكتبة
+Loudness levelling	موازنة مستوى الصوت
+Move music between your own devices	انقل الموسيقى بين أجهزتك
+Moving colour	لون متحرك
+Animations	الحركات
+Things move to their new place instead of jumping.	تنزلق العناصر إلى مكانها الجديد بدل أن تقفز.
+Pointer light	ضوء المؤشر
+The edges of buttons light up near the pointer.	تضيء حواف الأزرار بالقرب من المؤشر.
+Pets	الحيوانات الأليفة
+Show a pet	إظهار حيوان أليف
+A cat or a dog follows your pointer.	قطة أو كلب يتبع مؤشرك.
+Which pet	أي حيوان أليف
+Cats	قطط
+Dogs	كلاب
+Ginger cat	قطة برتقالية
+Black cat	قطة سوداء
+Brown and cream cat	قطة بنية وكريمية
+Grey and pink cat	قطة رمادية ووردية
+White cat	قطة بيضاء
+Silver tabby cat	قطة فضية مخططة
+Golden retriever	غولدن ريتريفر
+Akita	أكيتا
+Great Dane	الدانماركي الضخم
+Schnauzer	شناوزر
+Saint Bernard	سانت برنارد
+Siberian husky	هاسكي سيبيري
+Speed	السرعة
+Slow	بطيئة
+Normal	عادية
+Fast	سريعة
+Distance from the pointer	البعد عن المؤشر
+Near	قريب
+Far	بعيد
+Switch Show a pet on to choose.	شغّل «إظهار حيوان أليف» للاختيار.
+Music files on this computer	ملفات الموسيقى على هذا الحاسوب
+Music sources	مصادر الموسيقى
+Next release	الإصدار القادم
+No folder is chosen.	لم يُختر أي مجلد.
+Offline files	الملفات دون اتصال
+Pass a login between your computer and phone	نقل تسجيل الدخول بين الحاسوب والهاتف
+Pause when the output goes away	إيقاف مؤقت عند اختفاء مخرج الصوت
+Pauses, fades and overlaps between songs	الوقفات والتلاشي والتداخل بين الأغاني
+Player bar glow	توهج شريط المشغّل
+Previous versions	الإصدارات السابقة
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain: يوازن مستوى الصوت بين الأغاني، حسب المقطوعة أو الألبوم.
+Restore defaults	استعادة الافتراضي
+Sound quality	جودة الصوت
+Storage	التخزين
+Switch Moving colour on to choose one.	شغّل «لون متحرك» لاختيار واحد.
+Switch Player bar glow on to choose one.	شغّل «توهج شريط المشغّل» لاختيار واحد.
+Switch Player bar glow on to set it.	شغّل «توهج شريط المشغّل» لضبطه.
+The colour behind covers, headers and the player bar keeps moving.	يظل اللون خلف الأغلفة والعناوين وشريط المشغّل متحركًا.
+The language of every word	لغة كل النصوص
+The room songs may take on this computer	المساحة التي قد تشغلها الأغاني على هذا الحاسوب
+Transitions	الانتقالات
+Unplugging the headphones, or losing the sound device, pauses the music. Off: it goes on through the device in use then.	فصل السماعات أو فقدان جهاز الصوت يوقف الموسيقى مؤقتًا. عند الإيقاف: تستمر عبر الجهاز المستخدم حينها.
+What Vizamba does by itself	ما يفعله Vizamba من تلقاء نفسه
+What is kept to play without the server	ما يُحفظ للتشغيل دون الخادم
+What others see, and the Activity service	ما يراه الآخرون، وخدمة النشاط
+When your library is fetched from the server	متى تُجلب مكتبتك من الخادم
+Your server, user name and password	خادمك واسم المستخدم وكلمة المرور
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	أمر «إيقاف» من سماعة أو سيارة أو برنامج آخر لا يفعل شيئًا؛ أما الإيقاف المؤقت فيعمل كالمعتاد.
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	تتلاشى الأغنية في نهايتها وتظهر التالية تدريجيًا. اختياره يوقف التداخل والتلاشي الذكي.
+By album	حسب الألبوم
+By track	حسب المقطوعة
+Converted format	صيغة التحويل
+Custom	مخصص
+Custom bit rate	معدل بت مخصص
+Ignore remote stop	تجاهل الإيقاف عن بُعد
+Keep Repeat One	إبقاء تكرار أغنية واحدة
+Levelling preamp	التضخيم المسبق للموازنة
+Longest smart fade	أطول تلاشٍ ذكي
+Loudness levelling and streaming quality	موازنة مستوى الصوت وجودة البث
+Makes levelled songs louder or quieter.	يرفع صوت الأغاني الموازَنة أو يخفضه.
+Next and Previous while paused stay paused.	«التالي» و«السابق» أثناء الإيقاف المؤقت يبقيانه متوقفًا.
+Off	إيقاف
+On	تشغيل
+Original (no limit)	الأصلي (بلا حد)
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	يختار كل تداخل حسب علوّ نهاية الأغنية وبداية التالية. إلى أن تُقاس الأغنية يُطبَّق «تداخل»؛ وتُترك الألبومات المتصلة كما هي.
+Remember it	تذكّره
+Repeat One after closing	تكرار أغنية واحدة بعد الإغلاق
+Repeat all	تكرار الكل
+Skipping keeps the pause	التخطي يبقي الإيقاف المؤقت
+Skipping with Repeat One	التخطي مع تكرار أغنية واحدة
+Smart fade	التلاشي الذكي
+Stop after this song	التوقف بعد هذه الأغنية
+Streaming quality	جودة البث
+Switch Smart fade on to set it.	شغّل «التلاشي الذكي» لضبطه.
+The format the server converts to when a limit applies.	الصيغة التي يحوّل إليها الخادم عند تطبيق حد.
+The highest bit rate asked of the server. Original sends your files as they are.	أعلى معدل بت يُطلب من الخادم. «الأصلي» يرسل ملفاتك كما هي.
+Turn it off	إيقافه
+What Next or Previous does to Repeat One.	ما يفعله «التالي» أو «السابق» بتكرار أغنية واحدة.
+Whether it is still on the next time Vizamba starts.	هل يبقى مفعّلًا عند بدء Vizamba في المرة القادمة.
+Outputs	مخارج الصوت
+Own settings for headphones, speakers and other outputs	إعدادات خاصة للسماعات ومكبرات الصوت والمخارج الأخرى
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	المخرج الذي لا إعدادات خاصة له يستخدم إعدادات صفحتي الانتقالات وجودة الصوت والمعادل.
+Looking for your outputs…	جارٍ البحث عن مخارج الصوت…
+Own settings	إعدادات خاصة
+Uses the default settings	يستخدم الإعدادات الافتراضية
+In use	قيد الاستخدام
+Use the default settings	استخدام الإعدادات الافتراضية
+Off: this output has its own transitions, levelling and equalizer.	عند الإيقاف: لهذا المخرج انتقالاته وموازنته ومعادله الخاص.
+Equalizer bands	نطاقات المعادل
+Gives this output the bands the equalizer shows now.	يمنح هذا المخرج النطاقات التي يعرضها المعادل الآن.
+USE THE CURRENT ONES	استخدام الحالية
+Advanced	متقدم
+All offline files	كل الملفات دون اتصال
+All settings are back to their defaults.	عادت كل الإعدادات إلى قيمها الافتراضية.
+Artist details	تفاصيل الفنانين
+CANCEL WAITING	إلغاء المنتظرة
+CLEAR	مسح
+Choose where songs are kept	اختر مكان حفظ الأغاني
+Clean-up	التنظيف
+Covers on this computer	الأغلفة على هذا الحاسوب
+Detailed logging	سجل مفصّل
+Diagnostics	التشخيص
+Download queue	قائمة التنزيل
+Downloads	التنزيلات
+Downloads at once	التنزيلات المتزامنة
+Draws a line around every box.	يرسم خطًا حول كل مربع.
+Esc cancels.	Esc يلغي.
+Esc keeps the folder as it is.	Esc يبقي المجلد كما هو.
+Fetched as soon as you open an album or playlist, so it starts at once.	تُجلب فور فتحك ألبومًا أو قائمة تشغيل، لتبدأ فورًا.
+Files nothing refers to: {}	ملفات لا يستخدمها شيء: {}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline and the queue are never removed.	أغانٍ انتهت وقد تشغّلها مجددًا؛ يُحذف الأقدم تشغيلًا أولًا. لا تُحذف أبدًا الأغاني المحفوظة دون اتصال ولا قائمة الانتظار.
+First song of a list you open	أول أغنية في قائمة تفتحها
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	للأغاني المحفوظة دون اتصال، بمعزل عن جودة البث. تغييرها يعيد جلبها.
+Free the room taken by pictures and details	تحرير المساحة التي تشغلها الصور والتفاصيل
+Full-size covers	أغلفة بالحجم الكامل
+GO ON	متابعة
+How many of the coming songs are fetched while one plays.	عدد الأغاني القادمة التي تُجلب أثناء تشغيل أغنية.
+Image cache	ذاكرة الصور المؤقتة
+Images	الصور
+Keep chosen playlists	الاحتفاظ بقوائم تشغيل مختارة
+Keep covers on this computer	الاحتفاظ بالأغلفة على هذا الحاسوب
+Keep favourites offline	الاحتفاظ بالمفضلة دون اتصال
+Keep newest albums	الاحتفاظ بأحدث الألبومات
+Keep songs in {}? Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	هل تُحفظ الأغاني في {}؟ انقل كل ما نُزّل، أو الأغاني التي تحتفظ بها دون اتصال فقط (يُجلب الباقي مجددًا عند الحاجة).
+Kept by rule	محفوظ حسب القواعد
+Kept by you {} · by rules {} · recently played {} · covers {}	حفظتَه أنت {} · حسب القواعد {} · شُغّل مؤخرًا {} · الأغلفة {}
+Layout outlines	حدود التخطيط
+Loading ahead	التحميل المسبق
+Logs and figures for finding problems	سجلات وأرقام للعثور على المشاكل
+MOVE EVERYTHING	نقل كل شيء
+Most space for automatic files	أقصى مساحة للملفات التلقائية
+Moving the songs…	جارٍ نقل الأغاني…
+Never	أبدًا
+New favourites are downloaded.	تُنزَّل المفضلات الجديدة.
+Next songs	الأغاني التالية
+No limit	بلا حد
+ONLY KEPT SONGS	المحفوظة فقط
+Off: covers are fetched again after Vizamba has been closed.	عند الإيقاف: تُجلب الأغلفة مجددًا بعد إغلاق Vizamba.
+Only recently played songs; what you keep offline stays.	الأغاني المشغّلة مؤخرًا فقط؛ يبقى ما تحتفظ به دون اتصال.
+PAUSE ALL	إيقاف الكل مؤقتًا
+Playback figures	أرقام التشغيل
+Put every setting back to its default?	هل تريد إعادة كل الإعدادات إلى قيمها الافتراضية؟
+Quality of kept songs and how many download at once	جودة الأغاني المحفوظة وعدد التنزيلات المتزامنة
+Quality of saved files	جودة الملفات المحفوظة
+REMOVE ALL	إزالة الكل
+RETRY FAILED	إعادة محاولة الفاشلة
+Recently played songs	الأغاني المشغّلة مؤخرًا
+Remove every offline file ({})? This cannot be undone.	هل تريد إزالة كل الملفات دون اتصال ({})؟ لا يمكن التراجع عن ذلك.
+Remove files not played for	إزالة الملفات غير المشغّلة منذ
+Reset	إعادة الضبط
+Reset all settings	إعادة ضبط كل الإعدادات
+SAVE THE LOG	حفظ السجل
+Save the log	حفظ السجل
+Saves a file without passwords, tokens or addresses. Nothing is sent.	يحفظ ملفًا بلا كلمات مرور أو رموز أو عناوين. لا يُرسل شيء.
+Share a log	مشاركة سجل
+Sharper covers that take more room and data.	أغلفة أوضح تستهلك مساحة وبيانات أكثر.
+Shows the engine's figures in a corner.	يعرض أرقام المحرّك في زاوية.
+Song details from the internet	تفاصيل الأغاني من الإنترنت
+Space for playback	مساحة التشغيل
+Space for recently played	مساحة المشغّلة مؤخرًا
+Space used	المساحة المستخدمة
+Start over with the defaults	البدء من جديد بالإعدادات الافتراضية
+The albums added to your server last.	آخر الألبومات المضافة إلى خادمك.
+The log could not be saved.	تعذّر حفظ السجل.
+The log is saved. Send it to the developer if you want to; nothing was sent.	حُفظ السجل. أرسله إلى المطوّر إن أردت؛ لم يُرسل شيء.
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	الأغنية الحالية وما حُمّل مسبقًا: عند الامتلاء لا يُحمّل المزيد مسبقًا.
+The songs are in their new place.	الأغاني في مكانها الجديد.
+The songs could not be moved; the folder is unchanged.	تعذّر نقل الأغاني؛ لم يتغير المجلد.
+USE THE USUAL ONE	استخدام المعتاد
+Unused files	ملفات غير مستخدمة
+Unused images	صور غير مستخدمة
+What is fetched before it is needed	ما يُجلب قبل الحاجة إليه
+Where songs are kept	مكان حفظ الأغاني
+Writes much more to the log, to find a problem.	يكتب أكثر بكثير في السجل للعثور على مشكلة.
+{} downloading, {} waiting, {} failed	قيد التنزيل: {}، في الانتظار: {}، فشل: {}
+{} freed.	حُرّرت {}.
+{} months	الأشهر: {}
+{} on this computer	{} على هذا الحاسوب
+{} that cannot be brought back without downloading again.	{} لا يمكن استعادتها دون تنزيلها مجددًا.
+No setting matches “{}”.	لا إعداد يطابق «{}».
+Not applied yet	لم يُطبَّق بعد
+Not connected	غير متصل
+Reset to default	إعادة إلى الافتراضي
+Search settings	البحث في الإعدادات
+available offline	متاح دون اتصال
+Downloading: {} of {}	جارٍ التنزيل: {} من {}
+Increase	زيادة
+Decrease	إنقاص
+Example song	أغنية تجريبية
+Example artist	فنان تجريبي
+DISCARD	تجاهل
+Playlist picture saved and sent to the server. Your phone shows it after its next library sync.	حُفظت صورة قائمة التشغيل وأُرسلت إلى الخادم. سيعرضها هاتفك بعد مزامنة المكتبة التالية.
+Your picture was removed from this computer and from your server.	أُزيلت صورتك من هذا الحاسوب ومن خادمك.
+Removed here; the server kept its copy: {}	أُزيلت هنا؛ احتفظ الخادم بنسخته: {}
+Themes	السمات
+Colours, fonts and your own themes	الألوان والخطوط وسماتك الخاصة
+Elegant	أنيقة
+Playful	مرحة
+Minimalist	بسيطة
+Brutalist	خشنة
+My theme	سمتي
+Brightness	السطوع
+Dark	داكن
+Light	فاتح
+Your own theme is as bright as the background you pick.	سمتك الخاصة فاتحة بقدر الخلفية التي تختارها.
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	مع تشغيل «لون التمييز من الغلاف» (المظهر > اللون والحركة) يتبع لون التمييز الأغنية؛ وعند إيقافه يكون لون السمة.
+Text	النص
+Corners	الزوايا
+Sharp	حادة
+Soft	ناعمة
+Round	مستديرة
+Thick borders	حدود سميكة
+The text would be too hard to read on this background.	ستصعب قراءة النص على هذه الخلفية.
+The accent would hardly show on this background.	لن يكاد لون التمييز يظهر على هذه الخلفية.
+Removed those lyrics from this song.	أُزيلت تلك الكلمات من هذه الأغنية.
+Lyrics are allowed on this song again.	يُسمح بالكلمات لهذه الأغنية مجددًا.
+Could not remove the lyrics: {}	تعذّرت إزالة الكلمات: {}
+Could not bring the lyrics back: {}	تعذّرت استعادة الكلمات: {}
+Lyrics from LRCLIB. If they belong to another song, take them off this one.	كلمات من LRCLIB. إن كانت لأغنية أخرى، فأزلها من هذه.
+Lyrics from your server. Taking them off hides them on this computer; the server keeps them.	كلمات من خادمك. إزالتها تخفيها على هذا الحاسوب؛ ويحتفظ بها الخادم.
+You took the lyrics off this song.	أزلت كلمات هذه الأغنية.
+You took the lyrics off this song. Song info brings them back.	أزلت كلمات هذه الأغنية. يمكن استعادتها من معلومات الأغنية.
+REMOVE THESE LYRICS	إزالة هذه الكلمات
+BRING LYRICS BACK	استعادة الكلمات
+Apply or discard your changes before leaving this page.	طبّق تغييراتك أو تجاهلها قبل مغادرة هذه الصفحة.
+Change it or discard it before leaving this page.	غيّره أو تجاهله قبل مغادرة هذه الصفحة.
+The DJ controls the music	الـ DJ يتحكم بالموسيقى
+The DJ controls the music. Leave the party to play your own.	الـ DJ يتحكم بالموسيقى. غادر الحفلة لتشغيل موسيقاك.
+Followers	المتابِعون
+Following	المتابَعون
+Nobody follows you yet.	لا أحد يتابعك بعد.
+You follow nobody yet.	لا تتابع أحدًا بعد.
+Nobody yet.	لا أحد بعد.
+Set the address of the activity service in Settings > Online.	اضبط عنوان خدمة النشاط في الإعدادات > عبر الإنترنت.
+The activity service has to be version 0.5.0 or newer to list another person's followers.	يجب أن تكون خدمة النشاط بالإصدار 0.5.0 أو أحدث لعرض متابِعي شخص آخر.
+1 artist has no biography saved here. Get it from your server?	لا نبذة محفوظة هنا لفنان واحد. هل تريد جلبها من خادمك؟
+{} artists have no biography saved here. Get them from your server?	فنانون بلا نبذة محفوظة هنا: {}. هل تريد جلبها من خادمك؟
+Also save your server's lyrics for all songs	حفظ كلمات خادمك لكل الأغاني أيضًا
+Artists still empty: {}.	فنانون بلا بيانات بعد: {}.
+Songs without timed lyrics: {}.	أغانٍ بلا كلمات متزامنة: {}.
+Ask Wikipedia and TheAudioDB	سؤال Wikipedia وTheAudioDB
+Sends artists' names and switches these lookups on.	يرسل أسماء الفنانين ويشغّل عمليات البحث هذه.
+Ask LRCLIB	سؤال LRCLIB
+Sends titles and artists and switches this lookup on.	يرسل العناوين والفنانين ويشغّل هذا البحث.
+Don't ask again	عدم السؤال مجددًا
+Settings > Online > Information lookups changes this.	يمكن تغيير ذلك في الإعدادات > عبر الإنترنت > البحث عن المعلومات.
+Ask	السؤال
+Always	دائمًا
+Filling in	جارٍ الإكمال
+Fill artists from your server	إكمال بيانات الفنانين من خادمك
+Then from the internet	ثم من الإنترنت
+Save lyrics for all songs ahead	حفظ كلمات كل الأغاني مسبقًا
+{} of {}	{} من {}
+Stop	إيقاف
+Empty artists	فنانون بلا بيانات
+Artists missing a biography or a picture: {}	فنانون تنقصهم نبذة أو صورة: {}
+Get now	جلب الآن
+Filling in stopped: the other side could not be reached. It goes on at the next start.	توقف الإكمال: تعذّر الوصول إلى الطرف الآخر. يتابع عند التشغيل القادم.
+Finished filling in what was missing.	اكتمل ما كان ناقصًا.
+After a sync, for artists with nothing saved here.	بعد المزامنة، للفنانين الذين لا شيء محفوظ عنهم هنا.
+For what the server leaves empty, from the lookups that are switched on.	لما يتركه الخادم فارغًا، من عمليات البحث المفعّلة.
+Your server's lyrics are saved on this computer, so they show at once. LRCLIB is asked as chosen above.	تُحفظ كلمات خادمك على هذا الحاسوب، فتظهر فورًا. ويُسأل LRCLIB حسب الاختيار أعلاه.
+GET	جلب
+NOT NOW	ليس الآن
+STOP	إيقاف
+GET NOW	جلب الآن
+Filling now	جارٍ الإكمال الآن
+Nothing is missing.	لا ينقص شيء.
+Disconnect	قطع الاتصال
+Disconnect from {}?	هل تريد قطع الاتصال بـ {}؟
+Esc keeps you in your party. The invitation waits in the Party widget.	Esc يبقيك في حفلتك. تنتظر الدعوة في ودجة الحفلة.
+JOIN	انضمام
+Keep playing	متابعة التشغيل
+Keep songs kept offline	الاحتفاظ بالأغاني المحفوظة دون اتصال
+LEAVE AND JOIN	مغادرة وانضمام
+Leave the party you are in to join {}'s?	هل تريد مغادرة حفلتك الحالية للانضمام إلى حفلة {}؟
+Library synced, but “{}” isn't on your server.	تمت مزامنة المكتبة، لكن «{}» ليست على خادمك.
+Library synced. “{}” is in it now.	تمت مزامنة المكتبة. «{}» فيها الآن.
+Music from this server stops, and its songs leave the queue.	تتوقف الموسيقى من هذا الخادم، وتخرج أغانيه من قائمة الانتظار.
+STAY	البقاء
+Syncing your library…	جارٍ مزامنة مكتبتك…
+Syncing your library… {}	جارٍ مزامنة مكتبتك… {}
+The library can't be synced without a server.	لا يمكن مزامنة المكتبة دون خادم.
+The library could not be synced: {}	تعذّرت مزامنة المكتبة: {}
+The sound moved to another output, so playback was paused.	انتقل الصوت إلى مخرج آخر، لذلك أُوقف التشغيل مؤقتًا.
+The sound moves to another output that is there: you chose it, the system's default changed, or a new device took over.	ينتقل الصوت إلى مخرج آخر متاح: اخترته أنت، أو تغيّر المخرج الافتراضي للنظام، أو تولّى جهاز جديد.
+They stay on this computer for when you connect again. Off: they are deleted.	تبقى على هذا الحاسوب إلى أن تتصل مجددًا. عند الإيقاف: تُحذف.
+This computer's copy of the library is removed.	تُزال نسخة المكتبة من هذا الحاسوب.
+When the output device changes	عند تغيّر جهاز الإخراج
+You leave the party.	ستغادر الحفلة.
+Your saved password is deleted from the keyring.	تُحذف كلمة مرورك المحفوظة من حلقة المفاتيح.
+{} suggests “{}”, but it isn't on your server.	يقترح {} «{}»، لكنها ليست على خادمك.
+“{}” isn't on your server.	«{}» ليست على خادمك.
+That invitation is no longer open.	لم تعد تلك الدعوة متاحة.
+Add from your library	إضافة من مكتبتك
+Add to the end of the queue	إضافة إلى نهاية قائمة الانتظار
+Everyone	الجميع
+Like everyone	مثل الجميع
+Nothing	لا شيء
+Open the Party widget	فتح ودجة الحفلة
+Party · {} listening · DJ: {}	حفلة · المستمعون: {} · DJ: {}
+Suggest only	الاقتراح فقط
+Suggested · {}	مقترحة · {}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	تنتظر الاقتراحات في قائمة الانتظار حتى تقبلها أو ترفضها؛ أما الأغاني المضافة فتذهب مباشرة إلى نهايتها.
+Take it back	سحب الاقتراح
+The DJ isn't taking songs from the party now.	لا يقبل الـ DJ أغاني من الحفلة الآن.
+Took back “{}”.	سُحبت «{}».
+Turn it down	رفض
+Waiting for the DJ	في انتظار الـ DJ
+Who may add	من يمكنه الإضافة
+Who may add to your queue	من يمكنه الإضافة إلى قائمة انتظارك
+You have {} open suggestions. Wait for the DJ, or take one back in the queue.	اقتراحاتك المفتوحة: {}. انتظر الـ DJ، أو اسحب أحدها من قائمة الانتظار.
+You're the DJ · {} listening	أنت الـ DJ · المستمعون: {}
+Your suggestions · {} of {}	اقتراحاتك · {} من {}
+{} added “{}” to the queue.	أضاف {} «{}» إلى قائمة الانتظار.
+{} and {} others	{} و{} آخرون
+Add to the DJ's queue	إضافة إلى قائمة انتظار الـ DJ
+Suggest to the DJ	اقتراح على الـ DJ
+{}'s queue	قائمة انتظار {}
+Cleared {} suggestions.	اقتراحات أُزيلت: {}.
+Paused here · Play rejoins {}	متوقف مؤقتًا هنا · «تشغيل» يعيدك إلى {}
+SHOW ALL ({})	عرض الكل ({})
+That song couldn't be added. It stays in the list.	تعذّرت إضافة تلك الأغنية. تبقى في القائمة.
+The party is over. Your own queue is back.	انتهت الحفلة. عادت قائمة انتظارك.
+{} and 1 other	{} وشخص آخر
+{} isn't taking songs from you now.	لم يعد {} يقبل أغاني منك.
+{} lets you add songs to the queue now.	يسمح لك {} الآن بإضافة أغانٍ إلى قائمة الانتظار.
+{} lets you suggest songs now.	يسمح لك {} الآن باقتراح أغانٍ.
+{} turned down “{}”.	رفض {} «{}».
+Leave the party? {} becomes the DJ.	هل تريد مغادرة الحفلة؟ يصبح {} الـ DJ.
+LEAVE	مغادرة
+Esc keeps you in the party.	Esc يبقيك في الحفلة.
+A new body font takes over when Vizamba starts again; titles change at once.	يسري خط النص الجديد عند بدء Vizamba مجددًا؛ وتتغير العناوين فورًا.
+A new theme of your own, starting from the one shown	سمة جديدة خاصة بك تبدأ من السمة المعروضة
+A notice on a floating surface	إشعار على سطح عائم
+Body font	خط النص
+Borders	الحدود
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	تحتفظ السمات المدمجة بخطوطها وألوانها. لتغييرها اضغط «سمة جديدة»: تبدأ كنسخة من السمة المعروضة.
+Close the picker	إغلاق منتقي الألوان
+Colours	الألوان
+Delete this theme	حذف هذه السمة
+Deleted the theme “{}”.	حُذفت السمة «{}».
+Effects	التأثيرات
+Everything else: lists, buttons, settings.	كل ما عداها: القوائم والأزرار والإعدادات.
+Faint text	نص باهت
+Floating surfaces	الأسطح العائمة
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	الخطوط: Inter وFraunces وBaloo 2 وSpace Grotesk وIBM Plex Sans، وكلها حرة (SIL Open Font License).
+Frames and outlines twice as thick, as Brutalist has them.	إطارات وحدود بضعف السماكة، كما في السمة «خشنة».
+Gradients	التدرجات
+How strongly they glow and whether they move is in Appearance > Colour and motion.	شدة توهجها وحركتها في المظهر > اللون والحركة.
+Midnight Radio	راديو منتصف الليل
+Name of the theme	اسم السمة
+New theme	سمة جديدة
+Page names and the names of albums, artists and playlists.	أسماء الصفحات والألبومات والفنانين وقوائم التشغيل.
+Panels	اللوحات
+Pick a colour	اختيار لون
+Readable: at least {} : 1 is needed here.	مقروء: يلزم هنا {} : 1 على الأقل.
+Shape	الشكل
+Supporting text	النص الثانوي
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	التوهج خلف رؤوس الصفحات والألوان المنسابة على شريط المشغّل. عند الإيقاف: أسطح مستوية ولون هادئ على الشريط.
+Theme {}	السمة {}
+Title font	خط العناوين
+Too faint: at least {} : 1 is needed here.	باهت جدًا: يلزم هنا {} : 1 على الأقل.
+Type	الخط
+Use {}	استخدام {}
+Worked out from them	مشتقة منها
+Your theme	سمتك
+PRIMARY	أساسي
+SECONDARY	ثانوي
+QUIET	هادئ
+Apply or discard the changes to “{}” first.	طبّق التغييرات على «{}» أو تجاهلها أولًا.
+Added “{}”. Press APPLY to use it.	أُضيفت «{}». اضغط «تطبيق» لاستخدامها.
+Ocean	محيط
+Forest	غابة
+Sunset	غروب
+Neon	نيون
+Rounded	مستديرة
+Soft corners	زوايا ناعمة
+Serif titles	عناوين مذيّلة
+Yours	سماتك
+No theme has that yet.	لا سمة بهذه الصفة بعد.
+All	الكل
+Your picture	صورتك
+Needs a server and the Activity service.	يتطلب خادمًا وخدمة النشاط.
+The sign-in goes through your Activity service. Type its address; your phone has to use the same one.	يمر تسجيل الدخول عبر خدمة النشاط الخاصة بك. اكتب عنوانها؛ ويجب أن يستخدم هاتفك الخدمة نفسها.
+SHOW CODE	إظهار الرمز
+CHANGE ADDRESS	تغيير العنوان
+Set the activity service's address in Settings first.	اضبط عنوان خدمة النشاط في الإعدادات أولًا.
+The Activity service could not be used: {}	تعذّر استخدام خدمة النشاط: {}
+Choose the folder with your music to see your songs, albums and artists here.	اختر المجلد الذي فيه موسيقاك لترى أغانيك وألبوماتك وفنانيك هنا.
+Could not save the playlist.	تعذّر حفظ قائمة التشغيل.
+Its files are no longer in your music folder.	لم تعد ملفاتها في مجلد الموسيقى.
+The server cannot hold files from this device.	لا يستطيع الخادم حفظ ملفات من هذا الجهاز.
+Only songs in your library can go into a playlist.	لا تدخل قائمة التشغيل إلا أغاني مكتبتك.
+Created “{}”.	أُنشئت «{}».
+Removed {} from “{}”.	أُزيلت {} من «{}».
+The DJ is playing a file only they have	يشغّل الـ DJ ملفًا لا يوجد إلا لديه
+LOCAL	محلي
+CHOOSE MUSIC FOLDER	اختيار مجلد الموسيقى
+INCLUDE	تضمين
+KEEP SEPARATE	إبقاؤها منفصلة
+Include these songs in your library?	هل تريد تضمين هذه الأغاني في مكتبتك؟
+Settings > Music sources > Local music can change this. Esc asks again later.	يمكن تغيير ذلك من الإعدادات > مصادر الموسيقى > الموسيقى المحلية. مع Esc يُطرح السؤال لاحقًا.
+Include local music in your library	تضمين الموسيقى المحلية في مكتبتك
+Its songs show beside the server's in Home, Artists, Albums, Songs, Genres and search.	تظهر أغانيها بجانب أغاني الخادم في الرئيسية والفنانين والألبومات والأغاني والأنواع والبحث.
+Without a server your local music is your library.	دون خادم، موسيقاك المحلية هي مكتبتك.
+Show the Local label	إظهار علامة «محلي»
+Marks what is only on this computer.	تميّز ما لا يوجد إلا على هذا الحاسوب.
+The label shows only beside a server's library.	لا تظهر العلامة إلا إلى جانب مكتبة خادم.
+Your local music stays.	تبقى موسيقاك المحلية.
+From your server	من خادمك
+From Wikipedia, CC BY-SA	من Wikipedia، CC BY-SA
+From Wikipedia ({}), CC BY-SA	من Wikipedia ({})، CC BY-SA
+Info: {}	معلومات: {}
+Sound output	مخرج الصوت
+System’s choice	اختيار النظام
+Only Vizamba’s sound moves. The system keeps its own choice.	ينتقل صوت Vizamba فقط. يحتفظ النظام باختياره.
+Playing on {}.	التشغيل على {}.
+That output could not be used, so Vizamba uses the system's.	تعذّر استخدام ذلك المخرج، لذلك يستخدم Vizamba مخرج النظام.
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	يرسل صوت Vizamba إلى هنا. يحتفظ النظام باختياره، ويعود Vizamba إلى اتباعه عند بدئه القادم.
+USE THIS OUTPUT	استخدام هذا المخرج
+IN USE	قيد الاستخدام
+{} is gone, so Vizamba uses the system's output.	لم يعد {} متاحًا، لذلك يستخدم Vizamba مخرج النظام.
+Connect this output to use it.	وصّل هذا المخرج لاستخدامه.
+Share my listening for mixes	مشاركة ما أستمع إليه من أجل المزيج
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	يرسل مفضلاتك وعدد مرات التشغيل إلى خدمة النشاط. لا يرى الآخرون إلا الأغاني التي يختارها مزيج.
+Make mixes from your listening?	هل تريد إنشاء مزيج مما تستمع إليه؟
+Today's playlist	قائمة اليوم
+Renews every day.	تتجدد كل يوم.
+The Activity service is too old for mixes.	خدمة النشاط أقدم من أن تدعم المزيج.
+Mixes need a Navidrome server.	يتطلب المزيج خادم Navidrome.
+Mixes only pick songs from them, if they share.	لا يأخذ المزيج أغاني من هذا الشخص إلا إن كان يشارك.
+Deleted “{}”.	حُذفت «{}».
+The layout is back to its default.	عاد التخطيط إلى الافتراضي.
+The queue was replaced.	استُبدلت قائمة الانتظار.
+The rules for keeping songs are switched off too.	تُوقف أيضًا قواعد الاحتفاظ بالأغاني.
+Every setting goes back to its default. Your login, kept files, playlists, avoided list, own themes, equalizer profiles and window layout stay.	تعود كل الإعدادات إلى قيمها الافتراضية. تبقى بيانات دخولك والملفات المحفوظة وقوائم التشغيل وقائمة المتجنَّب وسماتك وملفات المعادل وتخطيط النافذة.
+“{}” stopped early: its file is damaged or incomplete.	توقفت «{}» مبكرًا: ملفها تالف أو غير مكتمل.
+“{}” stopped early. Its copy was incomplete and will be downloaded again.	توقفت «{}» مبكرًا. كانت نسختها غير مكتملة وستُنزَّل مجددًا.
+1 minute ago	قبل دقيقة 1
+{} minutes ago	دقائق مضت: {}
+1 hour ago	قبل ساعة 1
+{} hours ago	ساعات مضت: {}
+1 day ago	قبل يوم 1
+{} days ago	أيام مضت: {}
+Headset buttons	أزرار سماعة الرأس
+What presses of the headset's button do	ما تفعله ضغطات زر سماعة الرأس
+Play / pause	تشغيل / إيقاف مؤقت
+Favourite	مفضلة
+Repeat	تكرار
+One press	ضغطة واحدة
+Two presses	ضغطتان
+Three presses	ثلاث ضغطات
+The computer cannot tell a headset's button from a keyboard's play/pause key or the system's media controls, so this is for all of them. With two and three presses set to Nothing, one press acts at once.	لا يميّز الحاسوب زر سماعة الرأس عن مفتاح التشغيل في لوحة المفاتيح أو عن عناصر التحكم بالوسائط في النظام، لذلك يسري هذا عليها كلها. إذا ضُبطت الضغطتان والثلاث على «لا شيء» تعمل الضغطة الواحدة فورًا.
+Pet pixel art by	رسوم الحيوانات الأليفة من
+Home albums	ألبومات الرئيسية
+Cards	بطاقات
+Classic	كلاسيكي
+How the most played albums look on Home.	شكل الألبومات الأكثر تشغيلًا في الرئيسية.
+Show fewer pinned items	عرض عناصر مثبتة أقل
+Show all {} pinned items	عرض كل العناصر المثبتة ({})
+WAVE	موجة
+{} files named like music were skipped: they are not music inside.	تُخطّيت ملفات بأسماء موسيقى ({}): محتواها ليس موسيقى.
+-90°	-90°
++90°	+90°
+Turn: {}°	الدوران: {}°
+Reading the picture…	جارٍ قراءة الصورة…
+Saving…	جارٍ الحفظ…
+Drag the picture to move it. Scroll to zoom.	اسحب الصورة لتحريكها. مرّر للتكبير والتصغير.
+That file could not be read.	تعذّرت قراءة ذلك الملف.
+That is not an ordinary file.	هذا ليس ملفًا عاديًا.
+That picture is larger than 10 MB.	حجم تلك الصورة أكبر من 10 MB.
+That file is not a PNG, JPEG, GIF or WebP picture.	ذلك الملف ليس صورة PNG أو JPEG أو GIF أو WebP.
+That picture has too many pixels (most 8192 a side).	في تلك الصورة عدد كبير جدًا من البكسلات (الحد 8192 لكل جانب).
+That file is not a music file.	ذلك الملف ليس ملف موسيقى.
+could not keep the picture	تعذّر الاحتفاظ بالصورة
+Pointer light in the accent	ضوء المؤشر بلون التمييز
+Shuffle cards	بطاقات الخلط
+How the All songs, Favourites and Surprise me cards look on Home.	شكل بطاقات «كل الأغاني» و«المفضلة» و«فاجئني» في الرئيسية.
+Covers in a corner	الأغلفة في زاوية
+Covers all over	الأغلفة في كل البطاقة
+Nothing by {} is in your library yet.	لا شيء من {} في مكتبتك بعد.
+That is not on your server.	هذا ليس على خادمك.
+Added {} to the queue.	أُضيف إلى قائمة الانتظار: {}.
+There is nothing in it to add.	لا شيء فيه لإضافته.
+Could not get the songs: {}	تعذّر جلب الأغاني: {}
+Open a link	فتح رابط
+You are going to leave Vizamba and open this address in your browser.	ستغادر Vizamba وتفتح هذا العنوان في متصفحك.
+Checking…	جارٍ التحقق…
+DOWNLOAD UPDATE	تنزيل التحديث
+Downloading…	جارٍ التنزيل…
+Installing…	جارٍ التثبيت…
+Vizamba {} is available.	Vizamba {} متاح.
+Your own pet	حيوانك الأليف الخاص
+Your own	الخاص بك
+Add your own pet	إضافة حيوانك الأليف
+Choose your pet's picture	اختر صورة حيوانك الأليف
+Frames: {}	الإطارات: {}
+Fewer frames	إطارات أقل
+More frames	إطارات أكثر
+Only a PNG strip of frames or an animated GIF can be a pet.	لا يصلح حيوانًا أليفًا إلا شريط إطارات PNG أو صورة GIF متحركة.
+That picture is too big.	تلك الصورة كبيرة جدًا.
+That file could not be read as a picture.	تعذّرت قراءة ذلك الملف كصورة.
+The picture's width does not divide into that many frames.	لا يقبل عرض الصورة القسمة على هذا العدد من الإطارات.
+A pet can have at most {} frames.	أقصى عدد لإطارات الحيوان الأليف: {}.
+A frame can be at most {} pixels a side.	أقصى حجم لجانب الإطار: {} بكسل.
+A frame must be at least {} pixels a side.	أدنى حجم لجانب الإطار: {} بكسل.
+Nothing is drawn in that picture.	لا شيء مرسوم في تلك الصورة.
+Your own pet could not be saved, so it stays only until Vizamba closes.	تعذّر حفظ حيوانك الأليف، لذلك يبقى فقط حتى إغلاق Vizamba.
+Your own pet is ready.	حيوانك الأليف جاهز.
+Your own pet was removed.	أُزيل حيوانك الأليف.
+A PNG strip with the frames side by side, or an animated GIF: up to {} frames, each up to {} pixels a side. It walks, runs and calls with all of them and rests on the first.	شريط PNG إطاراته متجاورة، أو صورة GIF متحركة: حتى {} إطارًا، كل منها حتى {} بكسل لكل جانب. يمشي ويركض وينادي بها كلها، ويستريح على الأول.
+Reading artists…	جارٍ قراءة الفنانين…
+Reading albums… {} of about {}	جارٍ قراءة الألبومات… {} من نحو {}
+Reading albums… {}	جارٍ قراءة الألبومات… {}
+Reading songs… {} of about {}	جارٍ قراءة الأغاني… {} من نحو {}
+Reading songs… {}	جارٍ قراءة الأغاني… {}
+Reading playlists and favourites…	جارٍ قراءة قوائم التشغيل والمفضلة…
+{} (going on where it stopped)	{} (يتابع من حيث توقف)
+Syncing the library…	جارٍ مزامنة المكتبة…
+Syncing: {} of about {} albums	مزامنة الألبومات: {} من نحو {}
+Syncing: {} albums	مزامنة الألبومات: {}
+Syncing: {} of about {} songs	مزامنة الأغاني: {} من نحو {}
+Syncing: {} songs	مزامنة الأغاني: {}
+Start radio	بدء راديو
+Share link	مشاركة رابط
+Made for you	لأجلك
+A radio needs a server.	يتطلب الراديو خادمًا.
+A radio cannot start from a file on this computer.	لا يمكن بدء راديو من ملف على هذا الحاسوب.
+Looking for songs like “{}”…	جارٍ البحث عن أغانٍ تشبه «{}»…
+Could not start a radio: {}	تعذّر بدء الراديو: {}
+Your server found no songs like “{}”.	لم يجد خادمك أغاني تشبه «{}».
+Share links need a server.	تتطلب روابط المشاركة خادمًا.
+A file on this computer cannot be shared as a link.	لا يمكن مشاركة ملف على هذا الحاسوب كرابط.
+Making a link…	جارٍ إنشاء الرابط…
+Link to “{}” copied: {}	نُسخ رابط «{}»: {}
+Your server does not offer share links. Switch sharing on in its settings.	لا يوفّر خادمك روابط مشاركة. فعّل المشاركة في إعداداته.
+Your server does not let you make share links.	لا يسمح لك خادمك بإنشاء روابط مشاركة.
+Could not make a link: {}	تعذّر إنشاء الرابط: {}
+The link no longer works.	لم يعد الرابط يعمل.
+Could not take the link back: {}	تعذّر سحب الرابط: {}
+Radio	الراديو
+1 station	محطة 1
+{} stations	المحطات: {}
+Radio needs a server	يتطلب الراديو خادمًا
+Your radio stations are kept on your music server.	تُحفظ محطاتك الإذاعية على خادم الموسيقى.
+Could not read the stations	تعذّرت قراءة المحطات
+Your server did not give the stations: {}	لم يقدّم خادمك المحطات: {}
+RELOAD	إعادة التحميل
+Looking for your stations…	جارٍ البحث عن محطاتك…
+No radio stations	لا محطات إذاعية
+Add stations on your server (in Navidrome, under Radios), then reload this page.	أضف محطات على خادمك (في Navidrome ضمن Radios)، ثم أعد تحميل هذه الصفحة.
+Reload the stations	إعادة تحميل المحطات
+On air	على الهواء
+Internet radio	راديو الإنترنت
+LIVE	مباشر
+Live: a station cannot be sought	مباشر: لا يمكن التقديم أو الترجيع في محطة
+“{}” stopped: {}	توقفت «{}»: {}
+“{}” stopped sending.	توقفت «{}» عن البث.
+Leave the party to listen to the radio.	غادر الحفلة للاستماع إلى الراديو.
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	لا يعمل هذا العنوان إلا في المنزل. للاستماع خارجه استخدم VPN مثل Tailscale، أو صِل إلى خادمك عبر HTTPS.
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	لا يعمل هذا العنوان إلا في المنزل، وهو غير مشفّر. للاستماع خارجه استخدم VPN مثل Tailscale، أو صِل إلى خادمك عبر HTTPS.
+Reached {} in {} ms, and the login works.	استجاب {} خلال {} ملّي ثانية، وتسجيل الدخول يعمل.
+Reached the server, but it does not accept this user name and password.	يمكن الوصول إلى الخادم، لكنه لا يقبل اسم المستخدم وكلمة المرور هذين.
+The server answered, but said: {}	أجاب الخادم لكنه قال: {}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	أجاب شيء ما، لكنه ليس خادم موسيقى. تحقق من العنوان: قد يحتاج إلى مسار مثل ‎/navidrome.
+The web server answered with the error {}. Check the address: it may need a path such as /navidrome.	أجاب خادم الويب بالخطأ {}. تحقق من العنوان: قد يحتاج إلى مسار مثل ‎/navidrome.
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	لم يُجب شيء على هذا العنوان. لا يعمل إلا على شبكة منزلك: هل أنت متصل بها؟ خارج المنزل تحتاج إلى VPN مثل Tailscale.
+Nothing answered at this address. Check the address, and that the server is running.	لم يُجب شيء على هذا العنوان. تحقق من العنوان ومن أن الخادم يعمل.
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	لم يُجب الخادم في الوقت المناسب. لا يعمل هذا العنوان إلا على شبكة منزلك: هل أنت متصل بها؟ خارج المنزل تحتاج إلى VPN مثل Tailscale.
+The server did not answer in time. Check the address, and that the server is running.	لم يُجب الخادم في الوقت المناسب. تحقق من العنوان ومن أن الخادم يعمل.
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	أجاب الخادم، لكن شهادته غير موثوقة (قد تكون منتهية أو موقّعة ذاتيًا أو لاسم آخر).
+This address cannot be used: {}	لا يمكن استخدام هذا العنوان: {}
+Could not reach the server: {}	تعذّر الوصول إلى الخادم: {}
+TESTING…	جارٍ الاختبار…
+TEST	اختبار
+NEW SMART PLAYLIST	قائمة تشغيل ذكية جديدة
+EDIT RULES	تعديل القواعد
+Smart playlist	قائمة تشغيل ذكية
+Updates itself.	تتحدّث تلقائيًا.
+This server cannot change smart playlists.	لا يستطيع هذا الخادم تغيير قوائم التشغيل الذكية.
+The server does not let you do that to this playlist.	لا يسمح لك الخادم بفعل ذلك بهذه القائمة.
+This playlist is not on the server any more.	لم تعد هذه القائمة على الخادم.
+The server did not accept these rules.	لم يقبل الخادم هذه القواعد.
+Smart playlists need an https address: the server's own login sends your password.	تتطلب قوائم التشغيل الذكية عنوان https: تسجيل الدخول الخاص بالخادم يرسل كلمة مرورك.
+The server said: {}	قال الخادم: {}
+Album artist	فنان الألبوم
+Comment	التعليق
+File path	مسار الملف
+File type	نوع الملف
+Year	السنة
+Track number	رقم المقطع
+Disc number	رقم القرص
+Play count	مرات التشغيل
+Length (seconds)	المدة (بالثواني)
+Bitrate (kbps)	معدل البت (kbps)
+Beats per minute	النبضات في الدقيقة
+Date added	تاريخ الإضافة
+Date changed	تاريخ التغيير
+Last played	آخر تشغيل
+Date favourited	تاريخ الإضافة إلى المفضلة
+Compilation	ألبوم منوّع
+Has a cover	له غلاف
+Random	عشوائي
+is	هو
+is not	ليس
+contains	يحتوي على
+does not contain	لا يحتوي على
+starts with	يبدأ بـ
+ends with	ينتهي بـ
+is more than	أكبر من
+is less than	أصغر من
+is between	بين
+is before	قبل
+is after	بعد
+was in the last	خلال آخر
+was not in the last	ليس خلال آخر
+{} is yes	{}: نعم
+{} is no	{}: لا
+{} is {}	{} هو {}
+{} is not {}	{} ليس {}
+{} does not contain {}	{} لا يحتوي على {}
+{} starts with {}	{} يبدأ بـ {}
+{} ends with {}	{} ينتهي بـ {}
+{} contains {}	{} يحتوي على {}
+{} is more than {}	{} أكبر من {}
+{} is less than {}	{} أصغر من {}
+{} is between {} and {}	{} بين {} و{}
+{} is before {}	{} قبل {}
+{} is after {}	{} بعد {}
+{} was not in the last {} days	{} ليس خلال آخر {} من الأيام
+{} was in the last {} days	{} خلال آخر {} من الأيام
+ and 	 و
+ or 	 أو 
+Songs where {}.	الأغاني التي فيها: {}.
+Add a rule to say which songs belong.	أضف قاعدة لتحديد الأغاني المشمولة.
+random order	ترتيب عشوائي
+{}, lowest first	{}، تصاعديًا
+{}, highest first	{}، تنازليًا
+Sorted by {}.	الترتيب: {}.
+At most {} songs.	عدد الأغاني كحد أقصى: {}.
+Add at least one rule.	أضف قاعدة واحدة على الأقل.
+That is more rules than the editor holds.	هذه قواعد أكثر مما يتسع له المحرّر.
+needs a value.	تحتاج إلى قيمة.
+is too long.	طويلة جدًا.
+needs a number.	تحتاج إلى رقم.
+starts after it ends.	تبدأ بعد نهايتها.
+needs a date like 2024-03-31.	تحتاج إلى تاريخ مثل 2024-03-31.
+needs a whole number of days, one or more.	تحتاج إلى عدد صحيح من الأيام، يوم واحد أو أكثر.
+The limit is a whole number, at least one.	الحد عدد صحيح، واحد على الأقل.
+Rule {}: {}	القاعدة {}: {}
+Days	الأيام
+YYYY-MM-DD	YYYY-MM-DD
+From	من
+To	إلى
+A number	رقم
+Value	القيمة
+Yes	نعم
+No	لا
+This rule is not finished.	هذه القاعدة غير مكتملة.
+Remove this rule	إزالة هذه القاعدة
+HIGHEST FIRST	تنازلي
+LOWEST FIRST	تصاعدي
+Reverse the order	عكس الترتيب
+Remove this sorting	إزالة هذا الترتيب
+Rules of “{}”	قواعد «{}»
+Rules	القواعد
+New smart playlist	قائمة تشغيل ذكية جديدة
+Reading the rules…	جارٍ قراءة القواعد…
+Only the person who made this playlist can change its rules.	لا يستطيع تغيير قواعد هذه القائمة إلا من أنشأها.
+These rules have a group inside a group, or more than the editor shows. They are left as they are.	في هذه القواعد مجموعة داخل مجموعة، أو أكثر مما يعرضه المحرّر. تُترك كما هي.
+These rules use “{}”, which the editor does not have yet. They are left as they are.	تستخدم هذه القواعد «{}»، وهو غير متوفر في المحرّر بعد. تُترك كما هي.
+The rules of this playlist could not be read. They are left as they are.	تعذّرت قراءة قواعد هذه القائمة. تُترك كما هي.
+Songs must follow	يجب أن تتبع الأغاني
+ALL RULES	كل القواعد
+ANY RULE	أي قاعدة
+Add a rule	إضافة قاعدة
+Sorted by	الترتيب حسب
+Add a sorting	إضافة ترتيب
+Limit	الحد
+SAVING…	جارٍ الحفظ…
+Saved the rules of “{}”.	حُفظت قواعد «{}».
+{} stopped answering, so the music plays here again.	توقف {} عن الاستجابة، لذلك تعود الموسيقى إلى هنا.
+Casting a song of your server needs the server.	يتطلب إرسال أغنية من خادمك وجود الخادم.
+{} cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	لا يستطيع {} الوصول إلى خادمك على «{}». استخدم عنوان الخادم على شبكتك في الإعدادات > الخادم.
+The speaker cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	لا يستطيع مكبر الصوت الوصول إلى خادمك على «{}». استخدم عنوان الخادم على شبكتك في الإعدادات > الخادم.
+Look for speakers and screens on your network (Chromecast and UPnP/DLNA)? This sends searches to your local network, and nothing to the internet.	هل تريد البحث عن مكبرات صوت وشاشات على شبكتك (Chromecast وUPnP/DLNA)؟ يرسل هذا طلبات بحث إلى شبكتك المحلية، ولا شيء إلى الإنترنت.
+LOOK FOR SPEAKERS	البحث عن مكبرات صوت
+Looking for speakers and screens…	جارٍ البحث عن مكبرات صوت وشاشات…
+No speakers or screens found. They must be on the same network as this computer.	لم يُعثر على مكبرات صوت أو شاشات. يجب أن تكون على شبكة هذا الحاسوب نفسها.
+Playing there	قيد التشغيل هناك
+Paused there	متوقف مؤقتًا هناك
+Starting…	جارٍ البدء…
+Connected	متصل
+Songs are sent one after another. There is no gapless or crossfade on a speaker.	تُرسل الأغاني واحدة تلو الأخرى. لا يوجد على مكبر الصوت تشغيل بلا فواصل ولا تداخل.
+Playing on {}	قيد التشغيل على {}
+UPnP speaker	مكبر صوت UPnP
+Speakers and screens	مكبرات الصوت والشاشات
+Play on speakers and screens on your network	التشغيل على مكبرات الصوت والشاشات في شبكتك
+Look for speakers on the network	البحث عن مكبرات صوت في الشبكة
+Looks for speakers and screens that Vizamba can play to (Chromecast and UPnP/DLNA) while the list of devices is open. It sends searches to your local network and nothing to the internet.	يبحث عن مكبرات الصوت والشاشات التي يستطيع Vizamba التشغيل عليها (Chromecast وUPnP/DLNA) ما دامت قائمة الأجهزة مفتوحة. يرسل طلبات بحث إلى شبكتك المحلية ولا شيء إلى الإنترنت.
+A speaker fetches the song itself, from your server’s address (not “localhost”) or, for a file of this computer, from a small web server that runs only while that song is cast.	يجلب مكبر الصوت الأغنية بنفسه من عنوان خادمك (وليس «localhost») أو، لملف على هذا الحاسوب، من خادم ويب صغير لا يعمل إلا أثناء إرسال تلك الأغنية.
+The server’s address, your user name and a login token are in the address the speaker is given; on a UPnP speaker they travel over your network unencrypted.	يتضمن العنوان المعطى لمكبر الصوت عنوان الخادم واسم المستخدم ورمز دخول؛ ومع مكبر صوت UPnP تنتقل عبر شبكتك دون تشفير.
+Songs are sent one after another: no gapless, crossfade or equalizer while casting.	تُرسل الأغاني واحدة تلو الأخرى: لا تشغيل بلا فواصل ولا تداخل ولا معادل أثناء الإرسال.
+No random numbers to make an address.	لا أرقام عشوائية لإنشاء عنوان.
+That is not a file.	هذا ليس ملفًا.
+The device closed the connection.	أغلق الجهاز الاتصال.
+The device could not be reached.	تعذّر الوصول إلى الجهاز.
+The device could not play the song.	لم يستطع الجهاز تشغيل الأغنية.
+The device could not start its player.	لم يستطع الجهاز بدء مشغّله.
+The device did not answer.	لم يُجب الجهاز.
+The device did not start its player.	لم يبدأ الجهاز مشغّله.
+The device is still starting the song.	ما زال الجهاز يبدأ الأغنية.
+The device refused the connection.	رفض الجهاز الاتصال.
+The device sent something that is not Cast.	أرسل الجهاز شيئًا ليس Cast.
+The device stopped answering.	توقف الجهاز عن الاستجابة.
+The file is not there any more.	لم يعد الملف موجودًا.
+The speaker cannot do that right now.	لا يستطيع مكبر الصوت فعل ذلك الآن.
+The speaker cannot play this kind of file.	لا يستطيع مكبر الصوت تشغيل هذا النوع من الملفات.
+The speaker could not be reached.	تعذّر الوصول إلى مكبر الصوت.
+The speaker could not find the song at its address.	لم يجد مكبر الصوت الأغنية في عنوانها.
+The speaker could not play the song.	لم يستطع مكبر الصوت تشغيل الأغنية.
+The speaker could not reach the address of the song.	لم يستطع مكبر الصوت الوصول إلى عنوان الأغنية.
+The speaker did not answer.	لم يُجب مكبر الصوت.
+The speaker is busy with something else.	مكبر الصوت مشغول بشيء آخر.
+The speaker refused the request.	رفض مكبر الصوت الطلب.
+The speaker's address is not usable.	عنوان مكبر الصوت غير صالح للاستخدام.
+The speaker's answer could not be read.	تعذّرت قراءة إجابة مكبر الصوت.
+The speaker's answer was not what was expected.	لم تكن إجابة مكبر الصوت كما هو متوقع.
+The speaker's answer was too long.	كانت إجابة مكبر الصوت طويلة جدًا.
+This speaker has no volume control to use.	ليس لمكبر الصوت هذا تحكم بمستوى الصوت يمكن استخدامه.
+This computer has no network connection to the speaker.	لا اتصال شبكة بين هذا الحاسوب ومكبر الصوت.
+Animated covers	أغلفة متحركة
+An album's large cover moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	يتحرك غلاف الألبوم الكبير إذا كان ملفه متحركًا (GIF أو WebP). تبقى القوائم والأغلفة الصغيرة ثابتة دائمًا.
+Server type	نوع الخادم
+Find out when connecting	التعرف عليه عند الاتصال
+Navidrome or another Subsonic server	Navidrome أو خادم Subsonic آخر
+The Activity service works with Navidrome and other Subsonic servers only.	لا تعمل خدمة النشاط إلا مع Navidrome وخوادم Subsonic الأخرى.
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	لا يعمل خادم Jellyfin لديك مع خدمة النشاط: فهي تحتاج إلى Navidrome أو خادم Subsonic آخر.
+Tells your own server what you are playing now. Switch it off and nothing is sent.	يخبر خادمك بما تشغّله الآن. عند إيقافه لا يُرسل شيء.
+A speaker cannot play songs from a Jellyfin server yet.	لا يستطيع مكبر الصوت تشغيل أغاني خادم Jellyfin بعد.
+Bars	أعمدة
+Wave	موجة
+Circle	دائرة
+Mirror	مرآة
+Ripples	تموّجات
+Spectrogram	مخطط طيفي
+Dots	نقاط
+Terrain	تضاريس
+Particles	جسيمات
+Horizon	أفق
+Pool	بركة
+Layers	طبقات
+Vortex	دوامة
+Show the visualizer	إظهار المرئيات
+Show the lyrics	إظهار الكلمات
+Full screen visualizer	المرئيات بملء الشاشة
+Vizamba was updated to version {}.	حُدّث Vizamba إلى الإصدار {}.
+Open Settings	فتح الإعدادات
+Scroll up a page	التمرير صفحة إلى الأعلى
+Scroll down a page	التمرير صفحة إلى الأسفل
+Go to the top	الانتقال إلى الأعلى
+Go to the bottom	الانتقال إلى الأسفل
+Quit Vizamba	إنهاء Vizamba
+Forward	التقدّم
+Pages	الصفحات
+move around outside Edit Mode	التنقل خارج وضع التعديل
+CONNECTING…	جارٍ الاتصال…
+Using {} as {}	يُستخدم {} باسم {}
+Motion	الحركة
+Colour	اللون
+Select widget to the left	تحديد الودجة على اليسار
+Select widget to the right	تحديد الودجة على اليمين
+Select widget above	تحديد الودجة في الأعلى
+Select widget below	تحديد الودجة في الأسفل
+Move widget left	نقل الودجة إلى اليسار
+Move widget right	نقل الودجة إلى اليمين
+Move widget up	نقل الودجة إلى الأعلى
+Move widget down	نقل الودجة إلى الأسفل
+Eat bar row (panel)	ابتلاع صف الشريط (لوحة)
+Eat left (bar) / eat bar row (panel)	ابتلاع اليسار (الشريط) / ابتلاع صف الشريط (لوحة)
+Eat right (bar) / eat bar row (panel)	ابتلاع اليمين (الشريط) / ابتلاع صف الشريط (لوحة)
+Pull the left edge in (bar) / stop eating	سحب الحافة اليسرى إلى الداخل (الشريط) / إيقاف الابتلاع
+Pull the right edge in (bar) / stop eating	سحب الحافة اليمنى إلى الداخل (الشريط) / إيقاف الابتلاع
+Stop eating the bar row	إيقاف ابتلاع صف الشريط
+Cancel drag / close popup / leave	إلغاء السحب / إغلاق النافذة المنبثقة / خروج
+Apply layout and leave Edit Mode	تطبيق التخطيط ومغادرة وضع التعديل
+Delete selected widget	حذف الودجة المحددة
+Enter / leave Edit Mode	دخول وضع التعديل / مغادرته
+Undo the last layout change	التراجع عن آخر تغيير في التخطيط
+Redo it	إعادته
+Play / pause (hold: 2x speed)	تشغيل / إيقاف مؤقت (اضغط مطولًا: سرعة 2x)
+Rewind 5 s	ترجيع 5 ث
+Forward 5 s	تقديم 5 ث
+Next song	الأغنية التالية
+Previous song	الأغنية السابقة
+Volume up	رفع الصوت
+Volume down	خفض الصوت
+Show / hide lyrics	إظهار / إخفاء الكلمات
+Zoom in	تكبير
+Zoom out	تصغير
+Zoom: back to 100%	التكبير: العودة إلى 100%
+Select	التحديد
+pick a widget	اختيار ودجة
+Move	النقل
+move the selected widget	نقل الودجة المحددة
+Eat	الابتلاع
+eat the widget next to it, in the direction you press	ابتلاع الودجة المجاورة في الاتجاه الذي تضغطه
+Eat itself	الانكماش
+the widget retreats the way you press (→ pulls its left edge in)	تنسحب الودجة في الاتجاه الذي تضغطه (→ يسحب حافتها اليسرى إلى الداخل)
+outside Edit Mode: Space taps play/pause, holds 2x	خارج وضع التعديل: مفتاح المسافة للتشغيل/الإيقاف المؤقت، ومع الضغط المطوّل 2x
+View	العرض
+everything on screen, bigger or smaller	كل ما على الشاشة، أكبر أو أصغر
+Other	أخرى
+finish, delete, undo and redo, enter Edit Mode	إنهاء، حذف، تراجع وإعادة، دخول وضع التعديل
+{} is already used by “{}”, so “{}” did not get it.	{} مستخدم بالفعل في «{}»، لذلك لم يحصل عليه «{}».
+{} is already used by “{}”.	{} مستخدم بالفعل في «{}».
+The activity service cannot be reached.	تعذّر الوصول إلى خدمة النشاط.
+No matches	لا نتائج مطابقة
+Browse albums	تصفح الألبومات
+Browse songs	تصفح الأغاني
+No most played albums yet	لا ألبومات أكثر تشغيلًا بعد
+Make one to keep songs together.	أنشئ واحدة لتجمع الأغاني معًا.
+Nothing added yet	لم يُضف شيء بعد
+No artists yet	لا فنانين بعد
+Nothing ranked yet	لا ترتيب بعد
+Add them back to fill your Home page.	أعد إضافتها لملء صفحتك الرئيسية.
+No favourites yet	لا مفضلة بعد
+Add songs from any song’s menu.	أضف أغاني من قائمة أي أغنية.
+Nothing here yet	لا شيء هنا بعد
+CONNECT A SERVER	توصيل خادم
+SHOW EVERYONE	عرض الجميع
+People who follow you show up here.	يظهر هنا من يتابعونك.
+Follow people from the list of who is listening.	تابع أشخاصًا من قائمة المستمعين الآن.
+They show up here.	يظهرون هنا.
+What you play most shows up here.	يظهر هنا أكثر ما تشغّله.
+Your library shows here once you connect.	تظهر مكتبتك هنا عندما تتصل.
+A song shows up here once you have listened to half of it.	تظهر الأغنية هنا بعد أن تستمع إلى نصفها.
+The queue is empty	قائمة الانتظار فارغة
+Play a song, or add one with Add to queue.	شغّل أغنية، أو أضف واحدة عبر «إضافة إلى قائمة الانتظار».
+SET ITS ADDRESS	تعيين عنوانها
+Updates and invitations show up here.	تظهر هنا التحديثات والدعوات.
+Nothing kept offline yet	لا شيء محفوظ دون اتصال بعد
+The download icon on an album keeps it.	أيقونة التنزيل في الألبوم تحفظه.
+Choose another filter, or show them all.	اختر مرشّحًا آخر، أو اعرضها كلها.
+artist	الفنان
+album	الألبوم
+song	الأغنية
+Stop avoiding this {}	إيقاف تجنّب: {}
+Avoid this {}: it is never suggested	تجنّب ({}): لا اقتراح له أبدًا
+Version {} is available. This copy cannot update itself.	الإصدار {} متاح. لا تستطيع هذه النسخة تحديث نفسها.
+RELEASES PAGE	صفحة الإصدارات
+under {}	تحت {}
+Library: {}	المكتبة: {}
+{} at a time	{} في المرة الواحدة
+A random album	ألبوم عشوائي
+Keep these songs offline	الاحتفاظ بهذه الأغاني دون اتصال
+{} min	{} د
+by {}	بواسطة {}
+Songs you add are replaced. KEEP saves a copy.	تُستبدل الأغاني التي تضيفها. «احتفاظ» يحفظ نسخة.
+Disc {}	القرص {}
+All genres	كل الأنواع
+From {}	من {}
+Try again	إعادة المحاولة
+{} times	المرات: {}
+{} of 5	{} من 5
+Go to {}	الانتقال إلى {}
+Avoid {}	تجنّب {}
+“{}” is already kept.	«{}» محفوظة بالفعل.
+Making today's playlist…	جارٍ إعداد قائمة اليوم…
+There is nothing to make today's playlist from yet.	لا يوجد بعد ما تُعدّ منه قائمة اليوم.
+NO THANKS	لا، شكرًا
+Stop sharing your listening for mixes?	هل تريد إيقاف مشاركة ما تستمع إليه من أجل المزيج؟
+SWITCH OFF	إيقاف
+Today's playlist is deleted, and the Activity service forgets what you shared.	تُحذف قائمة اليوم، وتنسى خدمة النشاط ما شاركته.
+{} back in the queue.	عاد إلى قائمة الانتظار: {}.
+Connected: {}	متصل: {}
+No music files were found in {}.	لم يُعثر على ملفات موسيقى في {}.
+Playing “{}”.	يجري تشغيل «{}».
+Rated “{}” {} of 5.	تقييم «{}»: {} من 5.
+The equalizer is set to “{}”.	ضُبط المعادل على «{}».
+Notifications cleared.	مُسحت الإشعارات.
+{} songs in it are avoided. Play them too, or leave them out?	أغانٍ فيها تتجنّبها: {}. هل تُشغَّل أيضًا أم تُترك؟
+1 song of “{}” is in the queue. Remove it from the queue?	أغنية واحدة من «{}» في قائمة الانتظار. هل تريد إزالتها منها؟
+{} songs of “{}” are in the queue. Remove them from the queue?	في قائمة الانتظار {} من أغاني «{}». هل تريد إزالتها منها؟
+Your login, kept files, playlists, avoided list, own themes, equalizer profiles, Activity address, music folder and window layout stay.	تبقى بيانات دخولك والملفات المحفوظة وقوائم التشغيل وقائمة المتجنَّب وسماتك وملفات المعادل وعنوان خدمة النشاط ومجلد الموسيقى وتخطيط النافذة.
+Restarting stops the music.	إعادة التشغيل توقف الموسيقى.
+Forgot “{}”.	نُسي «{}».
+FORGET	نسيان
+Forget this output	نسيان هذا المخرج
+Takes it out of the list, with its own settings.	يزيله من القائمة مع إعداداته الخاصة.
+This session is logged in through the VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS environment variables. Connect or Disconnect here makes the app ignore them from now on.	سُجّل الدخول في هذه الجلسة عبر متغيرات البيئة VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS. الاتصال أو قطعه من هنا يجعل التطبيق يتجاهلها من الآن فصاعدًا.
+1 result left out because you avoid it. You can also check the avoided list:	أُخفيت نتيجة واحدة لأنك تتجنّبها. يمكنك أيضًا مراجعة قائمة المتجنَّب:
+{} results left out because you avoid them. You can also check the avoided list:	نتائج أُخفيت لأنك تتجنّبها: {}. يمكنك أيضًا مراجعة قائمة المتجنَّب:
+Zoom {}%	التكبير {}%
+The last theme cannot be deleted.	لا يمكن حذف السمة الأخيرة.
+1 month	شهر واحد
+Tight	ضيق
+Loose	واسع
+Flat	مسطّح
+Bass boost	تعزيز الجهير
+Treble boost	تعزيز الحدّة
+Vocal	غناء
+Rock	روك
+Electronic	إلكترونية
+Acoustic	أكوستيك
+Loudness	علوّ الصوت
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks. Settings > Online can change this.	يرسل مفضلاتك وعدد مرات التشغيل إلى خدمة النشاط. لا يرى الآخرون إلا الأغاني التي يختارها مزيج. يمكن تغيير ذلك من الإعدادات > عبر الإنترنت.
+Clear the queue	مسح قائمة الانتظار
+Shortcut {} removed from “{}”.	أُزيل الاختصار {} من «{}».
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	لا يراك الآخرون: أُوقف هذا في خدمة النشاط لديك من جهاز آخر. أوقفه هنا ثم شغّله لتشارك مجددًا.
+Until the light	حتى يطلع الضوء
+Avoided: you avoid {}	متجنَّبة: أنت تتجنّب {}
+FOCUS MODE > {}	وضع التركيز > {}
+Keys: {} select, Shift + key moves. More under Info and Shortcuts in the bar above.	المفاتيح: {} للتحديد، وShift + مفتاح للنقل. المزيد في «معلومات» و«الاختصارات» في الشريط أعلاه.
+Sends the artist's name (and its MusicBrainz id, if the server has one) to {}	يرسل اسم الفنان (ومعرّف MusicBrainz الخاص به إن كان لدى الخادم) إلى {}
+Stop avoiding {}	إيقاف تجنّب {}
+Nothing is playing. Type a song, album or artist to play one.	لا شيء قيد التشغيل. اكتب اسم أغنية أو ألبوم أو فنان لتشغيله.
+The prohibit icon on an artist or an album page, and Avoid in a song's menu, add to this list.	أيقونة المنع في صفحة فنان أو ألبوم، و«تجنّب» في قائمة أغنية، تضيفان إلى هذه القائمة.
+Suggested to you	مقترحة لك
+Parties need the activity service	تتطلب الحفلات خدمة النشاط
+Open “{}”	فتح «{}»
+Listening	يستمعون الآن
+Vizamba {} is ready. Restarting stops the music.	Vizamba {} جاهز. إعادة التشغيل توقف الموسيقى.
+QUIT	إنهاء
+Vizamba cannot open its database, so it cannot start. Details are in the log file: {}	لا يستطيع Vizamba فتح قاعدة بياناته، لذلك لا يمكنه البدء. التفاصيل في ملف السجل: {}
+arrows	الأسهم
+{} (installed)	{} (مثبّت)
+working	يعمل
+System media controls and media keys: {}	عناصر التحكم بالوسائط في النظام ومفاتيح الوسائط: {}
+KRunner (KDE's search, Alt+Space): {}	KRunner (بحث KDE، Alt+المسافة): {}
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Esc	Esc
+Space	المسافة
+Page Up	Page Up
+Page Down	Page Down
+Home (key)	Home
+End	End
+Enter (key)	Enter
+Delete (key)	Delete
+Give the profile a name.	أعطِ الملف اسمًا.
+That name belongs to a built-in profile. Choose another name.	هذا الاسم لملف مدمج. اختر اسمًا آخر.
+{} and {}	{} و{}
+Settings were unreadable ({}); the old file was kept as {}	تعذّرت قراءة الإعدادات ({})؛ احتُفظ بالملف القديم باسم {}
+Settings were unreadable ({}); {} is left as it is and nothing is saved until Vizamba starts again	تعذّرت قراءة الإعدادات ({})؛ يبقى {} كما هو ولا يُحفظ شيء حتى يبدأ Vizamba من جديد
+Shuffle on or off	تشغيل الخلط أو إيقافه
+Set the volume	ضبط مستوى الصوت
+Search Vizamba: type a song, an album or an artist	ابحث في Vizamba: اكتب أغنية أو ألبومًا أو فنانًا
+Search Vizamba for “{}”	ابحث عن «{}» في Vizamba
+Search Vizamba for :q:	البحث عن :q: في Vizamba
+Control Vizamba and play songs, albums and artists from your library	التحكم في Vizamba وتشغيل الأغاني والألبومات والفنانين من مكتبتك
+KRunner is for KDE on Linux	KRunner مخصص لـ KDE على Linux
+Open in Vizamba	فتح في Vizamba
+Music player for your OpenSubsonic server	مشغّل موسيقى لخادم OpenSubsonic الخاص بك
+there is no home folder	لا يوجد مجلد منزل
+could not write to {}: {}	تعذّرت الكتابة في {}: {}
+not available on this system	غير متاح على هذا النظام
+could not create the helper window	تعذّر إنشاء النافذة المساعدة
+Windows refused the media session ({})	رفض Windows جلسة الوسائط ({})
+could not enable the buttons ({})	تعذّر تفعيل الأزرار ({})
+no answer from the media thread	لا رد من خيط الوسائط
+paused	متوقف مؤقتًا
+playing	قيد التشغيل
+{} · {} / {} s · queue {} · downloading {} · waiting {} · output {}	{} · {} / {} ث · قائمة الانتظار {} · قيد التنزيل {} · في الانتظار {} · المخرج {}

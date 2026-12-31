@@ -1,0 +1,26 @@
+[package]
+name = "vizamba-cast"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Casting from the computer to speakers and screens on the local network: UPnP/DLNA MediaRenderers (SSDP, SOAP) and
+# Google Cast (mDNS, CASTV2 over TLS). Kept out of `vizamba-core` because that is built into the Android library.
+[dependencies]
+getrandom = "0.3"
+log = "0.4.35"
+# DNS-SD browsing for `_googlecast._tcp` (Apache-2.0 OR MIT).
+mdns-sd = "0.23"
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls"] }
+# Reading device descriptions and SOAP answers (MIT OR Apache-2.0).
+roxmltree = "0.20"
+serde_json = "1.0.154"
+rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
+tokio = { version = "1.54.1", features = ["net", "io-util", "sync", "time", "rt", "macros", "fs"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws_lc_rs", "tls12"] }
+url = "2.5.8"
+
+[dev-dependencies]
+rcgen = { version = "0.14", default-features = false, features = ["crypto", "aws_lc_rs"] }
+tokio = { version = "1.54.1", features = ["net", "io-util", "sync", "time", "rt", "rt-multi-thread", "macros"] }

@@ -1,0 +1,193 @@
+name: release
+# Releases are made by hand: Actions > release > Run workflow, on master. A push builds and publishes nothing
+# (checks.yml tests it). Put the triggers back only when publishing is meant to follow every push again.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  RELEASES_REPO: soleKepler/vizamba
+jobs:
+  version:
+    # Never from another branch: every other job waits for this one.
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-22.04
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      skip: ${{ steps.v.outputs.skip }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          # The version is worked out from the commit messages since the last change of the
+          # version in Cargo.toml (scripts/next-version.sh), so the whole history is needed.
+          fetch-depth: 0
+      - id: v
+        env:
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          subject="$(git log -1 --format=%s HEAD)"
+          case "$subject" in
+            *"[skip release]"*) echo "skip=true" >> "$GITHUB_OUTPUT"; echo "version=none" >> "$GITHUB_OUTPUT"; exit 0;;
+          esac
+          version="$(./scripts/next-version.sh "$RUN_NUMBER")"
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          echo "version=${version}" >> "$GITHUB_OUTPUT"
+
+  licences:
+    needs: version
+    if: needs.version.outputs.skip != 'true'
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Licence check
+        run: |
+          curl -fsSL -o deny.tar.gz https://github.com/EmbarkStudios/cargo-deny/releases/download/0.20.2/cargo-deny-0.20.2-x86_64-unknown-linux-musl.tar.gz
+          echo "9f12ed4c49936e09b48bf862b595cde2fe64fcbd9d74dfacac6131ca824c8d5f  deny.tar.gz" | sha256sum -c -
+          tar -xzf deny.tar.gz
+          ./cargo-deny-0.20.2-x86_64-unknown-linux-musl/cargo-deny check licenses advisories sources bans
+
+  # Nothing is published unless the computer's tests pass. (The phone's Rust bridge is not among them: changes to it alone
+  # do not start this workflow.)
+  tests:
+    needs: version
+    if: needs.version.outputs.skip != 'true'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - run: sudo apt-get update && sudo apt-get install -y pkg-config libasound2-dev libxkbcommon-dev libwayland-dev libdbus-1-dev
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+        with: { toolchain: '1.100.1' }
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+      - name: Tests
+        # The checkout holds one commit, too little for the build script to work the version out itself.
+        env:
+          VIZAMBA_VERSION: ${{ needs.version.outputs.version }}
+          CARGO_PROFILE_DEV_DEBUG: '0'
+        run: cargo test --locked --workspace --exclude vizamba-android
+
+  linux:
+    needs: version
+    if: needs.version.outputs.skip != 'true'
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - run: sudo apt-get update && sudo apt-get install -y pkg-config libasound2-dev libxkbcommon-dev libwayland-dev libdbus-1-dev libfuse2
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+        with: { toolchain: '1.100.1' }
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+      - name: Stamp the changelog
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: sed -i "0,/^## Next release/s//## $VERSION · $(LC_ALL=C date -u '+%-d %B %Y')/" CHANGELOG.md crates/vizamba-app/src/changelog/*.md
+      - name: Build
+        env:
+          VIZAMBA_VERSION: ${{ needs.version.outputs.version }}
+          RUSTFLAGS: --remap-path-prefix=/home/runner=home --remap-path-prefix=${{ github.workspace }}=src
+        run: cargo build --release --locked -p vizamba-app
+      - name: AppImage
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+          APPIMAGE_EXTRACT_AND_RUN: "1"
+        run: |
+          curl -fsSL -o appimagetool https://github.com/AppImage/appimagetool/releases/download/1.9.1/appimagetool-x86_64.AppImage
+          curl -fsSL -o runtime https://github.com/AppImage/type2-runtime/releases/download/20251108/runtime-x86_64
+          echo "ed4ce84f0d9caff66f50bcca6ff6f35aae54ce8135408b3fa33abfc3cb384eb0  appimagetool" | sha256sum -c -
+          echo "2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d  runtime" | sha256sum -c -
+          chmod +x appimagetool
+          sudo mv appimagetool /usr/local/bin/appimagetool
+          ./packaging/linux/build-appimage.sh "$VERSION" target/release/vizamba-app dist "$PWD/runtime"
+      - name: Installable package
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: ./packaging/linux/build-tarball.sh "$VERSION" target/release/vizamba-app dist
+      # The files go to the publish job through the cache, not as artifacts: the storage for artifacts is small and shared, and
+      # a full one stopped releases. The cache has its own allowance. A saved key is never overwritten, so "Re-run all jobs"
+      # publishes the first attempt's files (the same commit).
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with: { path: dist, key: "dist-linux-${{ github.run_id }}", enableCrossOsArchive: true }
+      # A save that fails only warns: fail here, so "Re-run failed jobs" builds again.
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with: { path: dist, key: "dist-linux-${{ github.run_id }}", enableCrossOsArchive: true, lookup-only: true, fail-on-cache-miss: true }
+
+  windows:
+    needs: version
+    if: needs.version.outputs.skip != 'true'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+        with: { toolchain: '1.100.1' }
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+      - name: Stamp the changelog
+        shell: bash
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: sed -i "0,/^## Next release/s//## $VERSION · $(LC_ALL=C date -u '+%-d %B %Y')/" CHANGELOG.md crates/vizamba-app/src/changelog/*.md
+      - name: Build
+        env:
+          VIZAMBA_VERSION: ${{ needs.version.outputs.version }}
+          RUSTFLAGS: -C target-feature=+crt-static --remap-path-prefix=${{ github.workspace }}=src
+        run: cargo build --release --locked -p vizamba-app
+      - name: Installer
+        shell: pwsh
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          choco install innosetup --version 6.4.3 -y --no-progress
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DAppVersion=$env:VERSION" "/DBinary=$PWD\target\release\vizamba-app.exe" "/DOutDir=$PWD\dist" packaging\windows\vizamba.iss
+      # Nothing is published unless SoundEra updates to this installer. Take this step out when SoundEra's downloads are deleted.
+      - name: Update from SoundEra
+        shell: pwsh
+        run: ./packaging/windows/test-update.ps1 (Get-Item dist\*-Setup.exe).FullName
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with: { path: dist, key: "dist-windows-${{ github.run_id }}", enableCrossOsArchive: true }
+      # A save that fails only warns: fail here, so "Re-run failed jobs" builds again.
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with: { path: dist, key: "dist-windows-${{ github.run_id }}", enableCrossOsArchive: true, lookup-only: true, fail-on-cache-miss: true }
+
+  publish:
+    needs: [version, licences, tests, linux, windows]
+    if: ${{ !cancelled() && needs.version.outputs.skip != 'true' && needs.licences.result == 'success' && needs.tests.result == 'success' && needs.linux.result == 'success' && needs.windows.result == 'success' }}
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: { persist-credentials: false }
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with: { path: dist, key: "dist-linux-${{ github.run_id }}", enableCrossOsArchive: true, fail-on-cache-miss: true }
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with: { path: dist, key: "dist-windows-${{ github.run_id }}", enableCrossOsArchive: true, fail-on-cache-miss: true }
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+        with: { toolchain: '1.100.1' }
+      - name: Install the signing tool
+        run: cargo install rsign2 --locked --version 0.6.7
+      - name: Release notes and update manifest
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          awk '/^## /{n++; next} n==1 && NF' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          [ -s "$RUNNER_TEMP/notes.md" ] || echo "Vizamba $VERSION" > "$RUNNER_TEMP/notes.md"
+          # latest.json is what the program reads to look for an update (from the release's download address, which
+          # GitHub's limit on API calls does not count). It is signed below like every other file.
+          # The signature of each file is listed too: copies of Vizamba older than the fix look for those names.
+          files="$(ls dist | grep -v '\.minisig$' | while read -r f; do echo "$f"; echo "$f.minisig"; done | jq -R . | jq -s .)"
+          jq -n --arg version "$VERSION" --rawfile notes "$RUNNER_TEMP/notes.md" --argjson files "$files" '{version: $version, notes: $notes, files: $files}' > dist/latest.json
+      - name: Sign
+        env:
+          UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          # The key file is readable by this user only, and removed however the step ends.
+          umask 077
+          trap 'rm -f "$RUNNER_TEMP/key"' EXIT
+          printf '%s\n' "$UPDATE_SIGNING_KEY" > "$RUNNER_TEMP/key"
+          for f in dist/*; do rsign sign -W -s "$RUNNER_TEMP/key" -x "$f.minisig" -t "version:$VERSION file:$(basename "$f")" "$f"; done
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          gh release create "v$VERSION" dist/* --repo "$RELEASES_REPO" --title "Vizamba $VERSION" --notes-file "$RUNNER_TEMP/notes.md"

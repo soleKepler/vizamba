@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A home server may be plain http (the first page warns about it). The certificate library ships a config of its own
+     that forbids it for the whole app, and a config wins over android:usesCleartextTraffic, so ours replaces it. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

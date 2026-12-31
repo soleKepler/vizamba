@@ -1,0 +1,1853 @@
+Home	主页
+Artists	艺术家
+Albums	专辑
+Songs	歌曲
+Playlists	播放列表
+Genres	流派
+Settings	设置
+Server	服务器
+Playback	播放
+Appearance	外观
+Library	音乐库
+Online	在线
+Kept offline	已离线保存
+Avoided	已回避
+Window	窗口
+Shortcuts	快捷键
+Updates	更新
+About	关于
+Queue	播放队列
+History	历史记录
+Lyrics	歌词
+Previous	上一首
+Next	下一首
+Play	播放
+Pause	暂停
+Shuffle: on	随机播放：开
+Shuffle: off	随机播放：关
+Shuffle the queue and play it again	打乱队列并重新播放
+Repeat: off. Click to repeat all	循环：关。点击以全部循环
+Repeat: all. Click to repeat one song	循环：全部。点击以单曲循环
+Repeat: one song. Click to turn repeat off	循环：单曲。点击以关闭循环
+Full screen lyrics	全屏歌词
+Leave full screen	退出全屏
+Lyrics in a small window	小窗歌词
+Close the small lyrics window	关闭歌词小窗
+Minimize	最小化
+Maximize	最大化
+Restore	还原
+Quit	退出
+Close to the tray	关闭到托盘
+Keep above other windows	置于其他窗口之上
+Stop keeping above other windows	取消置于其他窗口之上
+Not possible on Wayland	Wayland 下无法使用
+Connect to your music server to get started.	连接到你的音乐服务器即可开始。
+Server address, e.g. https://music.example.com	服务器地址，例如 https://music.example.com
+User name	用户名
+Password	密码
+CONNECT	连接
+RECONNECT	重新连接
+DISCONNECT	断开连接
+SYNC LIBRARY	同步音乐库
+Make it yours	按你的喜好设置
+You can change all of this later in Settings.	以上所有选项之后都可以在“设置”中更改。
+Language	语言
+Zoom	缩放
+Accent from the cover	取自封面的强调色
+Background motion	背景动效
+Accent on the logo	标志使用强调色
+Own title bar	自带标题栏
+Sync automatically	自动同步
+Grow with the window	随窗口放大
+Lyrics from LRCLIB	来自 LRCLIB 的歌词
+Close button hides to the tray	关闭按钮最小化到托盘
+Only when I press it	仅在我点击时
+At every start	每次启动时
+Every hour	每小时
+Every 2 hours	每 2 小时
+Every 6 hours	每 6 小时
+Every 12 hours	每 12 小时
+Every day	每天
+ (the window is too small for more)	 （窗口太小，无法显示更多）
+ Wikipedia is switched off in Settings > Online.	 Wikipedia 已在“设置 > 在线”中关闭。
++ NEW WIDGET	+ 新建小组件
+1 play	播放了 1 次
+1 song in it is avoided. Play it too, or leave it out?	其中有 1 首歌曲已被回避。要一并播放，还是跳过它？
+1 time	1 次
+A big window or an ultra-wide screen draws everything larger, so it stays easy to read.	在大窗口或超宽屏幕上，所有内容都会放大显示，始终清晰易读。
+A music player for your OpenSubsonic server (Navidrome and others).	适用于 OpenSubsonic 服务器（Navidrome 等）的音乐播放器。
+A new version is looked for at start. With this on it is downloaded and checked for you, and you choose when to restart.	启动时会检查新版本。开启后会自动为你下载并校验，由你决定何时重启。
+A note under the results says so and links here.	结果下方的提示会说明这一点，并链接到这里。
+A random genre	随机流派
+APPLY	应用
+ARRANGE HOME	整理主页
+Add another shortcut	添加另一个快捷键
+Add back	重新添加
+Add to favourites	添加到收藏
+Add to playlist	添加到播放列表
+Add to queue	添加到队列
+Add to the queue	添加到队列
+Added Vizamba to your application menu. You can turn this off under Settings > Window.	已将 Vizamba 添加到你的应用程序菜单。你可以在“设置 > 窗口”中关闭此功能。
+Added a picture for the artist.	已为该艺术家添加图片。
+Added to your favourites.	已添加到收藏。
+Adding to a playlist needs a server.	添加到播放列表需要连接服务器。
+Adds Vizamba and its icon to ~/.local/share/applications and ~/.local/share/icons, pointing at this AppImage, so the menu and taskbar show the icon. Turning it off removes them. Turn it off before deleting the AppImage.	将 Vizamba 及其图标添加到 ~/.local/share/applications 和 ~/.local/share/icons，并指向此 AppImage，使菜单和任务栏显示图标。关闭后会将它们移除。删除 AppImage 之前请先关闭此项。
+Album	专辑
+Albums you keep offline stay playable without the server. Letting one go leaves its files until the cache needs the room.	离线保存的专辑无需服务器也能播放。不再保存某张专辑时，其文件会保留到缓存需要空间为止。
+All shortcuts are back to their defaults.	所有快捷键已恢复为默认值。
+All songs	所有歌曲
+Already in it	已在其中
+Also send it to the server	同时发送到服务器
+Application menu entry	应用程序菜单项
+Artist	艺术家
+Artist pictures from TheAudioDB	来自 TheAudioDB 的艺术家图片
+Artists show up here once the library is synced.	音乐库同步后，艺术家会显示在这里。
+Ask each time, play them anyway, or leave them out.	每次询问、照常播放，或跳过它们。
+Ask each time, take its songs out of the queue, or keep them there.	每次询问、将其歌曲移出队列，或保留在队列中。
+Asks your own server for an artist's biography when you open the artist (the server may ask Last.fm itself).	打开艺术家页面时，向你自己的服务器请求该艺术家的简介（服务器可能会自行向 Last.fm 查询）。
+Automatic, as songs play, when your server has no lyrics or only lyrics without times (also for files on this computer): sends the title, artist, album and length to LRCLIB. Lyrics that are found are kept on this computer, never sent to your server.	歌曲播放时自动进行：当你的服务器没有歌词，或只有不带时间的歌词时（这台电脑上的文件同样适用），会把标题、艺术家、专辑和时长发送给 LRCLIB。找到的歌词保存在这台电脑上，绝不会发送到你的服务器。
+Available offline (click to remove)	已离线可用（点击移除）
+Avoid this album	回避此专辑
+Avoid this artist	回避此艺术家
+Avoid this song	回避此歌曲
+Avoiding something that is in the queue	回避队列中的内容
+Back	返回
+Back to the current line	回到当前行
+Back to the default look	恢复默认外观
+Back to the playing song	回到正在播放的歌曲
+Back to the queue	返回队列
+Bar to the bottom	将播放栏移到底部
+Bar to the top	将播放栏移到顶部
+Biographies are switched off.	简介已关闭。
+Biographies are switched off. Turn a source on in Settings > Online.	简介已关闭。请在“设置 > 在线”中开启一个来源。
+Biography from Wikipedia	来自 Wikipedia 的简介
+Biography from your server	来自你的服务器的简介
+Bit depth	位深度
+Bit rate	比特率
+Bold	粗体
+Boost on (+3.5 dB). Click to mute, hold to turn the boost off	增益已开启（+3.5 dB）。点击静音，长按关闭增益
+CANCEL	取消
+CHECK AGAIN	重新检查
+CHECK FOR UPDATES	检查更新
+CHOOSE FILE…	选择文件…
+CLEAR CACHE	清除缓存
+CLEAR LYRICS	清除歌词
+CREATE	创建
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	注意：此地址是 http，而不是 https。包括登录令牌在内的所有内容在传输途中都可能被读取。除非服务器在你自己的网络中，否则请使用 https。
+Change how the sound is drawn	更改声音的显示方式
+Change them, or add more, in Settings > Shortcuts.	可在“设置 > 快捷键”中更改，或添加更多。
+Changelog	更新日志
+Channels	声道
+Choose a picture	选择图片
+Choose a playlist picture	选择播放列表图片
+Clear search	清除搜索
+Clear the rating	清除评分
+Click a shortcut to change it, + adds another. A key that already means something is refused, and you can go to it.	点击快捷键即可更改，+ 可添加另一个。已被占用的按键会被拒绝，你可以跳转到它。
+Click, then press the new keys (Esc cancels)	点击，然后按下新的按键（Esc 取消）
+Close	关闭
+Close search	关闭搜索
+Codec	编码
+Coming later.	敬请期待。
+Connect to a server first	请先连接服务器
+Connecting…	正在连接…
+Could not add the song.	无法添加这首歌曲。
+Could not bring the playlist back.	无法恢复该播放列表。
+Could not create the playlist.	无法创建播放列表。
+Could not delete the playlist.	无法删除播放列表。
+Could not follow the singing in this song.	无法跟踪这首歌曲的演唱。
+Could not listen to this song.	无法分析这首歌曲。
+Could not reach LRCLIB	无法连接 LRCLIB
+Could not remove the duplicates.	无法移除重复项。
+Could not remove the song.	无法移除这首歌曲。
+DELETE	删除
+DISMISS	关闭
+DONE	完成
+Defaults	默认值
+Delete	删除
+Delete playlist	删除播放列表
+Delete this profile	删除此配置
+Delete this widget	删除此小组件
+Disconnected.	已断开连接。
+Download updates automatically	自动下载更新
+Downloading for offline…	正在下载以供离线使用…
+Drag	拖动
+Drag a widget to move it, drag an edge to resize it. Esc or Enter when you are done.	拖动小组件可移动它，拖动边缘可调整大小。完成后按 Esc 或 Enter。
+Drag to move. The lock keeps a place. X removes a widget.	拖动以移动。锁定会固定位置。X 可移除小组件。
+Drop a side widget on the top or bottom of another to stack them. Drag the line between them to resize.	把侧边小组件拖放到另一个的顶部或底部即可堆叠。拖动它们之间的线可调整大小。
+EAT DOWN	向下吞并
+EAT UP	向上吞并
+EATING DOWN	正在向下吞并
+EATING UP	正在向上吞并
+EDIT	编辑
+EDIT LAYOUT	编辑布局
+EDIT MODE	编辑模式
+Eat down	向下吞并
+Eat left	向左吞并
+Eat right	向右吞并
+Eat up	向上吞并
+Edit Mode	编辑模式
+Edit mode shortcuts	编辑模式快捷键
+Edit the biography	编辑简介
+Edited by you	已由你编辑
+Equalizer	均衡器
+Equalizer off	均衡器已关闭
+Equalizer on	均衡器已开启
+Esc or DONE leaves focus mode.	按 Esc 或“完成”退出专注模式。
+Every widget is already on screen.	所有小组件都已显示在屏幕上。
+Every widget is hidden.	所有小组件都已隐藏。
+Everything in it is avoided, so nothing was played.	其中的内容全部被回避，因此没有播放任何内容。
+Favourites	收藏
+File size	文件大小
+Fill in the address, user name and password.	请填写地址、用户名和密码。
+Focus in	进入专注
+Focus mode	专注模式
+Focus out	退出专注
+Following the singing in this song.	正在跟踪这首歌曲的演唱。
+Format	格式
+Found a version of these lyrics with times (from LRCLIB).	找到了这份歌词的带时间版本（来自 LRCLIB）。
+GET A PICTURE	获取图片
+GET THE BIOGRAPHY	获取简介
+Genre	流派
+Get one from Wikipedia: Settings > Online	从 Wikipedia 获取：设置 > 在线
+Getting ready to listen to this song…	正在准备分析这首歌曲…
+Give the playlist a name.	请为播放列表命名。
+Go to the album	转到专辑
+Go to the artist	转到艺术家
+Hide avoided things in search	在搜索中隐藏已回避的内容
+History: the songs played last	历史记录：最近播放的歌曲
+How the lyrics look	歌词的显示样式
+INFO	信息
+In playlists	所在播放列表
+Info	信息
+It is kept offline with its album: let the album go to change that.	它随所属专辑一同离线保存：如需更改，请先取消保存该专辑。
+Jumping to a line plays	跳转到某一行即播放
+KEEP	保留
+Keep them	全部保留
+Karaoke	卡拉 OK
+Keep offline	离线保存
+Keeping a song offline needs a server.	离线保存歌曲需要连接服务器。
+Keeps a widget in its place; the others move around it.	让小组件固定在原位；其他小组件会绕开它。
+Kept offline with its album	随专辑一同离线保存
+Kept offline. Click to let it go	已离线保存。点击取消保存
+LATER	稍后
+Leave them out	跳过它们
+LEAVE THEM OUT	跳过它们
+Length	时长
+Line height	行高
+Line spacing	行距
+Listening to this song…	正在分析这首歌曲…
+Listens to the song to time each word.	分析歌曲，为每个字词标注时间。
+Loading lyrics…	正在加载歌词…
+Loading the library…	正在加载音乐库…
+Local file	本地文件
+Lock	锁定
+Looking for a newer version…	正在查找新版本…
+Looking for lyrics…	正在查找歌词…
+Looking…	正在查找…
+Lyric options are back as they were.	歌词选项已恢复原样。
+Lyric options are back to the default.	歌词选项已恢复为默认值。
+Lyrics kept from LRCLIB	已保存的 LRCLIB 歌词
+Lyrics need the server	歌词需要连接服务器
+Makes everything bigger or smaller. Ctrl and plus or minus do the same from anywhere, Ctrl and 0 goes back to 100%.	放大或缩小所有内容。在任何地方按 Ctrl 加加号或减号效果相同，按 Ctrl 加 0 恢复为 100%。
+Mono	单声道
+Move a widget up or down; the others make room.	上下移动小组件；其他小组件会让出位置。
+Move here	移到这里
+Move here, after	移到这里，位于其后
+Move here, before	移到这里，位于其前
+MusicBrainz, Wikidata and Wikipedia	MusicBrainz、Wikidata 和 Wikipedia
+Muted. Click to unmute	已静音。点击取消静音
+NEW PLAYLIST	新建播放列表
+NEW PLAYLIST WITH THIS SONG	用这首歌新建播放列表
+New playlist	新建播放列表
+New widget	新建小组件
+Newest version	最新版本
+No file chosen	未选择文件
+No lyrics for this song	这首歌没有歌词
+No lyrics for this song. Settings > Online can look them up.	这首歌没有歌词。可在“设置 > 在线”中查找。
+No playlists yet.	还没有播放列表。
+None	无
+Not connected to a server.	未连接到服务器。
+Nothing further in the queue can be played now.	队列中后面的内容目前都无法播放。
+Nothing is playing	没有正在播放的内容
+Nothing is playing.	没有正在播放的内容。
+Nothing is sent unless its switch is on. Whatever is asked, the service sees your IP address.	除非打开对应开关，否则不会发送任何内容。无论查询什么，对方服务都能看到你的 IP 地址。
+Nothing of this artist is in the local library yet.	本地音乐库中还没有这位艺术家的任何内容。
+Nothing playing	没有正在播放的内容
+OPEN IN SETTINGS	在设置中打开
+On the list	在列表中
+Only a widget at the left or right edge can eat the bar's row	只有左侧或右侧边缘的小组件才能吞并播放栏所在的行
+Opens the same actions as a menu, and Reset widgets to default.	以菜单形式打开同样的操作，以及“将小组件重置为默认”。
+Play them	播放它们
+PLAY THEM TOO	也播放它们
+Pictures	图片
+Pin position	固定位置
+Pin to the sidebar	固定到侧边栏
+Pinned	已固定
+Pinned: keeps its place	已固定：保持原位
+Play album	播放专辑
+Play all songs	播放所有歌曲
+Play favourites	播放收藏
+Play from here	从这里开始播放
+Play next	下一首播放
+Play now	立即播放
+Play playlist	播放播放列表
+Play these songs	播放这些歌曲
+Played here	在此播放次数
+Playing	正在播放
+Playing an album or playlist with avoided songs	播放含有已回避歌曲的专辑或播放列表时
+Playing the album	正在播放专辑
+Playing the artist	正在播放艺术家
+Playing the playlist	正在播放播放列表
+Playlist	播放列表
+Playlist deleted.	播放列表已删除。
+Playlist name	播放列表名称
+Playlist picture	播放列表图片
+Playlist picture saved on this computer.	播放列表图片已保存在这台电脑上。
+Press a key…	请按下一个键…
+Profile name	配置名称
+REFRESH	刷新
+REMOVE	移除
+REMOVE MY PICTURE	移除我的图片
+Remove them	移除它们
+RESET	重置
+RESET ALL	全部重置
+RESET TO DEFAULT	重置为默认
+RESTART TO UPDATE	重启以更新
+Rating	评分
+Rating a song needs a server.	为歌曲评分需要连接服务器。
+Recently added albums show up here.	最近添加的专辑会显示在这里。
+Remove from favourites	从收藏中移除
+Remove from the queue	从队列中移除
+Remove this shortcut	移除此快捷键
+Remove widget (you can add it back)	移除小组件（可以再添加回来）
+Removed Vizamba from your application menu.	已将 Vizamba 从你的应用程序菜单中移除。
+Removed from your favourites.	已从收藏中移除。
+Removed the lyrics kept from LRCLIB.	已移除保存的 LRCLIB 歌词。
+Removed the lyrics kept from LRCLIB. They are looked up again as songs play while the switch is on.	已移除保存的 LRCLIB 歌词。开关保持开启时，播放歌曲时会再次查找。
+Removed: click + to add back	已移除：点击 + 可添加回来
+Removes a widget. It stays in the list below, to add back.	移除小组件。它仍会留在下方的列表中，可再添加回来。
+Removes them from this computer.	将它们从这台电脑上移除。
+Reset layout to default	将布局重置为默认
+Reset widgets to default	将小组件重置为默认
+Right click	右键点击
+SAVE	保存
+SHORTCUTS	快捷键
+SHOW ALL	显示全部
+SHOW IT	显示它
+SHOW LESS	收起
+SHRINK	收缩
+SYNCING…	正在同步…
+Sample rate	采样率
+Save the equalizer profile	保存均衡器配置
+Save these settings as a profile	将这些设置保存为配置
+Saved your changes to the biography.	已保存你对简介的更改。
+Search	搜索
+Search albums	搜索专辑
+Search artists, albums, songs	搜索艺术家、专辑、歌曲
+Search avoided	搜索已回避的内容
+Search results leave out what is avoided.	搜索结果会排除已回避的内容。
+Search this album	在此专辑中搜索
+Search this playlist	在此播放列表中搜索
+Server, saved on this computer	服务器，已保存在这台电脑上
+Server, streamed	服务器，流式播放
+Settings > Avoided	设置 > 已回避
+Settings > Avoided can answer this for you.	“设置 > 已回避”可以替你回答这个问题。
+Settings > Online	设置 > 在线
+Shrink toward the left	向左收缩
+Shrink toward the right	向右收缩
+Shuffle album	随机播放专辑
+Shuffle all songs	随机播放所有歌曲
+Shuffle favourites	随机播放收藏
+Shuffle playlist	随机播放播放列表
+Shuffle these songs	随机播放这些歌曲
+Sing along now	现在跟着唱
+Size on the server	服务器上的大小
+Song info	歌曲信息
+Songs on this computer	这台电脑上的歌曲
+Songs you play will be ranked here.	你播放的歌曲会在这里排名。
+Vizamba draws its own title bar and window buttons instead of the system's. Takes effect at once.	Vizamba 使用自己的标题栏和窗口按钮，而不是系统的。立即生效。
+Vizamba lyrics	Vizamba 歌词
+Source	来源
+Stack above	堆叠到上方
+Stack below	堆叠到下方
+Star a song in the player bar, or in its menu, to add it here.	在播放栏或歌曲菜单中给歌曲加星标，即可添加到这里。
+Stays here	留在这里
+Stereo	立体声
+Stop avoiding it	不再回避
+Stop avoiding this album	不再回避此专辑
+Stop avoiding this artist	不再回避此艺术家
+Stop avoiding this song	不再回避此歌曲
+Stop eating	停止吞并
+Stop keeping it offline	不再离线保存
+Surprise me	随便来点
+Swap places in the stack	交换堆叠中的位置
+Swap with	交换对象
+Switch Karaoke on to use it.	请先打开卡拉 OK 再使用。
+Syncing…	正在同步…
+TRY AGAIN	重试
+Tell me when search hides something	搜索隐藏了内容时提醒我
+Text size	文字大小
+That album is not in the local library and there is no server.	该专辑不在本地音乐库中，也没有服务器。
+That playlist is not in the local library and there is no server.	该播放列表不在本地音乐库中，也没有服务器。
+The accent colour follows the cover of the song that is playing.	强调色跟随正在播放歌曲的封面。
+The albums you play most will show up here.	你播放最多的专辑会显示在这里。
+The bar cannot grow or shrink this way (it is pinned, or needs room for its controls)	播放栏无法这样放大或缩小（它已被固定，或需要为控件留出空间）
+The bar needs room for its controls	播放栏需要为控件留出空间
+The bar or this widget is pinned in place	播放栏或此小组件已固定在原位
+The biography cannot be empty.	简介不能为空。
+The desktop did not keep the window above the others.	桌面环境没有让窗口保持在其他窗口之上。
+The library has no songs yet.	音乐库中还没有歌曲。
+The library has not loaded yet.	音乐库尚未加载。
+The library is empty	音乐库为空
+The logo's plate and name take the accent colour.	标志的底板和名称使用强调色。
+The password is kept in your system keyring (for example KDE Wallet), not in a file.	密码保存在系统密钥环中（例如 KDE Wallet），而不是文件里。
+The picture is kept here and uploaded to your server.	图片保存在本机，并上传到你的服务器。
+The picture stays on this computer only.	图片仅保存在这台电脑上。
+The server accepted the change but its favourites list does not show it.	服务器接受了更改，但其收藏列表中没有显示。
+The server changed while the library was being fetched.	获取音乐库期间，服务器已更换。
+The server sent no songs, so the library was kept as it was.	服务器没有返回任何歌曲，因此音乐库保持原样。
+The songs on your server have no genre information.	你服务器上的歌曲没有流派信息。
+There are no favourites to play.	没有可播放的收藏。
+There are no favourites to shuffle.	没有可随机播放的收藏。
+There is no biography for this artist yet.	这位艺术家还没有简介。
+There is no room for it. Make the window wider, or delete or narrow another widget first.	没有空间容纳它。请先加宽窗口，或删除、缩窄另一个小组件。
+There is nothing to shuffle.	没有可随机播放的内容。
+This address is not encrypted (http): use https if the server is not on your own network.	此地址未加密（http）：如果服务器不在你自己的网络中，请使用 https。
+This artist isn't in your library yet.	这位艺术家还不在你的音乐库中。
+This playlist is empty.	此播放列表是空的。
+This song has no lyrics.	这首歌没有歌词。
+This song's lyrics already have word times.	这首歌的歌词已有逐字时间。
+This song's lyrics have no times.	这首歌的歌词没有时间。
+Time	时间
+Title	标题
+Turning a switch off stops new lookups. Biographies, pictures and lyrics that are already saved stay on this computer.	关闭开关会停止新的查询。已保存的简介、图片和歌词仍保留在这台电脑上。
+UNDO	撤销
+Unknown	未知
+Unpin	取消固定
+Unpin position	取消固定位置
+Unstack	取消堆叠
+Unstack it first (right-click it), then move it.	请先取消堆叠（右键点击它），再移动。
+Unstack, after	取消堆叠，位于其后
+Unstack, before	取消堆叠，位于其前
+Updates are not available on this system.	此系统不支持更新。
+Visualizer	可视化
+Volume on. Click to mute, hold to boost	音量已开启。点击静音，长按增益
+Waiting for the lyrics…	正在等待歌词…
+Wayland does not let a program keep its own window on top. Use your desktop's own "keep above" (for example the window's right-click menu).	Wayland 不允许程序把自己的窗口置顶。请使用桌面环境自带的“置顶”（例如窗口的右键菜单）。
+What is avoided is never suggested: it is left out of Home, of the shuffles and of Surprise me. You can still open and play it yourself.	已回避的内容绝不会被推荐：它会从主页、随机播放以及“随便来点”中排除。你仍然可以自己打开并播放它。
+When you ask for a biography: sends the artist's name (and its MusicBrainz id) to MusicBrainz, Wikidata and Wikipedia, which gives the article in your language.	当你请求简介时：把艺术家的名称（及其 MusicBrainz ID）发送给 MusicBrainz、Wikidata 和 Wikipedia，由其提供你所用语言的文章。
+When you ask for a biography: sends the artist's name to TheAudioDB for a picture, if the artist has none.	当你请求简介时：如果艺术家没有图片，会把艺术家的名称发送给 TheAudioDB 以获取图片。
+You have the newest version.	你使用的已是最新版本。
+Your picture was removed from this computer (a copy sent to the server stays there)	你的图片已从这台电脑移除（发送到服务器的副本仍保留在服务器上）
+Your server has no biography for this artist.	你的服务器上没有这位艺术家的简介。
+duplicate song	重复歌曲
+its album	它的专辑
+its artist	它的艺术家
+that file is not a picture the program can read	该文件不是程序能够读取的图片
+the installer of the update failed	更新的安装程序运行失败
+the playlist has changed meanwhile; open it again	播放列表在此期间已更改；请重新打开
+the song	这首歌曲
+the update could not be unpacked	无法解压更新
+the update has no file name	更新没有文件名
+the update has no installer in it	更新中没有安装程序
+this copy was not installed by Vizamba's installer or started from its AppImage, so it cannot replace itself: download the new version	此副本不是通过 Vizamba 的安装程序安装的，也不是从其 AppImage 启动的，因此无法自行替换：请下载新版本
+this song	这首歌曲
+updates are not available on this system	此系统不支持更新
+your server	你的服务器
+1 album	1 张专辑
+1 artist	1 位艺术家
+1 duplicate song	1 首重复歌曲
+1 result	1 条结果
+1 song	1 首歌曲
+Add “{}” to a playlist	将“{}”添加到播放列表
+Added the biography. {}	已添加简介。{}
+Added “{}” to the queue.	已将“{}”添加到队列。
+Avoiding “{}”: it will not be suggested.	正在回避“{}”：不会再推荐它。
+Cache cleared: {} freed.	缓存已清除：释放了 {}。
+Cache folder: {}	缓存文件夹：{}
+Choose a picture for “{}”. Without one, the playlist shows a cover made from its songs.	为“{}”选择一张图片。如果不选，播放列表会显示由其歌曲封面拼成的封面。
+Could not change the application menu entry: {}	无法更改应用程序菜单项：{}
+Could not change the favourite: {}	无法更改收藏：{}
+Could not check for updates: {}	无法检查更新：{}
+Could not get the biography: {}.{}	无法获取简介：{}。{}
+Could not keep the album offline: {}	无法将专辑离线保存：{}
+Could not open it: {}	无法打开：{}
+Could not open the album: {}	无法打开专辑：{}
+Could not open the playlist: {}	无法打开播放列表：{}
+Could not save the biography: {}	无法保存简介：{}
+Could not save the picture: {}	无法保存图片：{}
+Could not save the pin: {}	无法保存固定项：{}
+Could not save the rating: {}	无法保存评分：{}
+Could not shuffle: {}	无法随机播放：{}
+Could not update: {}	无法更新：{}
+Could not use that picture: {}	无法使用该图片：{}
+Delete “{}”? The songs stay in your library; the playlist cannot be brought back.	删除“{}”？歌曲会保留在你的音乐库中；播放列表无法恢复。
+Deleted the profile “{}”. The sliders stay where they are.	已删除配置“{}”。滑块保持原位。
+Download failed: {}	下载失败：{}
+Downloading Vizamba {}…	正在下载 Vizamba {}…
+Downloading for offline: {}/{}	正在下载以供离线使用：{}/{}
+Downloading version {}…	正在下载版本 {}…
+Installing Vizamba {}…	正在安装 Vizamba {}…
+Installing version {}…	正在安装版本 {}…
+Keeping {} offline…	正在离线保存 {}…
+Keeping “{}” offline…	正在离线保存“{}”…
+Library error: {}	音乐库错误：{}
+Library error: {}. Will try again in a few minutes.	音乐库错误：{}。几分钟后会再次尝试。
+Library synced: {}.	音乐库已同步：{}。
+Library: {}  ·  last synced {}	音乐库：{}  ·  上次同步 {}
+No longer avoiding “{}”.	不再回避“{}”。
+No songs match “{}”.	没有与“{}”匹配的歌曲。
+Nothing avoided matches “{}”.	没有与“{}”匹配的已回避内容。
+Nothing found for “{}”.	没有找到与“{}”相关的内容。
+Now playing failed: {}	无法发送正在播放的内容：{}
+Playlist picture saved here; the server did not take it: {}	播放列表图片已保存在这里，但服务器未接受：{}
+REMOVE 1 DUPLICATE	移除 1 首重复歌曲
+REMOVE {} DUPLICATES	移除 {} 首重复歌曲
+Rating removed from “{}”.	已移除对“{}”的评分。
+Remove from “{}”	从“{}”中移除
+Removed from “{}”.	已从“{}”中移除。
+Removed {} from the queue.	已从队列中移除 {}。
+SHOW MORE ({} of {})	显示更多（{} / {}）
+Saved the equalizer profile “{}”.	已保存均衡器配置“{}”。
+Searching for “{}”…	正在搜索“{}”…
+Vizamba {} is ready to install.	Vizamba {} 已可安装。
+The library could not be synced, so your saved library is shown: {}	无法同步音乐库，因此显示的是已保存的音乐库：{}
+The password could not be kept in the system keyring ({}). You will be asked for it again next time.	密码无法保存到系统密钥环（{}）。下次会再次要求你输入。
+The playlist “{}” is back.	播放列表“{}”已恢复。
+The profile “{}” is back.	配置“{}”已恢复。
+The update could not be downloaded: {}	无法下载更新：{}
+The update was not installed: {}	更新未能安装：{}
+This is Vizamba {}	这是 Vizamba {}
+Version {} is available.	版本 {} 可用。
+Version {} is available. This copy cannot update itself: download it from the releases page.	版本 {} 可用。此副本无法自行更新：请从发布页面下载。
+Version {} is downloaded and checked.	版本 {} 已下载并校验。
+What is new in {}	{} 的新内容
+could not keep the picture: {}	无法保存图片：{}
+not available. {}	不可用。{}
+{} albums	{} 张专辑
+{} artists	{} 位艺术家
+{} duplicate songs	{} 首重复歌曲
+{} results	{} 条结果
+{} songs	{} 首歌曲
+“{}” has no duplicates.	“{}”没有重复项。
+“{}” is no longer kept offline.	“{}”不再离线保存。
+“{}” is no longer pinned.	“{}”不再固定。
+“{}” is not on this computer, and it cannot be fetched now.	“{}”不在这台电脑上，目前也无法获取。
+“{}” is pinned to the sidebar.	“{}”已固定到侧边栏。
+“{}” plays next.	“{}”将在下一首播放。
+Show / hide Vizamba	显示 / 隐藏 Vizamba
+Most played albums	最常播放的专辑
+Most played songs	最常播放的歌曲
+Recently added	最近添加
+Navigation	导航
+Page	页面
+Player bar	播放栏
+just now	刚刚
+Shuffle	随机播放
+reviewed	已校对
+not reviewed	未校对
+Local music	本地音乐
+Choose the folder with your music	选择存放音乐的文件夹
+Found {} in this folder.	在此文件夹中找到 {}。
+I'LL ADD A SERVER LATER	稍后再添加服务器
+Your own music files work without a server. Connect any time in Settings > Server.	你自己的音乐文件无需服务器即可使用。随时可在“设置 > 服务器”中连接。
+Play the music on this computer	播放这台电脑上的音乐
+Choose the folder where your music files are. Everything in it is added here, and plays straight from the disk.	选择存放音乐文件的文件夹。其中的所有内容都会添加到这里，并直接从磁盘播放。
+CHOOSE FOLDER	选择文件夹
+CHANGE FOLDER	更改文件夹
+SCAN AGAIN	重新扫描
+Looking for music in this folder…	正在此文件夹中查找音乐…
+Downloaded	已下载
+Songs you downloaded from your server. They play without it.	你从服务器下载的歌曲。无需服务器即可播放。
+On this computer	在这台电脑上
+More controls	更多控件
+Showing the time left. Click to show the length	正在显示剩余时间。点击显示总时长
+Showing the length. Click to show the time left	正在显示总时长。点击显示剩余时间
+Lyrics search: {} of {} songs looked at	歌词搜索：已查看 {} / {} 首歌曲
+Lyrics search needs your server to look at the lyrics once.	歌词搜索需要你的服务器先查看一次歌词。
+Playing “{}” from {}.	正在播放“{}”，从 {} 开始。
+Lyrics are still being gathered: {} of {} songs looked at so far.	歌词仍在收集中：目前已查看 {} / {} 首歌曲。
+There is no next song	没有下一首
+Scroll to change the volume	滚动以调节音量
+Gather lyrics for search	收集歌词以便搜索
+Asks your own server for the lyrics of your songs, one at a time in the background, and keeps them on this computer so lyrics can be searched instantly.	在后台逐首向你自己的服务器请求歌曲歌词，并保存在这台电脑上，以便即时搜索歌词。
+{} widened so the player bar keeps its controls.	“{}”已加宽，使播放栏保留其控件。
+Go to the search	转到搜索
+SHOW ALL ({} of {})	显示全部（{} / {}）
+Albums by {}	{} 的专辑
+Songs by {}	{} 的歌曲
+{} matches	{} 处匹配
+COPY ERROR LOG	复制错误日志
+COPIED	已复制
+Sync the library to see your songs, albums and artists here.	同步音乐库后，即可在这里看到你的歌曲、专辑和艺术家。
+No genres	没有流派
+Nothing is avoided	没有回避任何内容
+Colour and motion	颜色与动效
+Size	大小
+This computer	这台电脑
+Profile	个人资料
+Online activity	在线动态
+Online activity needs a server	在线动态需要连接服务器
+Online activity is off	在线动态已关闭
+Online activity is off.	在线动态已关闭。
+Switch it on to share what you listen to and to see what the others on this server listen to.	打开后，可分享你正在听的内容，并看到此服务器上其他人在听什么。
+SWITCH ON	打开
+Could not ask the server	无法查询服务器
+Nobody else is listening	没有其他人在听
+When someone on your server plays a song, you will see it here.	当你服务器上的某人播放歌曲时，你会在这里看到。
+Profile needs a server	个人资料需要连接服务器
+You	你
+Top artists	最常听的艺术家
+Tells your own server what you are playing now, so the other people on it can see it, and shows you what they play. Switch it off and nothing is sent or asked.	把你正在播放的内容告诉你自己的服务器，让服务器上的其他人看到，并向你显示他们在播放什么。关闭后不会发送或查询任何内容。
+now	现在
+{} min ago	{} 分钟前
+{} h ago	{} 小时前
+{} d ago	{} 天前
+{} plays	{} 次播放
+1 liked song	1 首喜欢的歌曲
+{} liked songs	{} 首喜欢的歌曲
+1 playlist	1 个播放列表
+{} playlists	{} 个播放列表
+Nothing played yet.	还没有播放记录。
+Play liked songs	播放喜欢的歌曲
+Shuffle liked songs	随机播放喜欢的歌曲
+Online activity is on: click to switch it off	在线动态已开启：点击关闭
+Online activity is off: click to switch it on	在线动态已关闭：点击开启
+Most played artists	最常播放的艺术家
+Most played genres	最常播放的流派
+Liked songs	喜欢的歌曲
+Press the star on a song and it shows up here.	给歌曲加星标，它就会显示在这里。
+On this server	在此服务器上
+Now playing	正在播放
+Add to “{}”	添加到“{}”
+It is already in “{}”.	已在“{}”中。
+Added to “{}”.	已添加到“{}”。
+“{}” is already pinned.	“{}”已固定。
+This song has no album to pin.	这首歌曲没有可固定的专辑。
+Pin its album	固定其专辑
+New playlist with this song	用这首歌曲新建播放列表
+Open the playlist	打开播放列表
+“{}” could not be played, so it was skipped.	无法播放“{}”，已跳过。
+“{}” could not be played. Nothing after it can be played now.	无法播放“{}”。其后的内容目前都无法播放。
+{} songs could not be played, so they were skipped.	有 {} 首歌曲无法播放，已跳过。
+{} songs could not be played. Nothing after them can be played now.	有 {} 首歌曲无法播放。其后的内容目前都无法播放。
+Nothing after it can be played now.	其后的内容目前都无法播放。
+The sound device was disconnected. Vizamba goes on when one is available.	声音设备已断开。有可用设备时 Vizamba 会继续播放。
+Playing on the sound device in use now.	正在使用当前的声音设备播放。
+The picture for this artist is too large to show.	这位艺术家的图片太大，无法显示。
+The sound device was disconnected, so playback was paused.	声音设备已断开，因此播放已暂停。
+This song could not be played. Try it again	无法播放这首歌曲。请重试
+GitHub allows only a few update checks an hour from one network. Try again in {} minutes.	GitHub 限制同一网络每小时只能检查几次更新。请在 {} 分钟后重试。
+LRCLIB is made by one developer. You can support them:	LRCLIB 由一位开发者独立制作。你可以支持这位开发者：
+Activity service	活动服务
+Optional: the address of a Vizamba Activity service that runs next to your server and carries live presence. It sees your login's token (not your password) and what you play. Leave it empty to use the server only.	可选：运行在你的服务器旁边、负责传递实时动态的 Vizamba Activity 服务的地址。它能看到你登录的令牌（不是密码）和你正在播放的内容。留空则只使用服务器。
+Connected to the activity service.	已连接到活动服务。
+The activity service could not be used: {}	无法使用活动服务：{}
+That address is not valid.	该地址无效。
+Use https for the activity service unless it is on your own network.	除非活动服务在你自己的网络中，否则请使用 https。
+FOLLOWING	已关注
+Blocked people	已屏蔽的人
+UNBLOCK	取消屏蔽
+Blocked {}.	已屏蔽 {}。
+Unblocked {}.	已取消屏蔽 {}。
+Block {}	屏蔽 {}
+Unblock {}	取消屏蔽 {}
+Follow {}	关注 {}
+Stop following {}	取消关注 {}
+React to {}	对 {} 作出回应
+Like	赞
+Fire	火
+Sad	难过
+Laugh	大笑
+Set its address in Settings > Online.	请在“设置 > 在线”中填写其地址。
+Nobody you follow is listening	你关注的人都没在听
+Follow people with the button on their row, or switch FOLLOWING off to see everyone.	用每一行的按钮关注别人，或关闭“已关注”以查看所有人。
+your song	你的歌曲
+The activity service is switched off. Only your server is used.	活动服务已关闭。只使用你的服务器。
+Using https. Checking the activity service…	正在使用 https。正在检查活动服务…
+Checking the activity service…	正在检查活动服务…
+Connected to the activity service. Nobody else is listening right now.	已连接到活动服务。现在没有其他人在听。
+Connected to the activity service. {} listening right now.	已连接到活动服务。现在有 {} 人在听。
+Set the address of the activity service in Settings > Online to see profiles.	请在“设置 > 在线”中填写活动服务的地址，才能查看个人资料。
+Paused	已暂停
+They share these numbers. Their liked songs and playlists stay private.	对方分享了这些数字。喜欢的歌曲和播放列表保持私密。
+This person shares no profile (or the activity service cannot be reached).	此人没有分享个人资料（或无法连接活动服务）。
+Loading…	正在加载…
+{} reacted with {} to “{}”.	{} 用 {} 回应了“{}”。
+Cut all	全部剪切
+Copy all	全部复制
+Paste	粘贴
+Select all	全选
+Change your picture	更换你的图片
+Remove your picture	移除你的图片
+Choose your picture	选择你的图片
+Your picture was saved. Everyone using the activity service sees it.	图片已保存。所有使用活动服务的人都能看到。
+Your picture was removed from the activity service.	你的图片已从活动服务中移除。
+Set the address of the activity service in Settings > Online to change your picture.	要更换图片，请在“设置 > 在线”中填写活动服务的地址。
+Today	今天
+ACCEPT	接受
+DECLINE	拒绝
+Notifications	通知
+Invite people you follow to listen together.	邀请你关注的人一起听。
+Invite someone you follow	邀请你关注的人
+Invite to party	邀请加入派对
+Invite to the party	邀请加入派对
+Invite {} to your party	邀请 {} 加入你的派对
+Invited {} to the party.	已邀请 {} 加入派对。
+Leave the party	离开派对
+Make {} the DJ	让 {} 当 DJ
+Nobody to invite. Follow someone first.	没有可邀请的人。请先关注某人。
+Open {}'s profile	打开 {} 的个人资料
+Party	派对
+Remove {} from the party	将 {} 移出派对
+The party has ended.	派对已结束。
+The party is full.	派对已满。
+You are the DJ now.	你现在是 DJ。
+You are the DJ: what you play, everyone hears.	你是 DJ：你播放的内容，所有人都能听到。
+{} (DJ)	{}（DJ）
+{} invited you to a party	{} 邀请你加入派对
+{} invited you to a party.	{} 邀请你加入派对。
+{} is the DJ now.	{} 现在是 DJ。
+{} is the DJ: you hear what they play.	{} 是 DJ：你会听到对方播放的内容。
+{} joined the party.	{} 加入了派对。
+{} left the party.	{} 离开了派对。
+Sent {} to {}.	已发送 {}，收件人：{}。
+More emojis	更多表情
+You can't block yourself.	你不能屏蔽自己。
+Suggestions need the activity service.	推荐功能需要活动服务。
+Suggested “{}” to {}.	已推荐“{}”，对方：{}。
+{} suggests “{}”.	{} 向你推荐“{}”。
+Suggest to someone	推荐给某人
+Suggest to	推荐给
+Nobody else is in the party.	派对里没有其他人。
+Nobody to suggest it to. Follow someone first.	没有可推荐的人。请先关注某人。
+PLAY	播放
+OPEN	打开
+It was not sent: {}	未发送：{}
+No emoji found.	没有找到表情。
+Search emoji	搜索表情
+Nothing new.	没有新消息。
+Faces	表情
+People and hands	人物和手势
+Hearts and signs	爱心和符号
+Animals and nature	动物和自然
+Food and drink	食物和饮料
+Music and things	音乐和物品
+EAT	吞并
+More	更多
+Eat the widget on the left	吞并左侧的小组件
+Eat the widget on the right	吞并右侧的小组件
+Shrink the bar toward the left, giving room back to the widget on the right	将栏向左收缩，把空间还给右侧的小组件
+Shrink the bar toward the right, giving room back to the widget on the left	将栏向右收缩，把空间还给左侧的小组件
+under {} and {}	位于{}和{}下方
+Open the party widget	打开派对小组件
+Close the party widget	关闭派对小组件
+There is no room for the party widget. Make the window wider, or narrow another widget first.	没有空间放派对小组件。请加宽窗口，或先缩窄另一个小组件。
+Play “{}”	播放“{}”
+Open {}	打开{}
+Add the {} widget	添加{}小组件
+Click to switch it on or off	点击以开启或关闭
+Click to dismiss	点击以关闭
+Play from the matching line	从匹配的歌词行开始播放
+Jump to this line	跳到这一行
+These lyrics have no times	这些歌词没有时间信息
+Seek: click or drag	调整进度：点击或拖动
+Hide the queue	隐藏队列
+Show the queue	显示队列
+Move the queue to the right	将队列移到右侧
+Move the queue to the left	将队列移到左侧
+Clear all notifications	清除所有通知
+Open your profile	打开你的个人资料
+Open your profile (right-click: leave the party)	打开你的个人资料（右键：离开派对）
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your system keyring, not in a file.	支持 Navidrome、其他 OpenSubsonic 服务器和 Jellyfin。密码保存在系统密钥环中，不会写入文件。
+This folder cannot be read.	无法读取此文件夹。
+1 genre	1 个流派
+{} genres	{} 个流派
+Plays	播放次数
+You are already on this page.	你已经在这个页面了。
+The shortcut is hidden. Switch it on again in Settings > Appearance.	快捷按钮已隐藏。可在“设置 > 外观”中重新开启。
+Shrink to the shortcut	缩小为快捷按钮
+{} is already on screen	{} 已在屏幕上
+Shortcut options	快捷按钮选项
+Widget shortcut	小组件快捷按钮
+Popup size	弹窗大小
+Small	小
+Medium	中
+Large	大
+HIDE THE SHORTCUT	隐藏快捷按钮
+Background	背景
+Default	默认
+Accent	强调色
+Hide while open	打开时隐藏
+A button at the bottom right of the page that opens a widget (the equalizer, the lyrics...) in a popup.	页面右下角的按钮，可在弹窗中打开一个小组件（均衡器、歌词等）。
+Close on page click	点击页面时关闭
+QR CODE FOR YOUR PHONE	用于手机的二维码
+The password is not in the keyring, so there is nothing to put in a code. Press RECONNECT first.	密钥环中没有密码，因此无法生成二维码。请先按“重新连接”。
+The code could not be made.	无法生成二维码。
+Include the Activity service	包含活动服务
+The code holds your password. Anyone who sees it can sign in to your server: close this window when you are done and do not share a picture of it.	二维码中含有你的密码。任何看到它的人都能登录你的服务器：用完请关闭此窗口，不要分享它的图片。
+SIGN IN WITH YOUR PHONE	用手机登录
+Sign in with your phone	用手机登录
+Waiting for your phone…	正在等待你的手机…
+The login goes through {} sealed with a key that is only in this code: the service cannot read it.	登录信息经由 {} 传送，并用仅存在于此二维码中的密钥加密：该服务无法读取。
+Your phone sent a login. Connect with it?	你的手机发来了登录信息。要用它连接吗？
+{} as {}	{}，用户 {}
+Activity service: {}	活动服务：{}
+What the phone sent could not be opened. Try again.	无法打开手机发来的内容。请重试。
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	活动服务版本过旧，无法传送登录信息。需要 0.3.1 或更高版本。
+The phone did not answer in five minutes. Close this window and try again.	手机在五分钟内没有响应。请关闭此窗口后重试。
+CLOSE	关闭
+Pause between songs	歌曲间隔
+Silence after a song ends by itself, before the next one starts; up to 5 minutes, 0 is off. Play or Next skips it.	一首歌自然播完后、下一首开始前的静音；最长 5 分钟，0 为关闭。按“播放”或“下一首”可跳过。
+Fade out and in	淡出淡入
+Overlap	重叠
+The end of a song plays over the start of the next. Choosing it turns fading off.	一首歌的结尾与下一首的开头重叠播放。选择此项会关闭淡出淡入。
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	有间隔时歌曲无法重叠。将间隔设为 0 即可使用。
+Next song in {}	{} 后播放下一首
+Click to type the volume	点击输入音量
+Paused · next song in {}	已暂停 · {} 后播放下一首
+Repeats in {}	{} 后重复
+Paused · repeats in {}	已暂停 · {} 后重复
+Sign in with a code	扫码登录
+Set up your phone	设置你的手机
+Shows a code your phone scans: the address, user name and password are typed in for it.	显示一个供手机扫描的二维码：地址、用户名和密码会自动填好。
+Connect to a server first.	请先连接到服务器。
+Shows a code your phone scans to send its login here; nothing is typed on this computer.	显示一个二维码，手机扫描后会把登录信息发到这里；无需在这台电脑上输入任何内容。
+Press “Sign in a computer” and point the camera at this code.	按“登录电脑”，然后将摄像头对准此二维码。
+Open Vizamba on your phone.	在手机上打开 Vizamba。
+On its first screen press “Scan a code from your computer” and point the camera here.	在首个界面按“扫描电脑上的二维码”，然后将摄像头对准这里。
+The login is typed in for you: press Connect on the phone.	登录信息会自动填好：在手机上按“连接”。
+Computer	电脑
+Phone	手机
+Your other device	你的另一台设备
+Nothing is playing here.	这里没有正在播放的内容。
+Music files on this computer cannot move to another device.	这台电脑上的音乐文件无法转到其他设备。
+{} sent its music here.	{} 把音乐发到了这里。
+{} is not there any more.	{} 已不在线。
+Could not reach your other device: {}	无法连接到你的另一台设备：{}
+Asked {} for its music.	已向 {} 请求音乐。
+Play on another device	在其他设备上播放
+Play “{}” on	播放“{}”的设备
+The Activity service needs version 0.4.0 or newer for this.	此功能需要 0.4.0 或更高版本的活动服务。
+No other device is here. Open Vizamba on your phone, signed in as you.	没有其他设备。请在手机上用你的账号打开 Vizamba。
+Paused: {}	已暂停：{}
+PLAY THERE	在那里播放
+PLAY HERE	在这里播放
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	在电脑和手机之间转移音乐。会将此设备的名称和正在播放的歌曲发送到你的活动服务，即使在线动态已关闭；只有你的账号能看到。
+Show this device to my other devices	向我的其他设备显示此设备
+Name of this device	此设备的名称
+What your other devices call it.	其他设备上显示的名称。
+Play on…	播放到…
+Your devices	你的设备
+Nothing came from {}.	没有收到来自 {} 的内容。
+Sent your music to {}.	已将音乐发送到 {}。
+If it does not start, open Vizamba there.	如果没有开始播放，请在那里打开 Vizamba。
+{} songs stayed here (music files, or over 200).	{} 首歌曲留在了这里（音乐文件，或超过 200 首的部分）。
+Looking for your devices…	正在查找你的设备…
+Needs a server and the Activity service: set its address in Settings > Online.	需要服务器和活动服务：请在“设置 > 在线”中填写其地址。
+On your phone open Vizamba: Profile, the gear, Sign in with a code.	在手机上打开 Vizamba：个人资料、齿轮、扫码登录。
+Press Send on the phone, then Connect here.	在手机上按“发送”，然后在这里按“连接”。
+Puts {} in the code too.	同时将 {} 放入二维码。
+Sent “{}” to {}.	已将“{}”发送到 {}。
+This replaces {} as {} on this computer.	这将替换这台电脑上的 {}（用户 {}）。
+Song menu	歌曲菜单
+Put away until the window is wider: {}	已收起，窗口变宽后恢复：{}
+Player bar animation	播放栏动画
+How the colour behind the player bar moves.	播放栏后方颜色的移动方式。
+Aurora	极光
+Orbit	轨道
+Waves	波浪
+Breathe	呼吸
+Accent, moving colour and the player bar	强调色、流动色彩和播放栏
+Activity	动态
+Automatic actions	自动操作
+Biographies, pictures and lyrics from the internet	来自互联网的简介、图片和歌词
+Colour behind the player bar, the full-screen lyrics and the small window.	播放栏、全屏歌词和小窗口后方的颜色。
+Connection	连接
+Defaults restored.	已恢复默认值。
+Folder	文件夹
+Glow strength	光晕强度
+How big everything is drawn	所有内容的显示大小
+How often Vizamba fetches new songs, albums and artists from your server. An empty library is always filled when you start Vizamba.	Vizamba 从服务器获取新歌曲、专辑和艺术家的频率。音乐库为空时，启动 Vizamba 总会填充它。
+How strong the player bar's colour is.	播放栏颜色的强度。
+Information lookups	信息查询
+Library sync	音乐库同步
+Loudness levelling	响度均衡
+Move music between your own devices	在你自己的设备之间转移音乐
+Moving colour	流动色彩
+Animations	动画
+Things move to their new place instead of jumping.	元素会滑动到新位置，而不是直接跳过去。
+Pointer light	指针光效
+The edges of buttons light up near the pointer.	指针附近的按钮边缘会亮起。
+Pets	宠物
+Show a pet	显示宠物
+A cat or a dog follows your pointer.	一只猫或狗会跟随你的指针。
+Which pet	选择宠物
+Cats	猫
+Dogs	狗
+Ginger cat	橘猫
+Black cat	黑猫
+Brown and cream cat	棕色和奶油色的猫
+Grey and pink cat	灰色和粉色的猫
+White cat	白猫
+Silver tabby cat	银色虎斑猫
+Golden retriever	金毛寻回犬
+Akita	秋田犬
+Great Dane	大丹犬
+Schnauzer	雪纳瑞
+Saint Bernard	圣伯纳犬
+Siberian husky	西伯利亚哈士奇
+Speed	速度
+Slow	慢
+Normal	正常
+Fast	快
+Distance from the pointer	与指针的距离
+Near	近
+Far	远
+Switch Show a pet on to choose.	打开“显示宠物”后即可选择。
+Music files on this computer	这台电脑上的音乐文件
+Music sources	音乐来源
+Next release	下一版本
+No folder is chosen.	尚未选择文件夹。
+Offline files	离线文件
+Pass a login between your computer and phone	在电脑和手机之间传递登录信息
+Pause when the output goes away	输出设备断开时暂停
+Pauses, fades and overlaps between songs	歌曲之间的间隔、淡入淡出和重叠
+Player bar glow	播放栏光晕
+Previous versions	历史版本
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain：按曲目或按专辑均衡歌曲之间的响度。
+Restore defaults	恢复默认值
+Sound quality	音质
+Storage	存储
+Switch Moving colour on to choose one.	打开“流动色彩”后即可选择。
+Switch Player bar glow on to choose one.	打开“播放栏光晕”后即可选择。
+Switch Player bar glow on to set it.	打开“播放栏光晕”后即可设置。
+The colour behind covers, headers and the player bar keeps moving.	封面、页眉和播放栏后方的颜色会持续流动。
+The language of every word	所有文字的语言
+The room songs may take on this computer	歌曲在这台电脑上可占用的空间
+Transitions	过渡
+Unplugging the headphones, or losing the sound device, pauses the music. Off: it goes on through the device in use then.	拔下耳机或丢失音频设备时会暂停音乐。关闭时：音乐会在当时使用的设备上继续播放。
+What Vizamba does by itself	Vizamba 自动执行的操作
+What is kept to play without the server	无需服务器即可播放的已保存内容
+What others see, and the Activity service	其他人能看到的内容，以及活动服务
+When your library is fetched from the server	何时从服务器获取音乐库
+Your server, user name and password	你的服务器、用户名和密码
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	来自耳机、汽车或其他程序的“停止”不起作用；暂停仍然有效。
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	一首歌在结尾淡出，下一首淡入。选择此项会关闭重叠和智能淡变。
+By album	按专辑
+By track	按曲目
+Converted format	转换格式
+Custom	自定义
+Custom bit rate	自定义比特率
+Ignore remote stop	忽略远程停止
+Keep Repeat One	保持单曲循环
+Levelling preamp	响度均衡前置增益
+Longest smart fade	最长智能淡变
+Loudness levelling and streaming quality	响度均衡和串流音质
+Makes levelled songs louder or quieter.	调高或调低经过响度均衡的歌曲。
+Next and Previous while paused stay paused.	暂停时按“下一首”和“上一首”，仍保持暂停。
+Off	关
+On	开
+Original (no limit)	原始（无限制）
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	根据一首歌结尾和下一首开头的音量选择每次重叠。歌曲尚未测量时使用“重叠”设置；连续播放的专辑不受影响。
+Remember it	记住
+Repeat One after closing	关闭后的单曲循环
+Repeat all	全部循环
+Skipping keeps the pause	切歌时保持暂停
+Skipping with Repeat One	单曲循环时切歌
+Smart fade	智能淡变
+Stop after this song	播完这首后停止
+Streaming quality	串流音质
+Switch Smart fade on to set it.	打开“智能淡变”后即可设置。
+The format the server converts to when a limit applies.	有限制时服务器转换成的格式。
+The highest bit rate asked of the server. Original sends your files as they are.	向服务器请求的最高比特率。“原始”会原样发送你的文件。
+Turn it off	关闭
+What Next or Previous does to Repeat One.	“下一首”或“上一首”对单曲循环的作用。
+Whether it is still on the next time Vizamba starts.	下次启动 Vizamba 时是否仍然开启。
+Outputs	输出设备
+Own settings for headphones, speakers and other outputs	耳机、扬声器和其他输出设备的单独设置
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	没有单独设置的输出设备使用“过渡”和“音质”页面的设置以及均衡器。
+Looking for your outputs…	正在查找输出设备…
+Own settings	单独设置
+Uses the default settings	使用默认设置
+In use	使用中
+Use the default settings	使用默认设置
+Off: this output has its own transitions, levelling and equalizer.	关闭时：此输出设备有自己的过渡、响度均衡和均衡器。
+Equalizer bands	均衡器频段
+Gives this output the bands the equalizer shows now.	将均衡器当前显示的频段用于此输出设备。
+USE THE CURRENT ONES	使用当前频段
+Advanced	高级
+All offline files	所有离线文件
+All settings are back to their defaults.	所有设置已恢复默认值。
+Artist details	艺术家详情
+CANCEL WAITING	取消等待中的任务
+CLEAR	清除
+Choose where songs are kept	选择歌曲的保存位置
+Clean-up	清理
+Covers on this computer	这台电脑上的封面
+Detailed logging	详细日志
+Diagnostics	诊断
+Download queue	下载队列
+Downloads	下载
+Downloads at once	同时下载数
+Draws a line around every box.	在每个框周围画一条线。
+Esc cancels.	按 Esc 取消。
+Esc keeps the folder as it is.	按 Esc 保持文件夹不变。
+Fetched as soon as you open an album or playlist, so it starts at once.	打开专辑或播放列表时立即获取，这样可以马上开始播放。
+Files nothing refers to: {}	未被使用的文件：{}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline and the queue are never removed.	已播完、可能会再次播放的歌曲；最久未播放的先移除。离线保存的歌曲和队列永远不会被移除。
+First song of a list you open	所打开列表的第一首歌
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	用于离线保存的歌曲，与串流音质分开。更改后会重新获取。
+Free the room taken by pictures and details	释放图片和详情占用的空间
+Full-size covers	原尺寸封面
+GO ON	继续
+How many of the coming songs are fetched while one plays.	播放一首歌时提前获取后面多少首。
+Image cache	图片缓存
+Images	图片
+Keep chosen playlists	保存选定的播放列表
+Keep covers on this computer	在这台电脑上保存封面
+Keep favourites offline	离线保存收藏
+Keep newest albums	保存最新专辑
+Keep songs in {}? Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	将歌曲保存在 {} 吗？可以移动所有已下载的内容，或只移动你离线保存的歌曲（其余的会在需要时重新获取）。
+Kept by rule	按规则保存
+Kept by you {} · by rules {} · recently played {} · covers {}	你保存的 {} · 按规则 {} · 最近播放 {} · 封面 {}
+Layout outlines	布局轮廓
+Loading ahead	预加载
+Logs and figures for finding problems	用于排查问题的日志和数据
+MOVE EVERYTHING	全部移动
+Most space for automatic files	自动文件的最大空间
+Moving the songs…	正在移动歌曲…
+Never	从不
+New favourites are downloaded.	新收藏的歌曲会自动下载。
+Next songs	后续歌曲
+No limit	无限制
+ONLY KEPT SONGS	仅移动已保存的歌曲
+Off: covers are fetched again after Vizamba has been closed.	关闭时：Vizamba 关闭后，封面会重新获取。
+Only recently played songs; what you keep offline stays.	仅限最近播放的歌曲；离线保存的内容会保留。
+PAUSE ALL	全部暂停
+Playback figures	播放数据
+Put every setting back to its default?	要将所有设置恢复为默认值吗？
+Quality of kept songs and how many download at once	已保存歌曲的音质和同时下载数
+Quality of saved files	已保存文件的音质
+REMOVE ALL	全部移除
+RETRY FAILED	重试失败的任务
+Recently played songs	最近播放的歌曲
+Remove every offline file ({})? This cannot be undone.	要移除所有离线文件（{}）吗？此操作无法撤销。
+Remove files not played for	移除多久未播放的文件
+Reset	重置
+Reset all settings	重置所有设置
+SAVE THE LOG	保存日志
+Save the log	保存日志
+Saves a file without passwords, tokens or addresses. Nothing is sent.	保存一个不含密码、令牌或地址的文件。不会发送任何内容。
+Share a log	分享日志
+Sharper covers that take more room and data.	更清晰的封面，占用更多空间和流量。
+Shows the engine's figures in a corner.	在角落显示播放引擎的数据。
+Song details from the internet	来自互联网的歌曲详情
+Space for playback	播放所用空间
+Space for recently played	最近播放所用空间
+Space used	已用空间
+Start over with the defaults	以默认值重新开始
+The albums added to your server last.	最近添加到服务器的专辑。
+The log could not be saved.	无法保存日志。
+The log is saved. Send it to the developer if you want to; nothing was sent.	日志已保存。如果愿意，可以发送给开发者；目前没有发送任何内容。
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	正在播放和预加载的歌曲：空间满后不再预加载。
+The songs are in their new place.	歌曲已在新位置。
+The songs could not be moved; the folder is unchanged.	无法移动歌曲；文件夹未更改。
+USE THE USUAL ONE	使用常用文件夹
+Unused files	未使用的文件
+Unused images	未使用的图片
+What is fetched before it is needed	提前获取的内容
+Where songs are kept	歌曲保存位置
+Writes much more to the log, to find a problem.	向日志写入更多内容，以便排查问题。
+{} downloading, {} waiting, {} failed	{} 个下载中，{} 个等待中，{} 个失败
+{} freed.	已释放 {}。
+{} months	{} 个月
+{} on this computer	这台电脑上有 {}
+{} that cannot be brought back without downloading again.	{}，必须重新下载才能恢复。
+No setting matches “{}”.	没有与“{}”匹配的设置。
+Not applied yet	尚未应用
+Not connected	未连接
+Reset to default	恢复默认
+Search settings	搜索设置
+available offline	可离线播放
+Downloading: {} of {}	正在下载：{}/{}
+Increase	增加
+Decrease	减少
+Example song	示例歌曲
+Example artist	示例艺术家
+DISCARD	放弃
+Playlist picture saved and sent to the server. Your phone shows it after its next library sync.	播放列表图片已保存并发送到服务器。手机会在下次同步音乐库后显示它。
+Your picture was removed from this computer and from your server.	你的图片已从这台电脑和服务器上移除。
+Removed here; the server kept its copy: {}	已在这里移除；服务器保留了它的副本：{}
+Themes	主题
+Colours, fonts and your own themes	颜色、字体和你自己的主题
+Elegant	优雅
+Playful	活泼
+Minimalist	极简
+Brutalist	粗野
+My theme	我的主题
+Brightness	明暗
+Dark	深色
+Light	浅色
+Your own theme is as bright as the background you pick.	你的主题的明暗取决于你选择的背景。
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	打开“取自封面的强调色”（外观 > 颜色与动效）时，强调色随歌曲变化；关闭时使用主题的强调色。
+Text	文字
+Corners	边角
+Sharp	直角
+Soft	柔和
+Round	圆角
+Thick borders	粗边框
+The text would be too hard to read on this background.	文字在此背景上会很难看清。
+The accent would hardly show on this background.	强调色在此背景上几乎看不见。
+Removed those lyrics from this song.	已从这首歌移除该歌词。
+Lyrics are allowed on this song again.	这首歌重新允许显示歌词。
+Could not remove the lyrics: {}	无法移除歌词：{}
+Could not bring the lyrics back: {}	无法恢复歌词：{}
+Lyrics from LRCLIB. If they belong to another song, take them off this one.	来自 LRCLIB 的歌词。如果它属于另一首歌，请从这首歌中移除。
+Lyrics from your server. Taking them off hides them on this computer; the server keeps them.	来自你的服务器的歌词。移除后仅在这台电脑上隐藏；服务器会保留它。
+You took the lyrics off this song.	你已移除这首歌的歌词。
+You took the lyrics off this song. Song info brings them back.	你已移除这首歌的歌词。可在歌曲信息中恢复。
+REMOVE THESE LYRICS	移除此歌词
+BRING LYRICS BACK	恢复歌词
+Apply or discard your changes before leaving this page.	离开此页面前，请应用或放弃更改。
+Change it or discard it before leaving this page.	离开此页面前，请修改或放弃它。
+The DJ controls the music	音乐由 DJ 控制
+The DJ controls the music. Leave the party to play your own.	音乐由 DJ 控制。离开派对即可播放你自己的音乐。
+Followers	粉丝
+Following	关注
+Nobody follows you yet.	还没有人关注你。
+You follow nobody yet.	你还没有关注任何人。
+Nobody yet.	还没有人。
+Set the address of the activity service in Settings > Online.	请在“设置 > 在线”中填写活动服务的地址。
+The activity service has to be version 0.5.0 or newer to list another person's followers.	活动服务须为 0.5.0 或更高版本，才能列出他人的粉丝。
+1 artist has no biography saved here. Get it from your server?	有 1 位艺术家没有保存简介。要从服务器获取吗？
+{} artists have no biography saved here. Get them from your server?	有 {} 位艺术家没有保存简介。要从服务器获取吗？
+Also save your server's lyrics for all songs	同时保存服务器上所有歌曲的歌词
+Artists still empty: {}.	仍无资料的艺术家：{}。
+Songs without timed lyrics: {}.	没有同步歌词的歌曲：{}。
+Ask Wikipedia and TheAudioDB	查询 Wikipedia 和 TheAudioDB
+Sends artists' names and switches these lookups on.	会发送艺术家的名字，并开启这些查询。
+Ask LRCLIB	查询 LRCLIB
+Sends titles and artists and switches this lookup on.	会发送歌名和艺术家，并开启此查询。
+Don't ask again	不再询问
+Settings > Online > Information lookups changes this.	可在“设置 > 在线 > 信息查询”中更改。
+Ask	询问
+Always	始终
+Filling in	正在补全
+Fill artists from your server	从服务器补全艺术家资料
+Then from the internet	然后从互联网补全
+Save lyrics for all songs ahead	提前保存所有歌曲的歌词
+{} of {}	{}/{}
+Stop	停止
+Empty artists	无资料的艺术家
+Artists missing a biography or a picture: {}	缺少简介或图片的艺术家：{}
+Get now	立即获取
+Filling in stopped: the other side could not be reached. It goes on at the next start.	补全已停止：无法连接到对方。下次启动时会继续。
+Finished filling in what was missing.	已补全缺少的内容。
+After a sync, for artists with nothing saved here.	同步后，为这里没有保存资料的艺术家获取。
+For what the server leaves empty, from the lookups that are switched on.	对服务器没有提供的内容，使用已开启的查询。
+Your server's lyrics are saved on this computer, so they show at once. LRCLIB is asked as chosen above.	服务器上的歌词会保存在这台电脑上，因此可立即显示。LRCLIB 按上方的选择查询。
+GET	获取
+NOT NOW	暂不
+STOP	停止
+GET NOW	立即获取
+Filling now	正在补全
+Nothing is missing.	没有缺少的内容。
+Disconnect	断开连接
+Disconnect from {}?	要断开与 {} 的连接吗？
+Esc keeps you in your party. The invitation waits in the Party widget.	按 Esc 会留在当前派对。邀请会保留在派对小组件中。
+JOIN	加入
+Keep playing	继续播放
+Keep songs kept offline	保留离线保存的歌曲
+LEAVE AND JOIN	离开并加入
+Leave the party you are in to join {}'s?	要离开当前派对，加入 {} 的派对吗？
+Library synced, but “{}” isn't on your server.	音乐库已同步，但你的服务器上没有“{}”。
+Library synced. “{}” is in it now.	音乐库已同步。现在已包含“{}”。
+Music from this server stops, and its songs leave the queue.	来自此服务器的音乐会停止，其歌曲会从队列中移除。
+STAY	留下
+Syncing your library…	正在同步音乐库…
+Syncing your library… {}	正在同步音乐库… {}
+The library can't be synced without a server.	没有服务器，无法同步音乐库。
+The library could not be synced: {}	无法同步音乐库：{}
+The sound moved to another output, so playback was paused.	声音已切换到其他输出设备，因此已暂停播放。
+The sound moves to another output that is there: you chose it, the system's default changed, or a new device took over.	声音切换到另一个可用的输出设备：由你选择、系统默认设备更改，或新设备接管。
+They stay on this computer for when you connect again. Off: they are deleted.	它们会保留在这台电脑上，供你再次连接时使用。关闭时：会被删除。
+This computer's copy of the library is removed.	这台电脑上的音乐库副本会被移除。
+When the output device changes	输出设备更改时
+You leave the party.	你会离开派对。
+Your saved password is deleted from the keyring.	已保存的密码会从密钥环中删除。
+{} suggests “{}”, but it isn't on your server.	{} 推荐了“{}”，但你的服务器上没有这首歌。
+“{}” isn't on your server.	你的服务器上没有“{}”。
+That invitation is no longer open.	该邀请已失效。
+Add from your library	从音乐库添加
+Add to the end of the queue	添加到队列末尾
+Everyone	所有人
+Like everyone	与所有人相同
+Nothing	无
+Open the Party widget	打开派对小组件
+Party · {} listening · DJ: {}	派对 · {} 人在听 · DJ：{}
+Suggest only	仅限推荐
+Suggested · {}	推荐 · {}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	推荐的歌曲会在队列中等你接受或拒绝；添加的歌曲会直接排到末尾。
+Take it back	撤回
+The DJ isn't taking songs from the party now.	DJ 目前不接受派对成员的歌曲。
+Took back “{}”.	已撤回“{}”。
+Turn it down	拒绝
+Waiting for the DJ	等待 DJ
+Who may add	谁可以添加
+Who may add to your queue	谁可以添加到你的队列
+You have {} open suggestions. Wait for the DJ, or take one back in the queue.	你有 {} 条待处理的推荐。请等待 DJ，或在队列中撤回一条。
+You're the DJ · {} listening	你是 DJ · {} 人在听
+Your suggestions · {} of {}	你的推荐 · {}/{}
+{} added “{}” to the queue.	{} 已将“{}”添加到队列。
+{} and {} others	{} 和另外 {} 人
+Add to the DJ's queue	添加到 DJ 的队列
+Suggest to the DJ	推荐给 DJ
+{}'s queue	{} 的队列
+Cleared {} suggestions.	已清除 {} 条推荐。
+Paused here · Play rejoins {}	在此暂停 · 按“播放”重新跟随 {}
+SHOW ALL ({})	显示全部（{}）
+That song couldn't be added. It stays in the list.	无法添加这首歌。它仍留在列表中。
+The party is over. Your own queue is back.	派对结束了。你自己的队列已恢复。
+{} and 1 other	{} 和另外 1 人
+{} isn't taking songs from you now.	{} 现在不接受你的歌曲。
+{} lets you add songs to the queue now.	{} 现在允许你向队列添加歌曲。
+{} lets you suggest songs now.	{} 现在允许你推荐歌曲。
+{} turned down “{}”.	{} 拒绝了“{}”。
+Leave the party? {} becomes the DJ.	要离开派对吗？{} 将成为 DJ。
+LEAVE	离开
+Esc keeps you in the party.	按 Esc 会留在派对中。
+A new body font takes over when Vizamba starts again; titles change at once.	新的正文字体在 Vizamba 重新启动后生效；标题会立即更改。
+A new theme of your own, starting from the one shown	以当前显示的主题为起点，新建你自己的主题
+A notice on a floating surface	浮动表面上的通知
+Body font	正文字体
+Borders	边框
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	内置主题保留自己的字体和颜色。要更改它们，请按“新建主题”：它会以当前显示的主题为副本。
+Close the picker	关闭取色器
+Colours	颜色
+Delete this theme	删除此主题
+Deleted the theme “{}”.	已删除主题“{}”。
+Effects	效果
+Everything else: lists, buttons, settings.	其他所有内容：列表、按钮、设置。
+Faint text	浅淡文字
+Floating surfaces	浮动表面
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	字体：Inter、Fraunces、Baloo 2、Space Grotesk 和 IBM Plex Sans，均可免费使用（SIL Open Font License）。
+Frames and outlines twice as thick, as Brutalist has them.	边框和轮廓加粗一倍，与“粗野”主题相同。
+Gradients	渐变
+How strongly they glow and whether they move is in Appearance > Colour and motion.	光晕强度和是否移动可在“外观 > 颜色与动效”中设置。
+Midnight Radio	午夜电台
+Name of the theme	主题名称
+New theme	新建主题
+Page names and the names of albums, artists and playlists.	页面名称，以及专辑、艺术家和播放列表的名称。
+Panels	面板
+Pick a colour	选择颜色
+Readable: at least {} : 1 is needed here.	清晰可读：此处至少需要 {} : 1。
+Shape	形状
+Supporting text	辅助文字
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	页眉后方的光晕，以及播放栏上流动的颜色。关闭时：表面为纯色，播放栏只有淡淡的底色。
+Theme {}	主题 {}
+Title font	标题字体
+Too faint: at least {} : 1 is needed here.	太淡：此处至少需要 {} : 1。
+Type	字体
+Use {}	使用 {}
+Worked out from them	由它们推算得出
+Your theme	你的主题
+PRIMARY	主要
+SECONDARY	次要
+QUIET	低调
+Apply or discard the changes to “{}” first.	请先应用或放弃对“{}”的更改。
+Added “{}”. Press APPLY to use it.	已添加“{}”。按“应用”即可使用。
+Ocean	海洋
+Forest	森林
+Sunset	日落
+Neon	霓虹
+Rounded	圆润
+Soft corners	柔和边角
+Serif titles	衬线标题
+Yours	自制
+No theme has that yet.	还没有符合条件的主题。
+All	全部
+Your picture	你的头像
+Needs a server and the Activity service.	需要服务器和活动服务。
+The sign-in goes through your Activity service. Type its address; your phone has to use the same one.	登录信息会经由你的活动服务传送。请输入其地址；手机必须使用同一个服务。
+SHOW CODE	显示二维码
+CHANGE ADDRESS	更改地址
+Set the activity service's address in Settings first.	请先在设置中填写活动服务的地址。
+The Activity service could not be used: {}	无法使用活动服务：{}
+Choose the folder with your music to see your songs, albums and artists here.	选择存放音乐的文件夹，即可在这里看到你的歌曲、专辑和艺术家。
+Could not save the playlist.	无法保存播放列表。
+Its files are no longer in your music folder.	它的文件已不在你的音乐文件夹中。
+The server cannot hold files from this device.	服务器无法存放此设备上的文件。
+Only songs in your library can go into a playlist.	只有音乐库中的歌曲才能加入播放列表。
+Created “{}”.	已创建“{}”。
+Removed {} from “{}”.	已移除 {}（“{}”）。
+The DJ is playing a file only they have	DJ 正在播放只有对方才有的文件
+LOCAL	本地
+CHOOSE MUSIC FOLDER	选择音乐文件夹
+INCLUDE	包含
+KEEP SEPARATE	分开保存
+Include these songs in your library?	要将这些歌曲纳入音乐库吗？
+Settings > Music sources > Local music can change this. Esc asks again later.	可在“设置 > 音乐来源 > 本地音乐”中更改。按 Esc 则稍后再询问。
+Include local music in your library	将本地音乐纳入音乐库
+Its songs show beside the server's in Home, Artists, Albums, Songs, Genres and search.	本地歌曲会与服务器上的歌曲一起显示在主页、艺术家、专辑、歌曲、流派和搜索中。
+Without a server your local music is your library.	没有服务器时，本地音乐就是你的音乐库。
+Show the Local label	显示“本地”标签
+Marks what is only on this computer.	标记只存在于这台电脑上的内容。
+The label shows only beside a server's library.	仅在同时有服务器音乐库时显示此标签。
+Your local music stays.	你的本地音乐会保留。
+From your server	来自你的服务器
+From Wikipedia, CC BY-SA	来自 Wikipedia，CC BY-SA
+From Wikipedia ({}), CC BY-SA	来自 Wikipedia（{}），CC BY-SA
+Info: {}	信息：{}
+Sound output	声音输出
+System’s choice	系统的选择
+Only Vizamba’s sound moves. The system keeps its own choice.	只切换 Vizamba 的声音。系统保留自己的选择。
+Playing on {}.	正在通过 {} 播放。
+That output could not be used, so Vizamba uses the system's.	无法使用该输出设备，因此 Vizamba 使用系统的输出设备。
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	将 Vizamba 的声音发送到这里。系统保留自己的选择，Vizamba 下次启动时会重新跟随系统。
+USE THIS OUTPUT	使用此输出设备
+IN USE	使用中
+{} is gone, so Vizamba uses the system's output.	{} 已断开，因此 Vizamba 使用系统的输出设备。
+Connect this output to use it.	连接此输出设备即可使用。
+Share my listening for mixes	分享我的收听记录用于混合歌单
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	将你的收藏和播放次数发送到活动服务。其他人只能看到混合歌单选中的歌曲。
+Make mixes from your listening?	要根据你的收听制作混合歌单吗？
+Today's playlist	今日播放列表
+Renews every day.	每天更新。
+The Activity service is too old for mixes.	活动服务版本过旧，不支持混合歌单。
+Mixes need a Navidrome server.	混合歌单需要 Navidrome 服务器。
+Mixes only pick songs from them, if they share.	只有对方分享时，混合歌单才会选用其歌曲。
+Deleted “{}”.	已删除“{}”。
+The layout is back to its default.	布局已恢复默认。
+The queue was replaced.	队列已被替换。
+The rules for keeping songs are switched off too.	保存歌曲的规则也会关闭。
+Every setting goes back to its default. Your login, kept files, playlists, avoided list, own themes, equalizer profiles and window layout stay.	所有设置都会恢复默认。登录信息、已保存的文件、播放列表、回避列表、自己的主题、均衡器配置和窗口布局会保留。
+“{}” stopped early: its file is damaged or incomplete.	“{}”提前停止：文件已损坏或不完整。
+“{}” stopped early. Its copy was incomplete and will be downloaded again.	“{}”提前停止。其副本不完整，将重新下载。
+1 minute ago	1 分钟前
+{} minutes ago	{} 分钟前
+1 hour ago	1 小时前
+{} hours ago	{} 小时前
+1 day ago	1 天前
+{} days ago	{} 天前
+Headset buttons	耳机按键
+What presses of the headset's button do	按下耳机按键时的操作
+Play / pause	播放/暂停
+Favourite	收藏
+Repeat	循环
+One press	按一下
+Two presses	按两下
+Three presses	按三下
+The computer cannot tell a headset's button from a keyboard's play/pause key or the system's media controls, so this is for all of them. With two and three presses set to Nothing, one press acts at once.	电脑无法区分耳机按键与键盘的播放/暂停键或系统的媒体控件，因此这项设置对它们都有效。将按两下和按三下设为“无”时，按一下会立即生效。
+Pet pixel art by	像素宠物绘制者：
+Home albums	主页专辑
+Cards	卡片
+Classic	经典
+How the most played albums look on Home.	最常播放的专辑在主页上的样式。
+Show fewer pinned items	显示较少的固定项目
+Show all {} pinned items	显示全部 {} 个固定项目
+WAVE	波形
+{} files named like music were skipped: they are not music inside.	已跳过 {} 个看似音乐的文件：其内容并不是音乐。
+-90°	-90°
++90°	+90°
+Turn: {}°	旋转：{}°
+Reading the picture…	正在读取图片…
+Saving…	正在保存…
+Drag the picture to move it. Scroll to zoom.	拖动图片可移动。滚动可缩放。
+That file could not be read.	无法读取该文件。
+That is not an ordinary file.	这不是普通文件。
+That picture is larger than 10 MB.	该图片大于 10 MB。
+That file is not a PNG, JPEG, GIF or WebP picture.	该文件不是 PNG、JPEG、GIF 或 WebP 图片。
+That picture has too many pixels (most 8192 a side).	该图片的像素过多（每边最多 8192）。
+That file is not a music file.	该文件不是音乐文件。
+could not keep the picture	无法保存图片
+Pointer light in the accent	指针光使用强调色
+Shuffle cards	随机播放卡片
+How the All songs, Favourites and Surprise me cards look on Home.	“所有歌曲”“收藏”和“随便来点”卡片在主页上的样式。
+Covers in a corner	封面在一角
+Covers all over	封面铺满
+Nothing by {} is in your library yet.	音乐库中还没有 {} 的内容。
+That is not on your server.	你的服务器上没有它。
+Added {} to the queue.	已将 {} 添加到队列。
+There is nothing in it to add.	其中没有可添加的内容。
+Could not get the songs: {}	无法获取歌曲：{}
+Open a link	打开链接
+You are going to leave Vizamba and open this address in your browser.	你将离开 Vizamba，并在浏览器中打开此地址。
+Checking…	正在检查…
+DOWNLOAD UPDATE	下载更新
+Downloading…	正在下载…
+Installing…	正在安装…
+Vizamba {} is available.	Vizamba {} 已可用。
+Your own pet	你自己的宠物
+Your own	自定义
+Add your own pet	添加你自己的宠物
+Choose your pet's picture	选择宠物图片
+Frames: {}	帧数：{}
+Fewer frames	减少帧数
+More frames	增加帧数
+Only a PNG strip of frames or an animated GIF can be a pet.	只有 PNG 帧条或 GIF 动图可以作为宠物。
+That picture is too big.	该图片太大。
+That file could not be read as a picture.	无法将该文件作为图片读取。
+The picture's width does not divide into that many frames.	图片宽度不能被该帧数整除。
+A pet can have at most {} frames.	宠物最多可有 {} 帧。
+A frame can be at most {} pixels a side.	每帧的边长最多为 {} 像素。
+A frame must be at least {} pixels a side.	每帧的边长至少为 {} 像素。
+Nothing is drawn in that picture.	该图片中没有任何内容。
+Your own pet could not be saved, so it stays only until Vizamba closes.	无法保存你的宠物，因此它只会保留到 Vizamba 关闭为止。
+Your own pet is ready.	你自己的宠物已准备好。
+Your own pet was removed.	已移除你自己的宠物。
+A PNG strip with the frames side by side, or an animated GIF: up to {} frames, each up to {} pixels a side. It walks, runs and calls with all of them and rests on the first.	各帧并排的 PNG 图条，或 GIF 动图：最多 {} 帧，每帧边长最多 {} 像素。宠物行走、奔跑和叫时使用所有帧，休息时停在第一帧。
+Reading artists…	正在读取艺术家…
+Reading albums… {} of about {}	正在读取专辑… {} / 约 {}
+Reading albums… {}	正在读取专辑… {}
+Reading songs… {} of about {}	正在读取歌曲… {} / 约 {}
+Reading songs… {}	正在读取歌曲… {}
+Reading playlists and favourites…	正在读取播放列表和收藏…
+{} (going on where it stopped)	{}（从上次停止处继续）
+Syncing the library…	正在同步音乐库…
+Syncing: {} of about {} albums	正在同步：{} / 约 {} 张专辑
+Syncing: {} albums	正在同步：{} 张专辑
+Syncing: {} of about {} songs	正在同步：{} / 约 {} 首歌曲
+Syncing: {} songs	正在同步：{} 首歌曲
+Start radio	开始电台
+Share link	分享链接
+Made for you	为你推荐
+A radio needs a server.	电台需要服务器。
+A radio cannot start from a file on this computer.	无法从这台电脑上的文件开始电台。
+Looking for songs like “{}”…	正在查找与“{}”相似的歌曲…
+Could not start a radio: {}	无法开始电台：{}
+Your server found no songs like “{}”.	服务器没有找到与“{}”相似的歌曲。
+Share links need a server.	分享链接需要服务器。
+A file on this computer cannot be shared as a link.	这台电脑上的文件无法以链接分享。
+Making a link…	正在创建链接…
+Link to “{}” copied: {}	已复制“{}”的链接：{}
+Your server does not offer share links. Switch sharing on in its settings.	服务器未提供分享链接。请在服务器设置中开启分享。
+Your server does not let you make share links.	服务器不允许你创建分享链接。
+Could not make a link: {}	无法创建链接：{}
+The link no longer works.	该链接已失效。
+Could not take the link back: {}	无法撤回链接：{}
+Radio	电台
+1 station	1 个电台
+{} stations	{} 个电台
+Radio needs a server	电台需要服务器
+Your radio stations are kept on your music server.	你的电台保存在音乐服务器上。
+Could not read the stations	无法读取电台
+Your server did not give the stations: {}	服务器未提供电台：{}
+RELOAD	重新加载
+Looking for your stations…	正在查找你的电台…
+No radio stations	没有电台
+Add stations on your server (in Navidrome, under Radios), then reload this page.	请在服务器上添加电台（在 Navidrome 的“电台”中），然后重新加载此页面。
+Reload the stations	重新加载电台
+On air	正在播出
+Internet radio	网络电台
+LIVE	直播
+Live: a station cannot be sought	直播：电台无法快进或快退
+“{}” stopped: {}	“{}”已停止：{}
+“{}” stopped sending.	“{}”已停止播送。
+Leave the party to listen to the radio.	要收听电台，请先离开派对。
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	此地址只能在家中使用。要在外收听，请使用 Tailscale 等 VPN，或通过 HTTPS 访问服务器。
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	此地址只能在家中使用，且未加密。要在外收听，请使用 Tailscale 等 VPN，或通过 HTTPS 访问服务器。
+Reached {} in {} ms, and the login works.	已连接 {}，用时 {} 毫秒，登录正常。
+Reached the server, but it does not accept this user name and password.	可以连接服务器，但它不接受此用户名和密码。
+The server answered, but said: {}	服务器已响应，但提示：{}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	有响应，但不是音乐服务器。请检查地址：可能需要 /navidrome 之类的路径。
+The web server answered with the error {}. Check the address: it may need a path such as /navidrome.	网页服务器返回错误 {}。请检查地址：可能需要 /navidrome 之类的路径。
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	此地址没有响应。它只能在家庭网络中使用：你在家庭网络中吗？在外需要 Tailscale 等 VPN。
+Nothing answered at this address. Check the address, and that the server is running.	此地址没有响应。请检查地址，并确认服务器正在运行。
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	服务器未及时响应。此地址只能在家庭网络中使用：你在家庭网络中吗？在外需要 Tailscale 等 VPN。
+The server did not answer in time. Check the address, and that the server is running.	服务器未及时响应。请检查地址，并确认服务器正在运行。
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	服务器已响应，但其证书不受信任（可能已过期、为自签名或属于其他名称）。
+This address cannot be used: {}	无法使用此地址：{}
+Could not reach the server: {}	无法连接服务器：{}
+TESTING…	正在测试…
+TEST	测试
+NEW SMART PLAYLIST	新建智能播放列表
+EDIT RULES	编辑规则
+Smart playlist	智能播放列表
+Updates itself.	自动更新。
+This server cannot change smart playlists.	此服务器无法更改智能播放列表。
+The server does not let you do that to this playlist.	服务器不允许你对此播放列表执行该操作。
+This playlist is not on the server any more.	此播放列表已不在服务器上。
+The server did not accept these rules.	服务器未接受这些规则。
+Smart playlists need an https address: the server's own login sends your password.	智能播放列表需要 https 地址：服务器自身的登录会发送你的密码。
+The server said: {}	服务器提示：{}
+Album artist	专辑艺术家
+Comment	备注
+File path	文件路径
+File type	文件类型
+Year	年份
+Track number	曲目编号
+Disc number	碟片编号
+Play count	播放次数
+Length (seconds)	时长（秒）
+Bitrate (kbps)	比特率（kbps）
+Beats per minute	每分钟节拍数
+Date added	添加日期
+Date changed	修改日期
+Last played	上次播放
+Date favourited	收藏日期
+Compilation	合辑
+Has a cover	有封面
+Random	随机
+is	是
+is not	不是
+contains	包含
+does not contain	不包含
+starts with	开头是
+ends with	结尾是
+is more than	大于
+is less than	小于
+is between	介于
+is before	早于
+is after	晚于
+was in the last	在最近
+was not in the last	不在最近
+{} is yes	{}为“是”
+{} is no	{}为“否”
+{} is {}	{}是 {}
+{} is not {}	{}不是 {}
+{} does not contain {}	{}不包含 {}
+{} starts with {}	{}开头是 {}
+{} ends with {}	{}结尾是 {}
+{} contains {}	{}包含 {}
+{} is more than {}	{}大于 {}
+{} is less than {}	{}小于 {}
+{} is between {} and {}	{}介于 {} 和 {} 之间
+{} is before {}	{}早于 {}
+{} is after {}	{}晚于 {}
+{} was not in the last {} days	{}不在最近 {} 天内
+{} was in the last {} days	{}在最近 {} 天内
+ and 	，并且
+ or 	，或者
+Songs where {}.	符合以下条件的歌曲：{}。
+Add a rule to say which songs belong.	添加规则，指定包含哪些歌曲。
+random order	随机顺序
+{}, lowest first	{}从低到高
+{}, highest first	{}从高到低
+Sorted by {}.	排序：{}。
+At most {} songs.	最多 {} 首歌曲。
+Add at least one rule.	请至少添加一条规则。
+That is more rules than the editor holds.	规则数量超出编辑器的上限。
+needs a value.	需要填写值。
+is too long.	内容过长。
+needs a number.	需要填写数字。
+starts after it ends.	开始晚于结束。
+needs a date like 2024-03-31.	需要填写 2024-03-31 这样的日期。
+needs a whole number of days, one or more.	需要填写整数天数，至少为一。
+The limit is a whole number, at least one.	上限必须是整数，至少为一。
+Rule {}: {}	规则 {}：{}
+Days	天
+YYYY-MM-DD	YYYY-MM-DD
+From	从
+To	到
+A number	数字
+Value	值
+Yes	是
+No	否
+This rule is not finished.	此规则尚未完成。
+Remove this rule	移除此规则
+HIGHEST FIRST	从高到低
+LOWEST FIRST	从低到高
+Reverse the order	反转顺序
+Remove this sorting	移除此排序
+Rules of “{}”	“{}”的规则
+Rules	规则
+New smart playlist	新建智能播放列表
+Reading the rules…	正在读取规则…
+Only the person who made this playlist can change its rules.	只有创建此播放列表的人才能更改其规则。
+These rules have a group inside a group, or more than the editor shows. They are left as they are.	这些规则包含嵌套的分组，或超出编辑器能显示的内容。它们会保持原样。
+These rules use “{}”, which the editor does not have yet. They are left as they are.	这些规则使用了编辑器尚不支持的“{}”。它们会保持原样。
+The rules of this playlist could not be read. They are left as they are.	无法读取此播放列表的规则。它们会保持原样。
+Songs must follow	歌曲必须符合
+ALL RULES	所有规则
+ANY RULE	任一规则
+Add a rule	添加规则
+Sorted by	排序方式
+Add a sorting	添加排序
+Limit	上限
+SAVING…	正在保存…
+Saved the rules of “{}”.	已保存“{}”的规则。
+{} stopped answering, so the music plays here again.	{} 已停止响应，因此音乐恢复在这里播放。
+Casting a song of your server needs the server.	投放服务器上的歌曲需要连接服务器。
+{} cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	{} 无法通过“{}”访问你的服务器。请在“设置 > 服务器”中使用服务器在你网络中的地址。
+The speaker cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	扬声器无法通过“{}”访问你的服务器。请在“设置 > 服务器”中使用服务器在你网络中的地址。
+Look for speakers and screens on your network (Chromecast and UPnP/DLNA)? This sends searches to your local network, and nothing to the internet.	要在你的网络中查找扬声器和屏幕（Chromecast 和 UPnP/DLNA）吗？这只会向本地网络发送搜索请求，不会向互联网发送任何内容。
+LOOK FOR SPEAKERS	查找扬声器
+Looking for speakers and screens…	正在查找扬声器和屏幕…
+No speakers or screens found. They must be on the same network as this computer.	未找到扬声器或屏幕。它们必须与这台电脑在同一网络中。
+Playing there	正在那里播放
+Paused there	已在那里暂停
+Starting…	正在开始…
+Connected	已连接
+Songs are sent one after another. There is no gapless or crossfade on a speaker.	歌曲会逐首发送。在扬声器上不支持无缝播放和淡入淡出。
+Playing on {}	正在 {} 上播放
+UPnP speaker	UPnP 扬声器
+Speakers and screens	扬声器和屏幕
+Play on speakers and screens on your network	在你网络中的扬声器和屏幕上播放
+Look for speakers on the network	在网络中查找扬声器
+Looks for speakers and screens that Vizamba can play to (Chromecast and UPnP/DLNA) while the list of devices is open. It sends searches to your local network and nothing to the internet.	在设备列表打开时，查找 Vizamba 可以播放到的扬声器和屏幕（Chromecast 和 UPnP/DLNA）。只会向本地网络发送搜索请求，不会向互联网发送任何内容。
+A speaker fetches the song itself, from your server’s address (not “localhost”) or, for a file of this computer, from a small web server that runs only while that song is cast.	扬声器会自行获取歌曲：从你的服务器地址（不能是“localhost”）获取；如果是这台电脑上的文件，则从一个仅在投放该歌曲时运行的小型网页服务器获取。
+The server’s address, your user name and a login token are in the address the speaker is given; on a UPnP speaker they travel over your network unencrypted.	提供给扬声器的地址中包含服务器地址、你的用户名和登录令牌；使用 UPnP 扬声器时，它们会在你的网络中以未加密的方式传输。
+Songs are sent one after another: no gapless, crossfade or equalizer while casting.	歌曲会逐首发送：投放时不支持无缝播放、淡入淡出和均衡器。
+No random numbers to make an address.	没有可用于生成地址的随机数。
+That is not a file.	这不是文件。
+The device closed the connection.	设备关闭了连接。
+The device could not be reached.	无法连接设备。
+The device could not play the song.	设备无法播放这首歌。
+The device could not start its player.	设备无法启动其播放器。
+The device did not answer.	设备没有响应。
+The device did not start its player.	设备没有启动其播放器。
+The device is still starting the song.	设备仍在启动这首歌。
+The device refused the connection.	设备拒绝了连接。
+The device sent something that is not Cast.	设备发送了不属于 Cast 的内容。
+The device stopped answering.	设备已停止响应。
+The file is not there any more.	文件已不存在。
+The speaker cannot do that right now.	扬声器现在无法执行该操作。
+The speaker cannot play this kind of file.	扬声器无法播放此类文件。
+The speaker could not be reached.	无法连接扬声器。
+The speaker could not find the song at its address.	扬声器在该地址找不到歌曲。
+The speaker could not play the song.	扬声器无法播放这首歌。
+The speaker could not reach the address of the song.	扬声器无法访问歌曲的地址。
+The speaker did not answer.	扬声器没有响应。
+The speaker is busy with something else.	扬声器正忙于其他任务。
+The speaker refused the request.	扬声器拒绝了请求。
+The speaker's address is not usable.	扬声器的地址不可用。
+The speaker's answer could not be read.	无法读取扬声器的响应。
+The speaker's answer was not what was expected.	扬声器的响应不符合预期。
+The speaker's answer was too long.	扬声器的响应过长。
+This speaker has no volume control to use.	此扬声器没有可用的音量控制。
+This computer has no network connection to the speaker.	这台电脑与扬声器之间没有网络连接。
+Animated covers	动态封面
+An album's large cover moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	如果专辑封面文件是动图（GIF 或 WebP），大封面会动起来。列表和小封面始终静止。
+Server type	服务器类型
+Find out when connecting	连接时自动识别
+Navidrome or another Subsonic server	Navidrome 或其他 Subsonic 服务器
+The Activity service works with Navidrome and other Subsonic servers only.	活动服务仅支持 Navidrome 和其他 Subsonic 服务器。
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	你的 Jellyfin 服务器不支持活动服务：它需要 Navidrome 或其他 Subsonic 服务器。
+Tells your own server what you are playing now. Switch it off and nothing is sent.	告诉你自己的服务器你正在播放什么。关闭后不会发送任何内容。
+A speaker cannot play songs from a Jellyfin server yet.	扬声器目前还不能播放 Jellyfin 服务器上的歌曲。
+Bars	柱状
+Wave	波形
+Circle	圆环
+Mirror	镜像
+Ripples	涟漪
+Spectrogram	频谱图
+Dots	点阵
+Terrain	地形
+Particles	粒子
+Horizon	地平线
+Pool	水池
+Layers	层叠
+Vortex	漩涡
+Show the visualizer	显示可视化效果
+Show the lyrics	显示歌词
+Full screen visualizer	全屏可视化效果
+Vizamba was updated to version {}.	Vizamba 已更新到版本 {}。
+Open Settings	打开设置
+Scroll up a page	向上滚动一页
+Scroll down a page	向下滚动一页
+Go to the top	转到顶部
+Go to the bottom	转到底部
+Quit Vizamba	退出 Vizamba
+Forward	前进
+Pages	页面
+move around outside Edit Mode	在编辑模式之外移动
+CONNECTING…	正在连接…
+Using {} as {}	正在使用 {}，用户 {}
+Motion	动效
+Colour	颜色
+Select widget to the left	选择左侧的小组件
+Select widget to the right	选择右侧的小组件
+Select widget above	选择上方的小组件
+Select widget below	选择下方的小组件
+Move widget left	将小组件左移
+Move widget right	将小组件右移
+Move widget up	将小组件上移
+Move widget down	将小组件下移
+Eat bar row (panel)	吞并播放栏所在行（面板）
+Eat left (bar) / eat bar row (panel)	向左吞并（播放栏）/ 吞并播放栏所在行（面板）
+Eat right (bar) / eat bar row (panel)	向右吞并（播放栏）/ 吞并播放栏所在行（面板）
+Pull the left edge in (bar) / stop eating	收回左边缘（播放栏）/ 停止吞并
+Pull the right edge in (bar) / stop eating	收回右边缘（播放栏）/ 停止吞并
+Stop eating the bar row	停止吞并播放栏所在行
+Cancel drag / close popup / leave	取消拖动 / 关闭弹窗 / 离开
+Apply layout and leave Edit Mode	应用布局并退出编辑模式
+Delete selected widget	删除所选小组件
+Enter / leave Edit Mode	进入 / 退出编辑模式
+Undo the last layout change	撤销上一次布局更改
+Redo it	重做
+Play / pause (hold: 2x speed)	播放 / 暂停（按住：2x 速度）
+Rewind 5 s	后退 5 秒
+Forward 5 s	快进 5 秒
+Next song	下一首歌曲
+Previous song	上一首歌曲
+Volume up	调高音量
+Volume down	调低音量
+Show / hide lyrics	显示 / 隐藏歌词
+Zoom in	放大
+Zoom out	缩小
+Zoom: back to 100%	缩放：恢复 100%
+Select	选择
+pick a widget	选择一个小组件
+Move	移动
+move the selected widget	移动所选小组件
+Eat	吞并
+eat the widget next to it, in the direction you press	按所按方向吞并旁边的小组件
+Eat itself	自身收缩
+the widget retreats the way you press (→ pulls its left edge in)	小组件向所按方向收缩（→ 会收回左边缘）
+outside Edit Mode: Space taps play/pause, holds 2x	编辑模式之外：轻按空格播放/暂停，按住为 2x
+View	视图
+everything on screen, bigger or smaller	放大或缩小屏幕上的所有内容
+Other	其他
+finish, delete, undo and redo, enter Edit Mode	完成、删除、撤销与重做、进入编辑模式
+{} is already used by “{}”, so “{}” did not get it.	{} 已被“{}”使用，因此“{}”未能使用它。
+{} is already used by “{}”.	{} 已被“{}”使用。
+The activity service cannot be reached.	无法连接活动服务。
+No matches	没有匹配项
+Browse albums	浏览专辑
+Browse songs	浏览歌曲
+No most played albums yet	还没有最常播放的专辑
+Make one to keep songs together.	创建一个来收集歌曲。
+Nothing added yet	尚未添加任何内容
+No artists yet	还没有艺术家
+Nothing ranked yet	还没有排行
+Add them back to fill your Home page.	重新添加它们，让主页丰富起来。
+No favourites yet	还没有收藏
+Add songs from any song’s menu.	可从任意歌曲的菜单中添加歌曲。
+Nothing here yet	这里还没有内容
+CONNECT A SERVER	连接服务器
+SHOW EVERYONE	显示所有人
+People who follow you show up here.	关注你的人会显示在这里。
+Follow people from the list of who is listening.	从正在收听的人员列表中关注他人。
+They show up here.	他们会显示在这里。
+What you play most shows up here.	你最常播放的内容会显示在这里。
+Your library shows here once you connect.	连接后，你的音乐库会显示在这里。
+A song shows up here once you have listened to half of it.	歌曲听过一半后会显示在这里。
+The queue is empty	队列为空
+Play a song, or add one with Add to queue.	播放一首歌，或通过“添加到队列”添加。
+SET ITS ADDRESS	设置其地址
+Updates and invitations show up here.	更新和邀请会显示在这里。
+Nothing kept offline yet	还没有离线保存的内容
+The download icon on an album keeps it.	点击专辑上的下载图标即可保存。
+Choose another filter, or show them all.	选择其他筛选条件，或显示全部。
+artist	艺术家
+album	专辑
+song	歌曲
+Stop avoiding this {}	不再回避此{}
+Avoid this {}: it is never suggested	回避此{}：永不推荐
+Version {} is available. This copy cannot update itself.	版本 {} 已可用。此副本无法自行更新。
+RELEASES PAGE	版本发布页面
+under {}	位于{}下方
+Library: {}	音乐库：{}
+{} at a time	每次 {} 首
+A random album	随机专辑
+Keep these songs offline	离线保存这些歌曲
+{} min	{} 分钟
+by {}	作者：{}
+Songs you add are replaced. KEEP saves a copy.	你添加的歌曲会被替换。“保留”可保存一份副本。
+Disc {}	碟片 {}
+All genres	所有流派
+From {}	来自 {}
+Try again	重试
+{} times	{} 次
+{} of 5	{}/5
+Go to {}	转到 {}
+Avoid {}	回避 {}
+“{}” is already kept.	“{}”已保存。
+Making today's playlist…	正在制作今日播放列表…
+There is nothing to make today's playlist from yet.	目前还没有内容可用于制作今日播放列表。
+NO THANKS	不，谢谢
+Stop sharing your listening for mixes?	要停止分享用于混合歌单的收听记录吗？
+SWITCH OFF	关闭
+Today's playlist is deleted, and the Activity service forgets what you shared.	今日播放列表会被删除，活动服务也会清除你分享的内容。
+{} back in the queue.	{} 已放回队列。
+Connected: {}	已连接：{}
+No music files were found in {}.	在 {} 中未找到音乐文件。
+Playing “{}”.	正在播放“{}”。
+Rated “{}” {} of 5.	已将“{}”评为 {}/5。
+The equalizer is set to “{}”.	均衡器已设为“{}”。
+Notifications cleared.	已清除通知。
+{} songs in it are avoided. Play them too, or leave them out?	其中有 {} 首歌曲已被回避。要一并播放，还是跳过它们？
+1 song of “{}” is in the queue. Remove it from the queue?	队列中有“{}”的 1 首歌曲。要将它从队列移除吗？
+{} songs of “{}” are in the queue. Remove them from the queue?	队列中有 {} 首来自“{}”的歌曲。要将它们从队列移除吗？
+Your login, kept files, playlists, avoided list, own themes, equalizer profiles, Activity address, music folder and window layout stay.	登录信息、已保存的文件、播放列表、回避列表、自己的主题、均衡器配置、活动服务地址、音乐文件夹和窗口布局会保留。
+Restarting stops the music.	重新启动会停止音乐。
+Forgot “{}”.	已忘记“{}”。
+FORGET	忘记
+Forget this output	忘记此输出设备
+Takes it out of the list, with its own settings.	将它连同其单独设置从列表中移除。
+This session is logged in through the VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS environment variables. Connect or Disconnect here makes the app ignore them from now on.	本次会话通过环境变量 VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS 登录。在此处连接或断开连接后，应用将不再使用这些变量。
+1 result left out because you avoid it. You can also check the avoided list:	有 1 个结果因你回避而未显示。你也可以查看回避列表：
+{} results left out because you avoid them. You can also check the avoided list:	有 {} 个结果因你回避而未显示。你也可以查看回避列表：
+Zoom {}%	缩放 {}%
+The last theme cannot be deleted.	无法删除最后一个主题。
+1 month	1 个月
+Tight	紧凑
+Loose	宽松
+Flat	平直
+Bass boost	低音增强
+Treble boost	高音增强
+Vocal	人声
+Rock	摇滚
+Electronic	电子
+Acoustic	原声
+Loudness	响度
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks. Settings > Online can change this.	将你的收藏和播放次数发送到活动服务。其他人只能看到混合歌单选中的歌曲。可在“设置 > 在线”中更改。
+Clear the queue	清空队列
+Shortcut {} removed from “{}”.	已从“{}”移除快捷键 {}。
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	其他人看不到你：活动服务中的此选项已在另一台设备上关闭。请在此处关闭再打开，以重新分享。
+Until the light	直到天亮
+Avoided: you avoid {}	已回避：你回避了 {}
+FOCUS MODE > {}	专注模式 > {}
+Keys: {} select, Shift + key moves. More under Info and Shortcuts in the bar above.	按键：{} 用于选择，Shift + 按键用于移动。更多内容见上方栏中的“信息”和“快捷键”。
+Sends the artist's name (and its MusicBrainz id, if the server has one) to {}	将艺术家的名字（以及服务器上的 MusicBrainz ID，如果有）发送到 {}
+Stop avoiding {}	不再回避 {}
+Nothing is playing. Type a song, album or artist to play one.	当前没有播放。输入歌曲、专辑或艺术家即可播放。
+The prohibit icon on an artist or an album page, and Avoid in a song's menu, add to this list.	艺术家或专辑页面上的禁止图标，以及歌曲菜单中的“回避”，都会添加到此列表。
+Suggested to you	推荐给你的内容
+Parties need the activity service	派对需要活动服务
+Open “{}”	打开“{}”
+Listening	正在收听
+Vizamba {} is ready. Restarting stops the music.	Vizamba {} 已准备就绪。重新启动会停止音乐。
+QUIT	退出
+Vizamba cannot open its database, so it cannot start. Details are in the log file: {}	Vizamba 无法打开其数据库，因此无法启动。详情见日志文件：{}
+arrows	方向键
+{} (installed)	{}（已安装）
+working	正常
+System media controls and media keys: {}	系统媒体控件和媒体键：{}
+KRunner (KDE's search, Alt+Space): {}	KRunner（KDE 的搜索，Alt+空格）：{}
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Esc	Esc
+Space	空格
+Page Up	Page Up
+Page Down	Page Down
+Home (key)	Home
+End	End
+Enter (key)	Enter
+Delete (key)	Delete
+Give the profile a name.	请为配置命名。
+That name belongs to a built-in profile. Choose another name.	该名称属于内置配置。请换一个名称。
+{} and {}	{} 和 {}
+Settings were unreadable ({}); the old file was kept as {}	无法读取设置（{}）；旧文件已保留为 {}
+Settings were unreadable ({}); {} is left as it is and nothing is saved until Vizamba starts again	无法读取设置（{}）；{} 保持原样，在 Vizamba 重新启动之前不会保存任何内容
+Shuffle on or off	打开或关闭随机播放
+Set the volume	设置音量
+Search Vizamba: type a song, an album or an artist	在 Vizamba 中搜索：输入歌曲、专辑或艺术家
+Search Vizamba for “{}”	在 Vizamba 中搜索“{}”
+Search Vizamba for :q:	在 Vizamba 中搜索 :q:
+Control Vizamba and play songs, albums and artists from your library	控制 Vizamba，播放音乐库中的歌曲、专辑和艺术家
+KRunner is for KDE on Linux	KRunner 仅用于 Linux 上的 KDE
+Open in Vizamba	在 Vizamba 中打开
+Music player for your OpenSubsonic server	适用于 OpenSubsonic 服务器的音乐播放器
+there is no home folder	没有主文件夹
+could not write to {}: {}	无法写入 {}：{}
+not available on this system	此系统不支持
+could not create the helper window	无法创建辅助窗口
+Windows refused the media session ({})	Windows 拒绝了媒体会话（{}）
+could not enable the buttons ({})	无法启用按键（{}）
+no answer from the media thread	媒体线程没有响应
+paused	已暂停
+playing	正在播放
+{} · {} / {} s · queue {} · downloading {} · waiting {} · output {}	{} · {} / {} 秒 · 队列 {} · 下载中 {} · 等待中 {} · 输出 {}

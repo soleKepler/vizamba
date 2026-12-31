@@ -1,0 +1,21 @@
+/target
+*.redb
+*.sqlite*
+.env
+
+# Test music (never commit songs) and local build output
+testFiles/
+testFiles-mixed/
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.wav
+
+# Keys
+*.key
+*.pem
+eval-data/
+# The app's own sounds are part of the program (both apps build them in).
+!crates/vizamba-app/assets/sounds/*.wav
+!android/app/src/main/res/raw/sfx_*.wav

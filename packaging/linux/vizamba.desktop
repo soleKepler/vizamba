@@ -1,0 +1,19 @@
+[Desktop Entry]
+Type=Application
+Name=Vizamba
+Comment=Music player for your OpenSubsonic server
+Comment[tr]=OpenSubsonic sunucun için müzik çalar
+Comment[de]=Musikplayer für deinen OpenSubsonic-Server
+Comment[es]=Reproductor de música para tu servidor OpenSubsonic
+Comment[fr]=Lecteur de musique pour votre serveur OpenSubsonic
+Comment[pt]=Player de música para o seu servidor OpenSubsonic
+Comment[ru]=Музыкальный плеер для вашего сервера OpenSubsonic
+Comment[ar]=مشغّل موسيقى لخادم OpenSubsonic الخاص بك
+Comment[zh]=适用于 OpenSubsonic 服务器的音乐播放器
+Comment[ja]=OpenSubsonic サーバー用のミュージックプレーヤー
+Comment[hi]=आपके OpenSubsonic सर्वर के लिए म्यूज़िक प्लेयर
+Exec=vizamba
+Icon=vizamba
+Categories=AudioVideo;Audio;Player;
+Terminal=false
+StartupWMClass=vizamba

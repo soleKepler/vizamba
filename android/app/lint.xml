@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Media3 marks most of the player API unstable; the app uses it on purpose, everywhere. -->
+    <issue id="UnsafeOptInUsageError">
+        <option name="opt-in" value="androidx.media3.common.util.UnstableApi" />
+    </issue>
+    <!-- False positives: every produceState it names does assign `value` (Compose's check against Kotlin 2.0). -->
+    <issue id="ProduceStateDoesNotAssignValue" severity="ignore" />
+</lint>

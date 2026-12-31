@@ -1,0 +1,1083 @@
+1 hour	1 saat
+15 minutes	15 dakika
+30 minutes	30 dakika
+45 minutes	45 dakika
+A button over the page that opens the queue, lyrics, visualizer, equalizer or party.	Sayfanın üstünde kuyruğu, sözleri, görselleştiriciyi, ekolayzırı ya da partiyi açan bir düğme.
+Accent	Vurgu
+Accept	Kabul et
+Acoustic	Akustik
+Activity service	Etkinlik hizmeti
+Add to favourites	Favorilere ekle
+Add to the queue	Kuyruğa ekle
+Address	Adres
+Albums	Albümler
+Apply	Uygula
+Artists	Sanatçılar
+Back	Geri
+Background: {0}	Arka plan: {0}
+Bass boost	Bas yükseltme
+Block	Engelle
+Block {0}	{0} kişisini engelle
+Block {0}?	{0} engellensin mi?
+Blocked people	Engellenen kişiler
+Cancel	Vazgeç
+Change folder	Klasörü değiştir
+Check for updates	Güncellemeleri denetle
+Checking…	Denetleniyor…
+Choose folder	Klasör seç
+Clear	Temizle
+Clear the queue	Kuyruğu temizle
+Clear the queue?	Kuyruk temizlensin mi?
+Playback stops and every song leaves the queue.	Çalma durur ve bütün şarkılar kuyruktan çıkar.
+Clear the search	Aramayı temizle
+Close the player	Oynatıcıyı kapat
+Connect	Bağlan
+Connect a server	Sunucu bağla
+Connected.	Bağlandı.
+Could not play “{0}”. Is it kept offline, and is the server reachable?	“{0}” çalınamadı. Çevrimdışı tutuluyor mu, sunucuya ulaşılabiliyor mu?
+Could not play “{0}”: {1}	“{0}” çalınamadı: {1}
+Custom	Özel
+Decline	Reddet
+Default	Varsayılan
+Disconnect	Bağlantıyı kes
+Disconnect from this server?	Bu sunucuyla bağlantı kesilsin mi?
+Downloading…	İndiriliyor…
+Downloads on Wi-Fi only	İndirmeler yalnız Wi-Fi'de
+Electronic	Elektronik
+End of this song	Bu şarkının sonu
+Equalizer	Ekolayzır
+Equalizer · {0}	Ekolayzır · {0}
+Favourite	Favori
+Favourites	Favoriler
+Flat	Düz
+Follow	Takip et
+Follow someone in Listening first.	Önce Dinleyenler'den birini takip et.
+Following {0} (the DJ)	{0} takip ediliyor (DJ)
+Go to the album	Albüme git
+Go to the artist	Sanatçıya git
+Hide the shortcut	Kısayolu gizle
+Home	Ana sayfa
+I'll add a server later	Sunucuyu sonra eklerim
+Installing…	Kuruluyor…
+Invite someone you follow	Takip ettiğin birini davet et
+Keep offline	Çevrimdışı tut
+Kept offline	Çevrimdışı tutuluyor
+Kept songs and covers wait for Wi-Fi instead of using mobile data.	Tutulan şarkılar ve kapaklar mobil veri yerine Wi-Fi'yi bekler.
+LYRICS	SÖZLER
+Large	Büyük
+Leave the party	Partiden ayrıl
+Let go	Bırak
+Let go of the offline copy	Çevrimdışı kopyayı bırak
+Library	Kitaplık
+Library updated.	Kitaplık güncellendi.
+Listening	Dinleyenler
+Local	Yerel
+Looking for a newer version…	Daha yeni bir sürüm aranıyor…
+Looking for lyrics…	Sözler aranıyor…
+Loudness	Yüksek ses
+Lyrics	Sözler
+Lyrics from LRCLIB	LRCLIB'den sözler
+Make the DJ	DJ yap
+Medium	Orta
+More	Daha fazla
+Most played artists	En çok dinlenen sanatçılar
+Most played genres	En çok dinlenen türler
+Music on this phone	Bu telefondaki müzik
+NOW PLAYING	ŞİMDİ ÇALIYOR
+Next	Sonraki
+No lyrics for this song.	Bu şarkının sözü yok.
+No lyrics from your server. Switch on Lyrics from LRCLIB in Settings > Online to look online.	Sunucundan söz gelmedi. İnternette aramak için Ayarlar > Çevrimiçi bölümünden LRCLIB'den sözleri aç.
+No lyrics for this file. Switch on Lyrics from LRCLIB in Settings > Online to look online.	Bu dosyanın sözü yok. İnternette aramak için Ayarlar > Çevrimiçi bölümünden LRCLIB'den sözleri aç.
+No server is connected. Music files on this phone play without one.	Bağlı sunucu yok. Bu telefondaki müzik dosyaları sunucusuz çalar.
+Nobody is listening right now.	Şu an kimse dinlemiyor.
+Nothing shared. Their liked songs and playlists stay private.	Paylaşılan bir şey yok. Beğendiği şarkılar ve çalma listeleri gizli kalır.
+Online activity	Çevrimiçi etkinlik
+Open profile	Profili aç
+Open {0}	{0} öğesini aç
+PARTY	PARTİ
+Party	Parti
+Password	Parola
+Pause	Duraklat
+Paused · {0}	Duraklatıldı · {0}
+Pick the folder your music files are in. Vizamba reads them where they are and plays them without a server.	Müzik dosyalarının olduğu klasörü seç. Vizamba onları olduğu yerde okur ve sunucusuz çalar.
+Play	Çal
+Play next	Sıradaki olarak çal
+Playback stops in {0}.	Çalma {0} sonra duracak.
+Playback stops when this song ends.	Çalma bu şarkı bitince duracak.
+Playlists	Çalma listeleri
+Popup size: {0}	Açılır pencere boyutu: {0}
+Previous	Önceki
+Profile	Profil
+QUEUE	KUYRUK
+Queue	Kuyruk
+React	Tepki ver
+Reading the folder…	Klasör okunuyor…
+Reading your library	Kitaplığın okunuyor
+Reading your library…	Kitaplığın okunuyor…
+Remove from favourites	Favorilerden çıkar
+Remove from the party	Partiden çıkar
+Remove from the queue	Kuyruktan çıkar
+Removed “{0}”	“{0}” çıkarıldı
+Repeat	Tekrarla
+Reset	Sıfırla
+Rock	Rock
+Scan again	Yeniden tara
+Search	Ara
+Send	Gönder
+Shortcut options	Kısayol seçenekleri
+Show the cover	Kapağı göster
+Show the lyrics	Sözleri göster
+Show the queue	Kuyruğu göster
+Show the visualizer	Görselleştiriciyi göster
+Shrink to the shortcut	Kısayola küçült
+Shuffle	Karıştır
+Sleep timer	Uyku zamanlayıcısı
+Small	Küçük
+Songs	Şarkılar
+Songs on this phone: {0} MB	Bu telefondaki şarkılar: {0} MB
+Songs that are not kept were removed.	Tutulmayan şarkılar silindi.
+Songs you star appear here.	Yıldızladığın şarkılar burada görünür.
+Vizamba is up to date.	Vizamba güncel.
+Vizamba {0}	Vizamba {0}
+Start a party	Parti başlat
+Stop following	Takibi bırak
+Switched off.	Kapatıldı.
+Sync library	Kitaplığı eşitle
+Tell the service what you play, so others can see it.	Servise ne çaldığını bildir, başkaları görebilsin.
+The Activity service	Etkinlik hizmeti
+Treble boost	Tiz yükseltme
+Turn off	Kapat
+Unblock	Engeli kaldır
+Undo	Geri al
+Updates	Güncellemeler
+User name	Kullanıcı adı
+Version {0} is out.	{0} sürümü çıktı.
+Visualizer	Görselleştirici
+Vocal	Vokal
+Waiting for Wi-Fi to download it.	İndirmek için Wi-Fi bekleniyor.
+When the server has none, or none with times. Sends the title and artist to lrclib.net.	Sunucuda yoksa ya da zamanlı yoksa. Başlığı ve sanatçıyı lrclib.net'e gönderir.
+Widget shortcut	Widget kısayolu
+album	albüm
+albums	albüm
+artist	sanatçı
+artists	sanatçı
+now	şimdi
+song	şarkı
+songs	şarkı
+this song	bu şarkı
+{0} invites you to a party	{0} seni bir partiye davet ediyor
+{0} is blocked. Unblock in Profile.	{0} engellendi. Engeli Profil'den kaldır.
+Added to the queue	Kuyruğa eklendi
+Playing next	Sıradaki olarak çalacak
+Appearance	Görünüm
+Following	Takip edilenler
+Open Settings	Ayarlar’ı aç
+Server	Sunucu
+Settings	Ayarlar
+Vizamba	Vizamba
+The shortcut is hidden. Switch it on in Settings.	Kısayol gizlendi. Ayarlar'dan yeniden aç.
+This phone	Bu telefon
+VISUALIZER	GÖRSELLEŞTİRİCİ
+Your library is empty. Connect a server in Settings, or play music files from Library > Local.	Kitaplığın boş. Ayarlar'dan bir sunucuya bağlan ya da Kitaplık > Yerel'den müzik dosyaları çal.
+{0} d	{0} g
+{0} h	{0} sa
+{0} min	{0} dk
+A random album	Rastgele bir albüm
+All songs	Tüm şarkılar
+Gradients	Renk geçişleri
+Keep these songs offline	Bu şarkıları çevrimdışı tut
+Most played albums	En çok çalınan albümler
+Most played songs	En çok çalınan şarkılar
+Play these songs	Bu şarkıları çal
+Recently added	Son eklenenler
+Show all	Tümünü göster
+Shuffle these songs	Bu şarkıları karıştır
+Surprise me	Beni şaşırt
+{0} plays	{0} çalma
+Set the service's address first.	Önce hizmetin adresini gir.
+Downloading {0} of {1}	{1} içinden {0} indiriliyor
+Waiting for Wi-Fi	Wi-Fi bekleniyor
+{0} of {1}	{0} / {1}
+{0} of {1} · waiting for Wi-Fi	{1} içinden {0} · Wi-Fi bekleniyor
+Artists, albums, songs, lyrics	Sanatçı, albüm, şarkı, söz
+Nothing found	Bir şey bulunamadı
+Try fewer words, or a line from the song's lyrics.	Daha az kelime dene ya da şarkının sözlerinden bir satır yaz.
+All	Tümü
+Recent searches	Son aramalar
+Remove	Kaldır
+Lyrics are not gathered. Switch it on in Settings to search them.	Sözler toplanmıyor. Aramak için Ayarlar'dan aç.
+Lyrics are still being gathered: {0} of {1} songs.	Sözler hâlâ toplanıyor: {1} şarkının {0} tanesi.
+{0} matches	{0} eşleşme
+{0}	{0}
+Plays	Çalma
+Liked songs	Beğenilen şarkılar
+Play some songs and what you listen to most appears here.	Biraz şarkı çal; en çok dinlediklerin burada görünür.
+Search in lyrics	Şarkı sözlerinde ara
+Asks your server for the lyrics of your songs, a few at a time in the background, and keeps them on the phone so a line of a song finds it. Lyrics wait for Wi-Fi when downloads do.	Sunucundan şarkı sözlerini arka planda azar azar ister ve telefonda saklar; böylece bir söz satırı şarkıyı bulur. İndirmeler Wi-Fi bekliyorsa sözler de bekler.
+From the activity service	Etkinlik hizmetinden
+Counted on this phone	Bu telefonda sayıldı
+Play liked songs	Beğenilen şarkıları çal
+Shuffle liked songs	Beğenilen şarkıları karıştır
+Online activity is on	Çevrimiçi etkinlik açık
+Set the activity service's address in Settings first.	Önce Ayarlar'da etkinlik hizmetinin adresini gir.
+Top artists	En çok dinlenen sanatçılar
+On this server	Bu sunucuda
+Not listening	Dinlemiyor
+Now playing	Şimdi çalıyor
+Edit mode	Düzenleme modu
+Open	Aç
+{0} invites you to a party.	{0} seni bir partiye davet ediyor.
+Later	Sonra
+Artist	Sanatçı
+Album	Albüm
+Playlist	Çalma listesi
+Show fewer	Daha az göster
+Nothing here yet	Burada henüz bir şey yok
+This artist has no albums or songs in your library.	Bu sanatçının kitaplığında albümü ya da şarkısı yok.
+Add	Ekle
+Done	Bitti
+Add a place to the bar	Çubuğa bir yer ekle
+Place {0} of {1}	{1} yerden {0}. yer
+In the bar	Çubukta
+Swap	Değiştir
+Move left	Sola taşı
+Move right	Sağa taşı
+Remove from the bar	Çubuktan kaldır
+The bar keeps at least {0} places.	Çubukta en az {0} yer kalır.
+Pick something to play	Çalmak için bir şey seç
+Shuffle all songs	Tüm şarkıları karıştır
+Liked	Beğenilenler
+Equalizer off	Ekolayzır kapalı
+{0} in the party	Partide {0} kişi
+{0} listening now	Şu an {0} kişi dinliyor
+Nobody is listening	Kimse dinlemiyor
+DJ: {0}	DJ: {0}
+Not connected	Bağlı değil
+Open the app to connect to the Activity service	Etkinlik hizmetine bağlanmak için uygulamayı aç
+Nothing to play yet. Connect a server in the app.	Çalacak bir şey yok. Uygulamada bir sunucuya bağlan.
+The camera is needed to read the code	Kodu okumak için kamera gerekli
+Vizamba uses it only on this screen to read the code from your computer. Nothing it sees is kept or sent.	Vizamba kamerayı yalnızca bu ekranda bilgisayarındaki kodu okumak için kullanır. Gördüğü hiçbir şey saklanmaz ya da gönderilmez.
+Ask again	Tekrar iste
+Scan the code	Kodu tara
+That code is not a Vizamba login. On your computer: Settings > Server > QR code for your phone.	Bu kod bir Vizamba girişi değil. Bilgisayarında: Ayarlar > Sunucu > Telefonun için QR kodu.
+On your computer open Settings > Server and press QR CODE FOR YOUR PHONE, then hold this camera over it.	Bilgisayarında Ayarlar > Sunucu'yu aç, TELEFONUN İÇİN QR KODU'na bas, sonra kamerayı koda tut.
+A server is already connected. Disconnect in Settings first to sign in with a code.	Zaten bir sunucuya bağlısın. Kodla giriş için önce Ayarlar'dan bağlantıyı kes.
+Allow the camera	Kameraya izin ver
+Sign in a computer	Bilgisayarda oturum aç
+That code is a login for this phone. Scan the one a computer shows when it asks to sign in.	Bu kod bu telefon için bir giriş. Bir bilgisayarın giriş isterken gösterdiği kodu tara.
+That code uses another Activity service ({0}); this phone uses {1}.	Bu kod başka bir Etkinlik hizmeti kullanıyor ({0}); bu telefon {1} kullanıyor.
+The computer will be signed in to {0} as {1}. It gets your password, through the Activity service, sealed so that only that computer can read it.	Bilgisayar {0} sunucusuna {1} olarak girecek. Parolan Etkinlik hizmeti üzerinden, yalnızca o bilgisayarın okuyabileceği şekilde mühürlenerek ona gider.
+That code signs a computer in. Sign in on this phone first, then scan it from Profile > Settings > Server.	Bu kod bir bilgisayarda oturum açar. Önce bu telefonda giriş yap, sonra Profil > Ayarlar > Sunucu'dan tara.
+Scan the code the computer shows when it asks to sign in with a phone.	Bilgisayarın telefonla giriş isterken gösterdiği kodu tara.
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	Dikkat: bu adres https değil, http. Giriş belirteci dahil her şey yolda okunabilir. Sunucu kendi ağında değilse https kullan.
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your phone's encrypted storage, not in a file.	Navidrome, diğer OpenSubsonic sunucuları ve Jellyfin ile çalışır. Parola bir dosyada değil, telefonunun şifreli depolamasında tutulur.
+Phone's language	Telefonun dili
+Connect to your music server to get started.	Başlamak için müzik sunucuna bağlan.
+Language	Dil
+Sign in with a code	Kodla giriş
+Scan the code a computer shows: your phone sends it this login, so nothing is typed there.	Bir bilgisayarın gösterdiği kodu tara: telefonun bu girişi ona gönderir, orada hiçbir şey yazılmaz.
+Computer	Bilgisayar
+Phone	Telefon
+Your other device	Diğer cihazın
+{0} is not there any more.	{0} artık orada değil.
+Could not reach your other device: {0}	Diğer cihazına ulaşılamadı: {0}
+Asked {0} for its music.	{0} cihazından müziği istendi.
+{0} sent its music here.	{0} müziğini buraya gönderdi.
+Play “{0}” on	“{0}” şurada çalsın
+Play on another device	Başka bir cihazda çal
+The Activity service needs version 0.4.0 or newer for this.	Bunun için Etkinlik hizmetinin 0.4.0 ya da daha yeni sürümü gerekli.
+No other device is here. Open Vizamba on your computer, signed in as you.	Başka cihaz yok. Bilgisayarında Vizamba’yı kendi hesabınla aç.
+Nothing playing	Çalan bir şey yok
+Paused: {0}	Duraklatıldı: {0}
+Play there	Orada çal
+Play here	Burada çal
+Your devices	Cihazların
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	Müziği bilgisayarın ve telefonun arasında taşı. Bu cihazın adını ve çalan şarkıyı, Çevrimiçi etkinlik kapalıyken de, Etkinlik hizmetine gönderir; yalnızca kendi hesabın görür.
+Show this device to my other devices	Bu cihazı diğer cihazlarıma göster
+Name of this device	Bu cihazın adı
+Play on…	Şurada çal…
+Nothing is playing here.	Burada çalan bir şey yok.
+Music files on this phone cannot move to another device.	Bu telefondaki müzik dosyaları başka bir cihaza taşınamaz.
+Sent your music to {0}.	Müziğin {0} cihazına gönderildi.
+If it does not start, open Vizamba there.	Başlamazsa orada Vizamba’yı aç.
+{0} songs stayed here (music files, or over 200).	{0} şarkı burada kaldı (müzik dosyaları ya da 200’ün üstü).
+Nothing came from {0}.	{0} cihazından bir şey gelmedi.
+Looking for your devices…	Cihazların aranıyor…
+Sent. Press Connect on the computer.	Gönderildi. Bilgisayarda Bağlan’a bas.
+Sent “{0}” to {1}.	“{0}” şarkısı {1} cihazına gönderildi.
+Tap to play it.	Çalmak için dokun.
+Player bar animation	Oynatıcı çubuğu animasyonu
+Aurora	Kutup ışığı
+Orbit	Yörünge
+Waves	Dalgalar
+Breathe	Nefes
+Activity	Etkinlik
+Activity and lookups on the internet	Etkinlik ve internet sorguları
+Bottom bar places	Alt çubuk yerleri
+Changelog	Değişiklik günlüğü
+Choose a folder of music files on this phone and play them without a server.	Bu telefonda bir müzik klasörü seç ve sunucu olmadan çal.
+Choose which pages the bar at the bottom leads to.	Alttaki çubuğun hangi sayfalara götüreceğini seç.
+Colour and motion	Renk ve hareket
+Colour behind the mini player.	Mini oynatıcının arkasındaki renk.
+Connect to a server first.	Önce bir sunucuya bağlan.
+Connection	Bağlantı
+Connection, sign-in codes and your devices	Bağlantı, giriş kodları ve cihazların
+Defaults restored.	Varsayılanlar geri yüklendi.
+Downloads	İndirmeler
+Edit the bar	Çubuğu düzenle
+Fetching your library from the server	Kitaplığını sunucudan alma
+Glow strength	Parıltı gücü
+Glows, the player bar and the widget shortcut	Parıltılar, oynatıcı çubuğu ve widget kısayolu
+How strong the player bar's colour is.	Oynatıcı çubuğundaki rengin gücü.
+How the colour behind the player bar moves.	Oynatıcı çubuğunun arkasındaki rengin nasıl hareket ettiği.
+Include the Activity service	Etkinlik hizmetini ekle
+Information lookups	Bilgi sorguları
+Keep the screen on in the player	Oynatıcıda ekranı açık tut
+Library sync	Kitaplık eşitleme
+Library sync, offline files and music on this phone	Kitaplık eşitleme, çevrimdışı dosyalar ve telefondaki müzik
+Local music	Yerel müzik
+Move music between your own devices	Müziği kendi cihazların arasında taşı
+Moving colour	Hareketli renk
+Animations	Animasyonlar
+Things move to their new place instead of jumping.	Öğeler yerlerine sıçramak yerine kayarak geçer.
+Music files on this phone	Bu telefondaki müzik dosyaları
+Music sources	Müzik kaynakları
+Needs the Activity service: set its address under Online > Activity.	Etkinlik hizmeti gerekir: adresini Çevrimiçi > Etkinlik altında ayarla.
+New versions of Vizamba	Vizamba'nın yeni sürümleri
+Offline files	Çevrimdışı dosyalar
+Online	Çevrimiçi
+Open Local music	Yerel müziği aç
+Page glows	Sayfa parıltıları
+Pass a login between your computer and phone	Girişi bilgisayarın ve telefonun arasında aktar
+Playback	Oynatma
+Player bar glow	Oynatıcı çubuğu parıltısı
+Previous versions	Önceki sürümler
+Restore defaults	Varsayılanlara dön
+Room for songs and how they are downloaded	Şarkılar için yer ve nasıl indirildikleri
+Screen	Ekran
+Searching in lyrics	Sözlerde arama
+Signed in as {0}	{0} olarak giriş yapıldı
+Sound and what happens by itself	Ses ve kendiliğinden olanlar
+Sound quality	Ses kalitesi
+Storage	Depolama
+Switch Moving colour on to choose one.	Seçmek için “Hareketli renk” ayarını aç.
+Switch Player bar glow on to choose one.	Seçmek için “Oynatıcı çubuğu parıltısı” ayarını aç.
+Switch Player bar glow on to set it.	Ayarlamak için “Oynatıcı çubuğu parıltısı” ayarını aç.
+Ten bands and presets.	On bant ve hazır ayarlar.
+The accent glow behind Home's albums and page headers. Switch it off to save battery and keep scrolling smooth.	Ana sayfa albümlerinin ve sayfa başlıklarının arkasındaki vurgu parıltısı. Pil tasarrufu ve akıcı kaydırma için kapat.
+The language of every word	Her yazının dili
+The player bar's colour moves while music plays.	Oynatıcı çubuğunun rengi müzik çalarken hareket eder.
+The room songs may take on this phone	Şarkıların bu telefonda kaplayabileceği yer
+The screen stays lit while the full player is open.	Tam oynatıcı açıkken ekran açık kalır.
+What is kept to play without the server	Sunucu olmadan çalmak için saklananlar
+What is new in this version	Bu sürümdeki yenilikler
+What others see, and the Activity service	Başkalarının gördükleri ve Etkinlik hizmeti
+Your server and login	Sunucun ve girişin
+Vizamba can play once the call has ended.	Vizamba arama bitince çalabilir.
+Repeat: all	Tekrar: tümü
+Repeat: one song	Tekrar: tek şarkı
+Repeat: off	Tekrar: kapalı
+Automatic actions	Otomatik eylemler
+What Vizamba does by itself	Vizamba'nın kendiliğinden yaptıkları
+Other sounds and calls	Diğer sesler ve aramalar
+Videos, notifications and phone calls	Videolar, bildirimler ve telefon aramaları
+Pause when the output goes away	Ses çıkışı gidince duraklat
+Headphones pulled out, or a Bluetooth device gone, pauses the music.	Kulaklık çıkarılınca ya da Bluetooth aygıtı gidince müzik duraklar.
+When another app plays	Başka bir uygulama çalınca
+A video or another player starts.	Bir video ya da başka bir oynatıcı başlar.
+Play quieter	Kıs
+Keep playing	Çalmaya devam et
+Resume afterwards	Sonra devam et
+The music goes on when the other sound ends.	Diğer ses bitince müzik devam eder.
+At a notification	Bildirim gelince
+A short sound from another app.	Başka bir uygulamadan kısa bir ses.
+Ignore	Yok say
+Quieter level	Kısık düzey
+How loud the music stays when it plays quieter.	Kısıldığında müziğin ses düzeyi.
+Choose Play quieter above to set it.	Ayarlamak için yukarıda “Kıs”ı seç.
+Resume after a call	Aramadan sonra devam et
+A phone call always pauses the music.	Telefon araması müziği her zaman duraklatır.
+Android is saving battery on Vizamba	Android Vizamba için pil tasarrufu yapıyor
+It can stop music in the background, stop playback from starting when headphones or Bluetooth connect, and limit Android Auto. Under Battery, choose Unrestricted.	Arka planda müziği durdurabilir, kulaklık ya da Bluetooth bağlanınca çalmayı engelleyebilir ve Android Auto'yu kısıtlayabilir. Pil bölümünde “Kısıtlanmamış”ı seç.
+Open app settings	Uygulama ayarlarını aç
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	Kulaklıktan, arabadan ya da başka bir programdan gelen “durdur” hiçbir şey yapmaz; duraklatma yine çalışır.
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	Şarkı sonunda kısılarak biter, sonraki yükselerek başlar. Seçmek üst üste bindirmeyi ve Akıllı geçişi kapatır.
+By album	Albüme göre
+By track	Parçaya göre
+Converted format	Dönüştürme biçimi
+Custom bit rate	Özel bit hızı
+Ignore remote stop	Uzaktan durdurmayı yok say
+Keep Repeat One	Tek şarkı tekrarı kalsın
+Levelling preamp	Dengeleme ön yükseltmesi
+Longest smart fade	En uzun akıllı geçiş
+Loudness levelling and streaming quality	Ses dengeleme ve yayın kalitesi
+Makes levelled songs louder or quieter.	Dengelenen şarkıları yükseltir ya da kısar.
+Next and Previous while paused stay paused.	Duraklatılmışken Sonraki ve Önceki duraklatılmış kalır.
+Off	Kapalı
+Original (no limit)	Özgün (sınır yok)
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	Her üst üste bindirmeyi bir şarkının nasıl bittiğine ve sonrakinin nasıl başladığına göre seçer. Şarkı ölçülene kadar Üst üste bindirme geçerlidir; kesintisiz albümlere dokunulmaz.
+Remember it	Hatırla
+Repeat One after closing	Kapatınca tek şarkı tekrarı
+Repeat all	Tümünü tekrarla
+Skipping keeps the pause	Atlama duraklamayı korur
+Skipping with Repeat One	Tek şarkı tekrarında atlama
+Smart fade	Akıllı geçiş
+Switch Smart fade on to set it.	Ayarlamak için “Akıllı geçiş”i aç.
+The format the server converts to when a limit applies.	Sınır varken sunucunun dönüştürdüğü biçim.
+The highest bit rate asked of the server. Original sends your files as they are.	Sunucudan istenen en yüksek bit hızı. Özgün, dosyaları olduğu gibi gönderir.
+Turn it off	Kapat
+What Next or Previous does to Repeat One.	Sonraki ya da Öncekinin tek şarkı tekrarına etkisi.
+Whether it is still on the next time Vizamba starts.	Vizamba bir sonraki açılışta hâlâ açık mı olacağı.
+Fade out and in	Kısılarak geçiş
+Goes on with the queue. Works while Vizamba is still running in the background.	Sırayla devam eder. Vizamba arka planda hâlâ çalışırken işler.
+Headset buttons	Kulaklık düğmeleri
+Long press	Uzun basış
+Loudness levelling	Ses düzeyi dengeleme
+Nothing	Hiçbir şey
+One press	Tek basış
+Overlap	Üst üste bindirme
+Pause between songs	Şarkılar arası bekleme
+Pause when the app is swiped away	Uygulama kaydırılıp kapatılınca duraklat
+Pauses, fades and overlaps between songs	Şarkılar arası bekleme, geçiş ve üst üste bindirme
+Play / pause	Çal / duraklat
+Play when a Bluetooth device connects	Bluetooth aygıtı bağlanınca çal
+Play when headphones are plugged in	Kulaklık takılınca çal
+Removing Vizamba from the recent apps stops the music.	Vizamba'yı son uygulamalardan kaldırmak müziği durdurur.
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain: şarkılar arasındaki ses farkını parçaya ya da albüme göre dengeler.
+Silence after a song ends by itself, before the next one starts; 0 is off.	Şarkı kendiliğinden bitince sonraki başlamadan önceki sessizlik; 0 kapalıdır.
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	Bekleme varken şarkılar üst üste binemez. Kullanmak için beklemeyi 0 yap.
+Streaming quality on Wi-Fi	Wi-Fi'de yayın kalitesi
+Streaming quality on mobile data	Mobil veride yayın kalitesi
+The end of a song plays over the start of the next. Choosing it turns fading off.	Bir şarkının sonu sonrakinin başıyla birlikte çalar. Seçmek kısılarak geçişi kapatır.
+These are the presses of a headset with one button. Most Bluetooth headsets count presses themselves and send "next" or "previous", and on many phones a long press belongs to the assistant.	Bunlar tek düğmeli bir kulaklığın basışlarıdır. Çoğu Bluetooth kulaklık basışları kendisi sayıp “sonraki” ya da “önceki” gönderir; birçok telefonda uzun basış asistana aittir.
+Three presses	Üç basış
+Transitions	Geçişler
+Turning the volume all the way down pauses; turning it up again plays.	Sesi sıfıra indirmek duraklatır; yeniden açmak çalar.
+Two presses	İki basış
+Volume autoplay	Sesle otomatik çalma
+What presses of the headset's button do	Kulaklık düğmesine basışların yaptıkları
+Outputs	Çıkışlar
+Own settings for headphones, speakers and other outputs	Kulaklık, hoparlör ve diğer çıkışlar için kendi ayarları
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	Kendi ayarı olmayan bir çıkış, Geçişler ve Ses kalitesi sayfalarındaki ayarları ve ekolayzırı kullanır.
+Looking for your outputs…	Çıkışların aranıyor…
+Play something once to find your outputs.	Çıkışlarını bulmak için bir kez bir şey çal.
+Own settings	Kendi ayarları
+Uses the default settings	Varsayılan ayarları kullanır
+In use	Kullanımda
+Use the default settings	Varsayılan ayarları kullan
+Off: this output has its own transitions, levelling and equalizer.	Kapalı: bu çıkışın kendi geçişleri, dengelemesi ve ekolayzırı vardır.
+Equalizer bands	Ekolayzır bantları
+Gives this output the bands the equalizer shows now.	Bu çıkışa ekolayzırda şu an görünen bantları verir.
+Use the current ones	Şu ankileri kullan
+Bluetooth device	Bluetooth aygıtı
+USB audio	USB ses
+Wired headphones	Kablolu kulaklık
+Phone speaker	Telefon hoparlörü
+"Play …" finds music in your library.	“Çal …” kitaplığında müzik bulur.
+A VPN counts as mobile data	VPN mobil veri sayılır
+Advanced	Gelişmiş
+All offline files	Tüm çevrimdışı dosyalar
+Android Auto	Android Auto
+At every start	Her açılışta
+Clean-up	Temizlik
+Covers in the car	Arabada kapaklar
+Covers on this phone	Bu telefondaki kapaklar
+Detailed logging	Ayrıntılı günlük
+Diagnostics	Tanılama
+Download queue	İndirme sırası
+Downloads at once	Aynı anda indirme
+Every 12 hours	12 saatte bir
+Every 2 hours	2 saatte bir
+Every 6 hours	6 saatte bir
+Every day	Her gün
+Every hour	Saatte bir
+Fetched as soon as you open an album or playlist, so it starts at once.	Albüm ya da liste açılır açılmaz alınır, hemen başlar.
+Files nothing refers to: {0}	Hiçbir şeyin kullanmadığı dosyalar: {0}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline are never removed.	Yeniden çalabileceğin şarkılar; en eskiler önce gider. Saklananlar silinmez.
+First song of a list you open	Açtığın listenin ilk şarkısı
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	Çevrimdışı saklananlar için, yayın kalitesinden ayrı. Değiştirmek onları yeniden alır.
+Free the room taken by pictures and files	Resim ve dosyaların kapladığı yeri aç
+Original cover in the player	Oynatıcıda özgün kapak
+Go on	Sürdür
+Goes on with the queue.	Sırayla devam eder.
+How many of the coming songs are fetched while one plays.	Biri çalarken sıradakilerden kaçının alınacağı.
+How often Vizamba fetches new songs, albums and artists from your server.	Vizamba'nın sunucundan yenileri ne sıklıkla aldığı.
+Image cache	Resim önbelleği
+Images	Resimler
+Items per list in the car.	Arabada liste başına öğe.
+Keep chosen playlists	Seçili listeleri sakla
+Keep covers on this phone	Kapakları bu telefonda tut
+Keep favourites offline	Favorileri çevrimdışı sakla
+Keep newest albums	En yeni albümleri sakla
+Keep songs in {0}?	Şarkılar {0} içinde saklansın mı?
+Kept by rule	Kurala göre saklananlar
+Kept by you {0} · by rules {1} · recently played {2}	Sakladıkların {0} · kurallar {1} · son çalınanlar {2}
+Loading ahead	Önceden yükleme
+Logs for finding problems	Sorun bulmak için günlükler
+Logs, clean-up and starting over	Günlük, temizlik ve sıfırlama
+Longest list	En uzun liste
+Makes a file without passwords, tokens or addresses and opens the share sheet. Nothing is sent by itself.	Parola, belirteç ve adres içermeyen bir dosya oluşturup paylaşma ekranını açar. Kendiliğinden hiçbir şey gönderilmez.
+Memory card	Hafıza kartı
+Most space for automatic files	Otomatik dosyalar için en fazla yer
+Move everything	Hepsini taşı
+Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	İndirilen her şeyi ya da yalnızca sakladıklarını taşı (kalanı gerektiğinde yeniden alınır).
+Move up	Yukarı taşı
+Moving the songs…	Şarkılar taşınıyor…
+Network	Ağ
+Never	Asla
+New favourites are downloaded.	Yeni favoriler indirilir.
+Next songs on Wi-Fi	Wi-Fi'de sonraki şarkılar
+Next songs on mobile data	Mobil veride sonraki şarkılar
+No limit	Sınır yok
+Off: covers are fetched again after Vizamba has been closed.	Kapalı: Vizamba kapatıldıktan sonra kapaklar yeniden alınır.
+Only kept songs	Yalnız saklananlar
+Only recently played songs; what you keep offline stays.	Yalnızca son çalınanlar; sakladıkların kalır.
+Only the main connection counts	Yalnız ana bağlantı sayılır
+Only when I press it	Yalnız ben basınca
+Pause all	Hepsini duraklat
+Phone storage	Telefon belleği
+Play when the car connects	Araba bağlanınca çal
+Quality of kept songs and when they download	Saklananların kalitesi ve ne zaman indiği
+Quality of saved files	Kaydedilen dosya kalitesi
+Recently played songs	Son çalınan şarkılar
+Remove all	Hepsini sil
+Remove every offline file?	Tüm çevrimdışı dosyalar silinsin mi?
+Remove files not played for	Şu süredir çalınmayanları sil
+Reset all settings	Tüm ayarları sıfırla
+Reset all settings?	Tüm ayarlar sıfırlansın mı?
+Retry failed	Başarısızları yeniden dene
+Share	Paylaş
+Share a log	Günlük paylaş
+The large cover of the song is the picture as your server keeps it. Lists use small ones, so they stay fast.	Şarkının büyük kapağı, sunucunuzdaki özgün resimdir. Listeler küçük kapaklar kullanır, böylece hızlı kalır.
+Shown at the top	En üstte gösterilenler
+Shows album art.	Albüm kapağını gösterir.
+Vizamba is not from Google Play, so in Android Auto's developer settings switch on Unknown sources.	Vizamba Google Play'den değil; Android Auto geliştirici ayarlarında Bilinmeyen kaynaklar'ı aç.
+Space for playback	Oynatma için yer
+Space for recently played	Son çalınanlar için yer
+Space used	Kullanılan yer
+Start over with the defaults	Varsayılanlarla yeniden başla
+Sync automatically	Otomatik eşitle
+The albums added to your server last.	Sunucuna en son eklenen albümler.
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	Çalan şarkı ve önceden yüklenenler: dolunca daha fazlası yüklenmez.
+The songs are in their new place.	Şarkılar yeni yerinde.
+This phone has no memory card.	Bu telefonda hafıza kartı yok.
+Unused files	Kullanılmayan dosyalar
+Voice requests	Sesli istekler
+What counts as mobile data	Neyin mobil veri sayıldığı
+What is fetched before it is needed	Gerekmeden önce alınanlar
+What the car shows and does	Arabanın gösterdikleri ve yaptıkları
+Where songs are kept	Şarkıların saklandığı yer
+Wi-Fi counts only while it is the connection in use.	Wi-Fi yalnız kullanılan bağlantıyken sayılır.
+Wi-Fi rules treat a connection through a VPN as mobile data.	Wi-Fi kuralları VPN bağlantısını mobil veri sayar.
+Writes much more to the log, to find a problem.	Sorun bulmak için günlüğe çok daha fazlasını yazar.
+last synced {0}	son eşitleme {0}
+{0} are removed. This cannot be undone.	{0} silinir. Geri alınamaz.
+{0} downloading, {1} failed	{0} iniyor, {1} başarısız
+{0} freed.	{0} yer açıldı.
+{0} months	{0} ay
+{0} that cannot be brought back without downloading again.	Yeniden indirmeden geri gelmeyecek {0}.
+Discard	Vazgeç
+Example artist	Örnek sanatçı
+Example song	Örnek şarkı
+No setting matches “{0}”.	“{0}” ile eşleşen ayar yok.
+Not applied yet	Henüz uygulanmadı
+Reset to default	Varsayılana döndür
+Search settings	Ayarlarda ara
+Themes	Temalar
+Colours, fonts and your own themes	Renkler, yazı tipleri ve kendi temaların
+Elegant	Zarif
+Playful	Neşeli
+Minimalist	Minimalist
+Brutalist	Brütalist
+My theme	Kendi temam
+Brightness	Parlaklık
+Dark	Koyu
+Light	Açık
+Your own theme is as bright as the background you pick.	Kendi temanın parlaklığı seçtiğin arka plana bağlıdır.
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	Kapaktan vurgu rengi açıkken (Görünüm > Renk ve hareket) vurgu rengi şarkıyı izler; kapalıyken temanınki kullanılır.
+Background	Arka plan
+Text	Yazı
+Corners	Köşeler
+Sharp	Keskin
+Soft	Yumuşak
+Round	Yuvarlak
+Thick borders	Kalın çerçeveler
+The text would be too hard to read on this background.	Yazı bu arka planda zor okunur.
+The accent would hardly show on this background.	Vurgu rengi bu arka planda neredeyse görünmez.
+Accent from the cover	Kapaktan vurgu rengi
+The accent colour follows the cover of the song that is playing.	Vurgu rengi çalan şarkının kapağını izler.
+Language, themes, colour and motion	Dil, temalar, renk ve hareket
+Remove its lyrics	Sözlerini kaldır
+Bring its lyrics back	Sözlerini geri getir
+Could not change the lyrics of this song.	Bu şarkının sözleri değiştirilemedi.
+Lyrics are allowed on this song again.	Bu şarkıda sözlere yeniden izin veriliyor.
+Removed those lyrics from this song. Its menu brings them back.	O sözler bu şarkıdan kaldırıldı. Şarkının menüsü geri getirir.
+Apply or discard your changes before leaving this page.	Bu sayfadan ayrılmadan önce değişiklikleri uygula ya da vazgeç.
+Change it or discard it before leaving this page.	Bu sayfadan ayrılmadan önce değiştir ya da vazgeç.
+The DJ controls the music. Leave the party to play your own.	Müziği DJ yönetiyor. Kendi müziğini çalmak için partiden ayrıl.
+Followers	Takipçiler
+Nobody follows you yet.	Henüz kimse seni takip etmiyor.
+You follow nobody yet.	Henüz kimseyi takip etmiyorsun.
+Nobody yet.	Henüz kimse yok.
+The Activity service has to be version 0.5.0 or newer to list another person's followers.	Başka birinin takipçilerini listelemek için etkinlik hizmeti 0.5.0 ya da daha yeni olmalı.
+Biography from your server	Sunucundan biyografi
+Asks your own server about an artist when you open them.	Bir sanatçıyı açtığında kendi sunucuna sorar.
+Biography from Wikipedia	Wikipedia'dan biyografi
+When you ask: sends the artist's name to MusicBrainz, Wikidata and Wikipedia.	İstediğinde: sanatçının adını MusicBrainz, Wikidata ve Wikipedia'ya gönderir.
+Artist pictures from TheAudioDB	TheAudioDB'den sanatçı resimleri
+When you ask: sends the artist's name to TheAudioDB if there is no picture.	İstediğinde: resim yoksa sanatçının adını TheAudioDB'ye gönderir.
+Biographies, pictures and lyrics	Biyografiler, resimler ve şarkı sözleri
+About	Hakkında
+Biographies are switched off.	Biyografiler kapalı.
+There is no biography for this artist yet.	Bu sanatçı için henüz biyografi yok.
+Looking…	Aranıyor…
+Get the biography	Biyografiyi getir
+Refresh	Yenile
+Could not get the biography: {0}	Biyografi alınamadı: {0}
+From your server	Sunucundan
+From Wikipedia, CC BY-SA	Wikipedia'dan, CC BY-SA
+1 artist has no biography saved here. Get it from your server?	1 sanatçının burada kayıtlı biyografisi yok. Sunucundan alınsın mı?
+{0} artists have no biography saved here. Get them from your server?	{0} sanatçının burada kayıtlı biyografisi yok. Sunucundan alınsın mı?
+Also save your server's lyrics for all songs	Tüm şarkıların sözlerini de sunucundan kaydet
+Artists still empty: {0}.	Hâlâ boş sanatçı: {0}.
+Songs without timed lyrics: {0}.	Zamanlı sözü olmayan şarkı: {0}.
+Ask Wikipedia and TheAudioDB	Wikipedia ve TheAudioDB'ye sor
+Sends artists' names and switches these lookups on.	Sanatçı adlarını gönderir ve bu aramaları açar.
+Ask LRCLIB	LRCLIB'e sor
+Sends titles and artists and switches this lookup on.	Şarkı ve sanatçı adlarını gönderir ve bu aramayı açar.
+Don't ask again	Bir daha sorma
+Settings > Online > Information lookups changes this.	Ayarlar > Çevrimiçi > Bilgi sorguları bunu değiştirir.
+Get	Getir
+Not now	Şimdi değil
+Ask	Sor
+Always	Her zaman
+Filling in	Eksikler tamamlanıyor
+Fill artists from your server	Sanatçıları sunucundan doldur
+Then from the internet	Sonra internetten
+Save lyrics for all songs ahead	Tüm şarkıların sözlerini önceden kaydet
+Your server's lyrics are saved on this phone, so they show at once. LRCLIB is asked as chosen above.	Sunucunun sözleri bu telefona kaydedilir, böylece hemen görünür. LRCLIB'e yukarıdaki seçime göre sorulur.
+Stop	Durdur
+Empty artists	Boş sanatçılar
+Artists missing a biography or a picture: {0}	Biyografisi ya da resmi eksik sanatçı: {0}
+Get now	Şimdi getir
+Filling in stopped: the other side could not be reached. It goes on at the next start.	Tamamlama durdu: karşı tarafa ulaşılamadı. Bir sonraki açılışta sürer.
+Finished filling in what was missing.	Eksikler tamamlandı.
+Filling now	Şu an tamamlanıyor
+Nothing is missing.	Eksik bir şey yok.
+When the output device changes	Çıkış cihazı değiştiğinde
+The sound moves to another output: headphones plugged in, or a Bluetooth device taking over.	Ses başka bir çıkışa geçer: kulaklık takıldığında ya da bir Bluetooth cihazı devraldığında.
+Add from your library	Kitaplığından ekle
+Add to the end of the queue	Kuyruğun sonuna ekle
+Everyone	Herkes
+Like everyone	Herkes gibi
+Party · {0} listening · DJ: {1}	Parti · {0} dinliyor · DJ: {1}
+Suggest only	Yalnızca öneri
+Suggested · {0}	Önerilenler · {0}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	Öneriler, alman ya da reddetmen için kuyruğunda bekler; eklenen şarkılar doğrudan sonuna gider.
+Take it back	Geri al
+The DJ isn't taking songs from the party now.	DJ şu an partiden şarkı almıyor.
+Turn it down	Reddet
+Waiting for the DJ	DJ'i bekliyor
+Who may add	Kimler ekleyebilir
+Who may add to your queue	Kuyruğuna kimler ekleyebilir
+You have {0} open suggestions. Wait for the DJ, or take one back in the queue.	{0} açık önerin var. DJ'i bekle ya da kuyruktan birini geri al.
+You're the DJ · {0} listening	DJ sensin · {0} dinliyor
+Your suggestions · {0} of {1}	Önerilerin · {0} / {1}
+{0} added “{1}” to the queue.	{0}, “{1}” şarkısını kuyruğa ekledi.
+{0} and {1} others	{0} ve {1} kişi daha
+Add to the DJ's queue	DJ'in kuyruğuna ekle
+Suggest to the DJ	DJ'e öner
+{0}'s queue	Kuyruk · {0}
+Add to queue	Kuyruğa ekle
+CLEAR	TEMİZLE
+Open the Party	Partiyi aç
+Suggested “{0}” to {1}.	“{0}”, {1} kişisine önerildi.
+Cleared {0} suggestions.	{0} öneri temizlendi.
+The party is over. Your own queue is back.	Parti bitti. Kendi kuyruğun geri geldi.
+{0} and 1 other	{0} ve 1 kişi daha
+{0} isn't taking songs from you now.	{0} artık senden şarkı almıyor.
+{0} lets you add songs to the queue now.	{0} artık kuyruğa şarkı eklemene izin veriyor.
+{0} lets you suggest songs now.	{0} artık şarkı önermene izin veriyor.
+{0} turned down “{1}”.	{0}, “{1}” şarkısını reddetti.
+Leave the party? {0} becomes the DJ.	Partiden ayrılınsın mı? {0} DJ olacak.
+Leave	Ayrıl
+A notice on a floating surface	Yüzen bir yüzeyde bildirim
+Body font	Metin yazı tipi
+Borders	Kenarlıklar
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	Hazır temalar kendi yazı tiplerini ve renklerini korur. Değiştirmek için Yeni tema'ya bas: gösterilen temanın bir kopyasıyla başlar.
+Colours	Renkler
+Delete this theme	Bu temayı sil
+Deleted the theme “{0}”.	“{0}” teması silindi.
+Effects	Efektler
+Everything else: lists, buttons, settings.	Geri kalan her şey: listeler, düğmeler, ayarlar.
+Faint text	Soluk metin
+Floating surfaces	Yüzen yüzeyler
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	Yazı tipleri: Inter, Fraunces, Baloo 2, Space Grotesk ve IBM Plex Sans, hepsi ücretsiz (SIL Open Font License).
+Frames and outlines twice as thick, as Brutalist has them.	Çerçeveler ve kenar çizgileri, Brutalist'teki gibi iki kat kalın.
+How strongly they glow and whether they move is in Appearance > Colour and motion.	Ne kadar parladıkları ve hareket edip etmedikleri Görünüm > Renk ve hareket'te.
+Midnight Radio	Gece Yarısı Radyosu
+New theme	Yeni tema
+Page names and the names of albums, artists and playlists.	Sayfa adları ile albüm, sanatçı ve çalma listesi adları.
+Panels	Paneller
+Primary	Birincil
+Quiet	Sade
+Secondary	İkincil
+Shape	Biçim
+Supporting text	Yardımcı metin
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	Sayfa başlıklarının arkasındaki ışıltı ve çalar çubuğunda süzülen renkler. Kapalıyken: düz yüzeyler ve çubukta hafif bir renk.
+Theme {0}	Tema {0}
+Title font	Başlık yazı tipi
+Type	Yazı
+Worked out from them	Bunlardan türetilenler
+Your theme	Temanın ayarları
+Apply or discard the changes to “{0}” first.	Önce “{0}” üzerindeki değişiklikleri uygula ya da vazgeç.
+Added “{0}”. Press APPLY to use it.	“{0}” eklendi. Kullanmak için UYGULA'ya bas.
+Ocean	Okyanus
+Forest	Orman
+Sunset	Gün batımı
+Neon	Neon
+Rounded	Yuvarlak
+Soft corners	Yumuşak köşeler
+Serif titles	Tırnaklı başlıklar
+Yours	Seninkiler
+No theme has that yet.	Henüz bu özellikte bir tema yok.
+Connecting…	Bağlanıyor…
+Its files are no longer in your music folder.	Dosyaları artık müzik klasöründe değil.
+This folder cannot be read.	Bu klasör okunamıyor.
+Include these songs in your library?	Bu şarkılar kitaplığına eklensin mi?
+Include local music in your library	Yerel müziği kitaplığına ekle
+Without a server your local music is your library.	Sunucu yokken yerel müziğin kitaplığındır.
+Show the Local label	Yerel etiketini göster
+The label shows only beside a server's library.	Etiket yalnızca bir sunucu kitaplığının yanında görünür.
+Your local music stays.	Yerel müziğin kalır.
+Settings > Music sources > Local music can change this. Swiping this away asks again later.	Ayarlar > Müzik kaynakları > Yerel müzik bunu değiştirebilir. Kaydırıp kapatırsan sonra yine sorulur.
+Include	Ekle
+Keep separate	Ayrı tut
+Its songs show beside the server's in Home, Library and search.	Şarkıları Ana sayfa, Kitaplık ve aramada sunucununkilerin yanında görünür.
+Marks what is only on this phone.	Yalnızca bu telefonda olanları işaretler.
+LOCAL	YEREL
+On this phone	Bu telefonda
+Add to playlist	Çalma listesine ekle
+New playlist	Yeni çalma listesi
+Delete playlist	Çalma listesini sil
+Delete “{0}”? The songs stay in your library; the playlist cannot be brought back.	“{0}” silinsin mi? Şarkılar kitaplığında kalır; çalma listesi geri getirilemez.
+Delete	Sil
+Remove from the playlist	Çalma listesinden çıkar
+The server cannot hold files from this device.	Sunucu bu cihazdaki dosyaları tutamaz.
+Added to “{0}”.	“{0}” listesine eklendi.
+It is already in “{0}”.	Zaten “{0}” içinde.
+Name	Ad
+Create	Oluştur
+Created “{0}”.	“{0}” oluşturuldu.
+Give the playlist a name.	Çalma listesine bir ad ver.
+Could not save the playlist.	Çalma listesi kaydedilemedi.
+Only playlists kept on this phone can be changed here.	Burada yalnızca bu telefonda tutulan çalma listeleri değiştirilebilir.
+This playlist is gone.	Bu çalma listesi artık yok.
+Playlist deleted.	Çalma listesi silindi.
+Get one from Wikipedia: Settings > Online	Wikipedia'dan al: Ayarlar > Çevrimiçi
+The DJ is playing a file only they have	DJ yalnızca kendisinde olan bir dosya çalıyor
+Sound output	Ses çıkışı
+System’s choice	Sistemin seçimi
+Only Vizamba’s sound moves. The system keeps its own choice.	Yalnızca Vizamba’nın sesi taşınır. Sistem kendi seçimini korur.
+That output could not be used, so Vizamba uses the system's.	Bu çıkış kullanılamadı, bu yüzden Vizamba sistemin çıkışını kullanıyor.
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	Vizamba’nın sesini buraya gönder. Sistem kendi seçimini korur; Vizamba bir sonraki açılışta yine onu izler.
+Use this output	Bu çıkışı kullan
+Call speaker	Çağrı hoparlörü
+Playing on {0}.	{0} üzerinde çalıyor.
+{0} is gone, so Vizamba uses the system's output.	{0} artık yok, bu yüzden Vizamba sistemin çıkışını kullanıyor.
+Connect this output to use it.	Kullanmak için bu çıkışı bağla.
+Made for calls: music may sound poor.	Aramalar için yapılmış: müzik kötü duyulabilir.
+Medium covers on mobile data	Mobil veride orta boy kapaklar
+On mobile data covers come in medium size and are not fetched ahead.	Mobil veride kapaklar orta boyda gelir ve önceden indirilmez.
+Today's playlist	Günün çalma listesi
+Make mixes from your listening?	Dinlediklerinden karışımlar yapılsın mı?
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	Favorilerini ve çalma sayılarını Etkinlik hizmetine gönderir. Diğerleri yalnızca bir karışımın seçtiği şarkıları görür.
+Share my listening for mixes	Dinlediklerimi karışımlar için paylaş
+Renews every day.	Her gün yenilenir.
+Keep	Tut
+Switch on	Aç
+Needs a server and the Activity service.	Bir sunucu ve Etkinlik hizmeti gerekir.
+The Activity service is too old for mixes.	Etkinlik hizmeti karışımlar için fazla eski.
+Mixes need a Navidrome server.	Karışımlar için bir Navidrome sunucusu gerekir.
+Checking the activity service…	Etkinlik hizmeti denetleniyor…
+Could not create the playlist.	Çalma listesi oluşturulamadı.
+Mixes only pick songs from them, if they share.	Paylaşıyorsa karışımlar ondan yalnızca şarkı seçer.
+Waiting for Wi-Fi to make today's playlist.	Günün çalma listesini yapmak için Wi-Fi bekleniyor.
+The offline copy was removed.	Çevrimdışı kopya kaldırıldı.
+Removed from the playlist.	Listeden çıkarıldı.
+The rules for keeping songs are switched off too.	Şarkı tutma kuralları da kapatılır.
+“{0}” stopped early: its file is damaged or incomplete.	“{0}” erken bitti: dosyası bozuk ya da eksik.
+“{0}” stopped early. Its copy was incomplete and will be downloaded again.	“{0}” erken bitti. Kopyası eksikti, yeniden indirilecek.
+This album isn't in your library yet.	Bu albüm henüz kitaplığında yok.
+Haptic feedback	Dokunma titreşimi
+A short tap under your finger when you play, skip, like a song or hold one.	Oynatınca, atlayınca, beğenince ya da bir şarkıya basılı tutunca parmağının altında kısa bir titreşim.
+Playing	Çalıyor
+Open the player	Oynatıcıyı aç
+No music yet	Henüz müzik yok
+Up next	Sıradakiler
+Top songs	En çok çalınanlar
+No favourites yet	Henüz favori yok
+People on your server show here while their music plays.	Sunucundaki kişiler, müzikleri çalarken burada görünür.
+Vizamba's songs: {0} MB · free: {1} GB	Vizamba şarkıları: {0} MB · boş: {1} GB
+Home albums	Ana sayfa albümleri
+Cards	Kartlar
+Classic	Klasik
+How the most played albums look on Home.	Ana sayfada en çok çalınan albümlerin görünümü.
+Select	Seç
+Selected	Seçili
+Not selected	Seçili değil
+{0} selected	{0} seçili
+Cancel selection	Seçimi iptal et
+Select all	Tümünü seç
+Delete playlists	Çalma listelerini sil
+Delete {0} playlists? The songs stay in your library; the playlists cannot be brought back.	{0} çalma listesi silinsin mi? Şarkılar kitaplığında kalır; çalma listeleri geri getirilemez.
+Playlists deleted.	Çalma listeleri silindi.
+There are no songs to play there.	Orada çalınacak şarkı yok.
+Open a link	Bağlantıyı aç
+You are going to leave Vizamba and open this address in your browser.	Vizamba'dan ayrılıp bu adresi tarayıcında açmak üzeresin.
+Check again	Yeniden denetle
+Download update	Güncellemeyi indir
+Install	Yükle
+Try again	Tekrar dene
+Vizamba {0} is available.	Vizamba {0} çıktı.
+Vizamba {0} is ready to install.	Vizamba {0} kurulmaya hazır.
+Version {0} is downloaded and checked.	{0} sürümü indirildi ve denetlendi.
+Downloading version {0}…	{0} sürümü indiriliyor…
+The update could not be downloaded: {0}	Güncelleme indirilemedi: {0}
+Allow installs from Vizamba, then press Install again.	Vizamba'ya yükleme izni ver, sonra Yükle'ye yeniden bas.
+Today's playlist renews by itself. Keep it first to delete it.	Bugünün çalma listesi kendiliğinden yenilenir. Silmek için önce sakla.
+Could not delete the playlist.	Çalma listesi silinemedi.
+The bar and the Library's shelves are back to their default.	Çubuk ve Kitaplık rafları varsayılana döndü.
+Edit mode: tap a place in the bar, or a shelf of the Library, to change it; + adds a place. Hold a place or a shelf to move it.	Düzenleme modu: değiştirmek için çubuktaki bir yere ya da Kitaplık'ın bir rafına dokun; + yer ekler. Taşımak için bir yere ya da rafa basılı tut.
+Shelf: {0}	Raf: {0}
+Hide this shelf	Bu rafı gizle
+Show this shelf	Bu rafı göster
+The Library keeps at least one shelf.	Kitaplık en az bir raf tutar.
+Move down	Aşağı taşı
+Change page	Sayfayı değiştir
+Show followers	Takipçileri göster
+Show who you follow	Takip ettiklerini göster
+Show who {0} follows	{0} kişisinin takip ettiklerini göster
+Stop following {0}	{0} takibini bırak
+Follow {0}	{0} kişisini takip et
+React to {0}	{0} kişisine tepki ver
+{0} is not playing a song right now.	{0} şu anda bir şarkı çalmıyor.
+Invite {0} to your party	{0} kişisini partine davet et
+You can invite people you follow.	Takip ettiğin kişileri davet edebilirsin.
+{0} is in your party already.	{0} zaten partinde.
+The party is full.	Parti dolu.
+Invited {0} to your party.	{0} partine davet edildi.
+Suggest to someone	Birine öner
+Follow someone in Listening first, or join a party.	Önce Dinleyenler bölümünden birini takip et ya da bir partiye katıl.
+Seek	Ara
+Rewind 5 s	5 sn geri sar
+Forward 5 s	5 sn ileri sar
+Louder	Daha yüksek
+Quieter	Daha alçak
+Move up in the queue	Kuyrukta yukarı taşı
+Move down in the queue	Kuyrukta aşağı taşı
+Start radio	Radyo başlat
+Share link	Bağlantı paylaş
+Made for you	Senin için
+Looking for songs like “{0}”…	“{0}” gibi şarkılar aranıyor…
+Could not start a radio: {0}	Radyo başlatılamadı: {0}
+Your server found no songs like “{0}”.	Sunucun “{0}” gibi şarkı bulamadı.
+Making a link…	Bağlantı hazırlanıyor…
+Link to “{0}” copied: {1}	“{0}” bağlantısı kopyalandı: {1}
+Your server does not offer share links. Switch sharing on in its settings.	Sunucun paylaşım bağlantısı sunmuyor. Ayarlarından paylaşımı aç.
+Your server does not let you make share links.	Sunucun paylaşım bağlantısı yapmana izin vermiyor.
+Could not make a link: {0}	Bağlantı yapılamadı: {0}
+The link no longer works.	Bağlantı artık çalışmıyor.
+Could not take the link back: {0}	Bağlantı geri alınamadı: {0}
+Radio	Radyo
+station	istasyon
+stations	istasyon
+Radio needs a server	Radyo için bir sunucu gerekir
+Your radio stations are kept on your music server.	Radyo istasyonların müzik sunucunda tutulur.
+Could not read the stations	İstasyonlar okunamadı
+Your server did not give the stations: {0}	Sunucun istasyonları vermedi: {0}
+Reload	Yeniden yükle
+Looking for your stations…	İstasyonların aranıyor…
+No radio stations	Radyo istasyonu yok
+Add stations on your server (in Navidrome, under Radios), then reload this page.	İstasyonları sunucunda ekle (Navidrome'da Radyolar altında), sonra bu sayfayı yeniden yükle.
+Reload the stations	İstasyonları yeniden yükle
+Play “{0}”	“{0}” şarkısını çal
+On air	Yayında
+Internet radio	İnternet radyosu
+This station has no stream address.	Bu istasyonun yayın adresi yok.
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Bu adres yalnızca evde çalışır. Evden uzakta dinlemek için Tailscale gibi bir VPN kullan ya da sunucuna HTTPS üzerinden eriş.
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Bu adres yalnızca evde çalışır ve şifreli değildir. Evden uzakta dinlemek için Tailscale gibi bir VPN kullan ya da sunucuna HTTPS üzerinden eriş.
+Reached {0} in {1} ms, and the login works.	{0} sunucusuna {1} ms'de ulaşıldı ve giriş çalışıyor.
+Reached the server, but it does not accept this user name and password.	Sunucuya ulaşıldı ama bu kullanıcı adını ve parolayı kabul etmiyor.
+The server answered, but said: {0}	Sunucu yanıt verdi ama şunu söyledi: {0}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	Bir şey yanıt verdi ama bu bir müzik sunucusu değil. Adresi kontrol et: /navidrome gibi bir yol gerekebilir.
+The web server answered with the error {0}. Check the address: it may need a path such as /navidrome.	Web sunucusu {0} hatasıyla yanıt verdi. Adresi kontrol et: /navidrome gibi bir yol gerekebilir.
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	Bu adreste kimse yanıt vermedi. Yalnızca ev ağında çalışır: ağda mısın? Evden uzakta Tailscale gibi bir VPN gerekir.
+Nothing answered at this address. Check the address, and that the server is running.	Bu adreste kimse yanıt vermedi. Adresi ve sunucunun çalıştığını kontrol et.
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	Sunucu zamanında yanıt vermedi. Bu adres yalnızca ev ağında çalışır: ağda mısın? Evden uzakta Tailscale gibi bir VPN gerekir.
+The server did not answer in time. Check the address, and that the server is running.	Sunucu zamanında yanıt vermedi. Adresi ve sunucunun çalıştığını kontrol et.
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	Sunucu yanıt verdi ama sertifikasına güvenilmiyor (süresi dolmuş, kendi imzalı ya da başka bir ad için olabilir).
+This address cannot be used: {0}	Bu adres kullanılamıyor: {0}
+Could not reach the server: {0}	Sunucuya ulaşılamadı: {0}
+Testing…	Deneniyor…
+Test	Dene
+Smart playlist	Akıllı çalma listesi
+Updates itself.	Kendini günceller.
+Animated covers	Hareketli kapaklar
+The large cover of the player and of an album moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	Oynatıcının ve albümün büyük kapağı, dosyası hareketliyse (GIF ya da WebP) oynar. Listeler ve küçük kapaklar hep durağan kalır.
+Server type	Sunucu türü
+Find out when connecting	Bağlanırken öğren
+Navidrome or another Subsonic server	Navidrome ya da başka bir Subsonic sunucusu
+The Activity service works with Navidrome and other Subsonic servers only.	Etkinlik hizmeti yalnızca Navidrome ve diğer Subsonic sunucularıyla çalışır.
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	Jellyfin sunucun Etkinlik hizmetiyle çalışmaz: bunun için Navidrome ya da başka bir Subsonic sunucusu gerekir.
+Bars	Çubuklar
+Wave	Dalga
+Circle	Daire
+Mirror	Ayna
+Dots	Noktalar
+Change how the sound is drawn	Sesin nasıl çizildiğini değiştir
+Terrain	Arazi
+Particles	Parçacıklar
+Horizon	Ufuk
+Pool	Havuz
+Layers	Katmanlar
+Vortex	Girdap
+Vizamba was updated to version {0}.	Vizamba {0} sürümüne güncellendi.
+Player bar	Oynatıcı çubuğu
+Motion	Hareket
+Colour	Renk
+Pages	Sayfalar
+The display and haptic feedback	Ekran ve dokunma geri bildirimi
+The bar at the bottom and the Library's shelves	Alttaki çubuk ve Kitaplık'ın rafları
+Library shelves	Kitaplık rafları
+Choose which shelves the Library shows, and their order.	Kitaplık'ın hangi rafları, hangi sırayla göstereceğini seç.
+Edit the shelves	Rafları düzenle
+Previous preset	Önceki ayar
+Next preset	Sonraki ayar
+Equalizer on or off	Ekolayzır açık ya da kapalı
+The Activity service cannot be reached.	Etkinlik hizmetine ulaşılamıyor.
+This person shares no profile (or the activity service cannot be reached).	Bu kişi profil paylaşmıyor (veya etkinlik hizmetine ulaşılamıyor).
+Join	Katıl
+Dismiss	Kapat
+Leave and join	Ayrıl ve katıl
+Stay	Kal
+Leave the party you are in to join {0}'s?	{0} adlı kişinin partisine katılmak için şu anki partinden ayrılmak ister misin?
+The invitation waits on the Party page.	Davet Parti sayfasında bekler.
+That invitation is no longer open.	Bu davet artık geçerli değil.
+Clear search	Aramayı temizle
+Browse songs	Şarkılara göz at
+Nothing played yet.	Henüz bir şey çalınmadı.
+No outputs yet	Henüz çıkış yok
+They show up here.	Burada görünürler.
+People who follow you show up here.	Seni takip edenler burada görünür.
+Follow people from the list of who is listening.	Dinleyenler listesinden kişileri takip et.
+Nothing kept offline yet	Henüz çevrimdışı tutulan bir şey yok
+Keep an album, a playlist or a song offline from its page or its menu.	Bir albümü, çalma listesini ya da şarkıyı sayfasından veya menüsünden çevrimdışı tut.
+No matches	Eşleşme yok
+Choose another filter, or show them all.	Başka bir filtre seç ya da hepsini göster.
+Playing on {0}	{0} üzerinde çalıyor
+Paused on {0}	{0} üzerinde duraklatıldı
+Switch device	Cihaz değiştir
+These songs are already kept offline.	Bu şarkılar zaten çevrimdışı tutuluyor.
+Keeping {0} offline.	{0} çevrimdışı tutuluyor.
+No artists yet	Henüz sanatçı yok
+No albums yet	Henüz albüm yok
+Songs without an artist or album tag are listed under Songs.	Sanatçı ya da albüm etiketi olmayan şarkılar Şarkılar’da listelenir.
+Songs added to this list are replaced. Keep saves a copy.	Bu listeye eklenen şarkılar değiştirilir. Tut bir kopyasını saklar.
+At least one section stays shown.	En az bir bölüm gösterilmeye devam eder.
+Stop sharing your listening for mixes?	Dinlediklerini karışımlar için paylaşmayı bırakmak istiyor musun?
+No thanks	Hayır, teşekkürler
+Switch off	Kapat
+Today's playlist is deleted, and the Activity service forgets what you shared.	Günün çalma listesi silinir ve Etkinlik hizmeti paylaştıklarını unutur.
+Making today's playlist…	Günün çalma listesi hazırlanıyor…
+There is nothing to make today's playlist from yet.	Günün çalma listesini yapacak bir şey henüz yok.
+“{0}” is already kept.	“{0}” zaten saklı.
+Playing stops and the login is forgotten.	Çalma durur ve giriş bilgisi unutulur.
+Keep songs kept offline	Çevrimdışı tutulan şarkıları sakla
+They stay on this phone for when you connect again. Off: they are deleted.	Yeniden bağlandığında kullanman için bu telefonda kalırlar. Kapalıysa silinirler.
+Settings go back to their defaults. Your login, kept files, playlists, own themes, Activity address, music folder and bar layout stay.	Ayarlar varsayılanlarına döner. Girişin, saklanan dosyalar, çalma listeleri, kendi temaların, Etkinlik adresi, müzik klasörü ve çubuk düzeni kalır.
+The Activity service could not do that.	Etkinlik hizmeti bunu yapamadı.
+The Activity service is not set up.	Etkinlik hizmeti ayarlanmamış.
+The music server could not do that.	Müzik sunucusu bunu yapamadı.
+The Activity service address is not valid.	Etkinlik hizmeti adresi geçerli değil.
+The Activity service did not accept the login.	Etkinlik hizmeti girişi kabul etmedi.
+The Activity service asks to sign in again.	Etkinlik hizmeti yeniden giriş istiyor.
+The Activity service sent something unexpected.	Etkinlik hizmeti beklenmeyen bir yanıt gönderdi.
+That is only on this device, so the Activity service is not told about it.	Bu yalnızca bu cihazda olduğu için Etkinlik hizmetine bildirilmez.
+That is not a Vizamba sign-in code.	Bu bir Vizamba giriş kodu değil.
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	Etkinlik hizmeti bir girişi taşımak için çok eski. 0.3.1 ya da daha yeni sürüm gerekir.
+The update server cannot be reached.	Güncelleme sunucusuna ulaşılamıyor.
+The update server answered with an error.	Güncelleme sunucusu hata verdi.
+The update server sent something unexpected.	Güncelleme sunucusu beklenmeyen bir yanıt gönderdi.
+The update could not be saved.	Güncelleme kaydedilemedi.
+GitHub is limiting update checks from this network. Try again later.	GitHub bu ağdan yapılan güncelleme denetimlerini sınırlıyor. Daha sonra tekrar dene.
+the file is too big to be an update	dosya bir güncelleme olamayacak kadar büyük
+the update's signature is wrong: it is not installed	güncellemenin imzası yanlış: kurulmadı
+the update does not match what it was announced as (its signature names another version or file): it is not installed	güncelleme duyurulanla eşleşmiyor (imzası başka bir sürümü ya da dosyayı gösteriyor): kurulmadı
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	Diğerleri seni görmüyor: Etkinlik hizmetinde bu, başka bir cihazdan kapatılmış. Yeniden paylaşmak için burada kapatıp aç.
+Suggested to you	Sana önerilenler
+Parties and who is listening need a Vizamba Activity service next to your server. Set its address in Settings.	Partiler ve kimin dinlediği için sunucunun yanında bir Vizamba Activity hizmeti gerekir. Adresini Ayarlar’da gir.
+Parties and who is listening. The address of a Vizamba Activity service next to your server.	Partiler ve kimin dinlediği. Sunucunun yanındaki Vizamba Activity hizmetinin adresi.
+You stop seeing what they play, and they stop seeing you. They are not told. You can unblock them in Settings.	Onun ne çaldığını görmezsin, o da seni görmez. Ona haber verilmez. Engeli Ayarlar’dan kaldırabilirsin.
+Sends {0} too, so parties and who is listening work on the computer at once.	{0} adresini de gönderir; böylece partiler ve kimin dinlediği bilgisayarda hemen çalışır.
+Close the picker	Seçiciyi kapat
+Pick a colour	Renk seç
+{0} reacted {1}	{0} şu tepkiyi verdi: {1}
+{0} reacted {1} to “{2}”	{0} şu tepkiyi verdi: {1} — “{2}”
+no answer	yanıt yok
+play	çalma
+plays	çalma
+playlist	çalma listesi
+playlists	çalma listesi
+1 liked	1 beğenilen
+{0} liked	{0} beğenilen
+1 follower	1 takipçi
+{0} followers	{0} takipçi
+1 following	1 takip edilen
+{0} following	{0} takip edilen
+Overview	Genel bakış
+Top genres	En çok dinlenen türler
+The web server answered with the error {0}.	Web sunucusu {0} hatasıyla yanıt verdi.
+The server's answer could not be read.	Sunucunun yanıtı okunamadı.
+Support Vizamba	Vizamba'yı destekle
+Sponsor its development	Geliştirilmesine sponsor olun
+Vizamba is free. If it is useful to you, you can support its development.	Vizamba ücretsiz. İşinize yarıyorsa geliştirilmesine destek olabilirsiniz.
+Sponsor on GitHub	GitHub'da sponsor olun
+No perks and no promises: the app is the same either way.	Ayrıcalık ya da söz yok: uygulama her durumda aynı.
+Remind me now and then	Arada bir hatırlat
+A small box on Home, at most every 3 days.	Ana sayfada küçük bir kutu, en sık 3 günde bir.
+Settings > Support Vizamba changes this.	Ayarlar > Vizamba'yı destekle bölümünden değiştirilebilir.
+Support	Destekle
+Sponsor	Sponsor ol
+LIVE	CANLI
+Under the cover	Kapağın altı
+What the player shows below the song’s name, on phones with room for it.	Yeri olan telefonlarda oynatıcının şarkı adının altında gösterdiği.
+Next song	Sonraki şarkı
+Next song in {0}	Sonraki şarkıya {0}
+Paused · next song in {0}	Duraklatıldı · sonraki şarkıya {0}
+Repeats in {0}	{0} sonra yineleniyor
+Paused · repeats in {0}	Duraklatıldı · {0} sonra yineleniyor
+From {0}	Gönderen: {0}
+Invite	Davet
+Listening now	Şimdi dinliyor
+Paused	Duraklatıldı
+Remove {0}	{0} kaldır
+Search your library	Kitaplığında ara
+Song	Şarkı
+Up to {0} people hear the same song.	En çok {0} kişi aynı şarkıyı duyar.
+What you open or play from a search is kept here.	Aramadan açtıkların ve çaldıkların burada durur.
+You	Sen
+You're the DJ	DJ sensin
+{0} is the DJ	DJ: {0}
+Android is saving battery	Android pil tasarrufu yapıyor
+App	Uygulama
+Files on this phone	Bu telefondaki dosyalar
+From your computer	Bilgisayarından
+It can stop music in the background.	Arka plandaki müziği durdurabilir.
+Look	Görsellik
+Music	Müzik
+Music folder	Müzik klasörü
+Other ways in	Diğer yollar
+Scan a code	Kod tara
+Server address	Sunucu adresi
+The server sent no songs, so the library was kept as it was.	Sunucu hiç şarkı göndermedi, bu yüzden kitaplık olduğu gibi bırakıldı.

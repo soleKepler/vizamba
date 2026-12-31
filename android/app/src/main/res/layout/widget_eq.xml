@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/widget_ground"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/eq_graph"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="@dimen/space_s"
+        android:scaleType="fitXY" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/space_xxs"
+        android:paddingRight="@dimen/space_xxs">
+        <ImageButton
+            android:id="@+id/eq_prev"
+            android:layout_width="@dimen/widget_target"
+            android:layout_height="@dimen/widget_target"
+            android:background="@null"
+            android:contentDescription="Previous preset"
+            android:scaleType="center"
+            android:src="@drawable/ic_widget_left" />
+        <TextView
+            android:id="@+id/eq_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="@color/widget_primary"
+            android:textSize="@dimen/type_body"
+            android:textStyle="bold" />
+        <ImageButton
+            android:id="@+id/eq_next"
+            android:layout_width="@dimen/widget_target"
+            android:layout_height="@dimen/widget_target"
+            android:background="@null"
+            android:contentDescription="Next preset"
+            android:scaleType="center"
+            android:src="@drawable/ic_widget_right" />
+        <ImageButton
+            android:id="@+id/eq_power"
+            android:layout_width="@dimen/widget_target"
+            android:layout_height="@dimen/widget_target"
+            android:background="@null"
+            android:contentDescription="Equalizer on or off"
+            android:scaleType="center"
+            android:src="@drawable/ic_widget_power" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/stroke_rail"
+        android:background="@color/widget_accent" />
+</LinearLayout>

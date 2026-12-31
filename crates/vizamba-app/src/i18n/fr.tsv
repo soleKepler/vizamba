@@ -1,0 +1,1787 @@
+ (the window is too small for more)	 (la fenêtre est trop petite pour en contenir plus)
+ Wikipedia is switched off in Settings > Online.	 Wikipédia est désactivé dans Réglages > En ligne.
++ NEW WIDGET	+ NOUVEAU WIDGET
+1 play	1 lecture
+1 song in it is avoided. Play it too, or leave it out?	1 titre y est évité. Le lire aussi, ou le laisser de côté ?
+1 time	1 fois
+A big window or an ultra-wide screen draws everything larger, so it stays easy to read.	Une grande fenêtre ou un écran ultra-large dessine tout plus grand, pour que ça reste facile à lire.
+A music player for your OpenSubsonic server (Navidrome and others).	Un lecteur de musique pour votre serveur OpenSubsonic (Navidrome et autres).
+A new version is looked for at start. With this on it is downloaded and checked for you, and you choose when to restart.	Une nouvelle version est recherchée au démarrage. Si c'est activé, elle est téléchargée et vérifiée pour vous, et vous choisissez quand redémarrer.
+A note under the results says so and links here.	Une note sous les résultats le signale et renvoie ici.
+A random genre	Un genre au hasard
+APPLY	APPLIQUER
+ARRANGE HOME	ORGANISER L'ACCUEIL
+Add another shortcut	Ajouter un autre raccourci
+Add back	Rajouter
+Add to favourites	Ajouter aux favoris
+Add to playlist	Ajouter à une playlist
+Add to queue	Ajouter à la file
+Add to the queue	Ajouter à la file
+Added Vizamba to your application menu. You can turn this off under Settings > Window.	Vizamba a été ajouté à votre menu d'applications. Vous pouvez le désactiver dans Réglages > Fenêtre.
+Added a picture for the artist.	Une image a été ajoutée pour l'artiste.
+Added to your favourites.	Ajouté à vos favoris.
+Adding to a playlist needs a server.	Ajouter à une playlist nécessite un serveur.
+Adds Vizamba and its icon to ~/.local/share/applications and ~/.local/share/icons, pointing at this AppImage, so the menu and taskbar show the icon. Turning it off removes them. Turn it off before deleting the AppImage.	Ajoute Vizamba et son icône à ~/.local/share/applications et ~/.local/share/icons, en pointant vers cet AppImage, pour que le menu et la barre des tâches affichent l'icône. Le désactiver les supprime. Désactivez-le avant de supprimer l'AppImage.
+Albums you keep offline stay playable without the server. Letting one go leaves its files until the cache needs the room.	Les albums conservés hors ligne restent lisibles sans le serveur. En libérer un laisse ses fichiers jusqu'à ce que le cache ait besoin de la place.
+All shortcuts are back to their defaults.	Tous les raccourcis sont revenus à leurs valeurs par défaut.
+All songs	Tous les titres
+Already in it	Déjà présent
+Also send it to the server	L'envoyer aussi au serveur
+Application menu entry	Entrée du menu d'applications
+Artist	Artiste
+Artist pictures from TheAudioDB	Images d'artistes depuis TheAudioDB
+Artists show up here once the library is synced.	Les artistes apparaissent ici une fois la bibliothèque synchronisée.
+Ask each time, play them anyway, or leave them out.	Demander à chaque fois, les lire quand même ou les laisser de côté.
+Ask each time, take its songs out of the queue, or keep them there.	Demander à chaque fois, retirer ses titres de la file ou les y laisser.
+Asks your own server for an artist's biography when you open the artist (the server may ask Last.fm itself).	Demande à votre propre serveur la biographie d'un artiste quand vous ouvrez l'artiste (le serveur peut interroger Last.fm lui-même).
+Automatic, as songs play, when your server has no lyrics or only lyrics without times (also for files on this computer): sends the title, artist, album and length to LRCLIB. Lyrics that are found are kept on this computer, never sent to your server.	Automatique, pendant la lecture, quand votre serveur n'a pas de paroles ou seulement des paroles sans synchronisation (aussi pour les fichiers de cet ordinateur) : envoie le titre, l'artiste, l'album et la durée à LRCLIB. Les paroles trouvées sont gardées sur cet ordinateur et jamais envoyées à votre serveur.
+Available offline (click to remove)	Disponible hors ligne (cliquer pour retirer)
+Avoid this album	Éviter cet album
+Avoid this artist	Éviter cet artiste
+Avoid this song	Éviter ce titre
+Avoiding something that is in the queue	Éviter quelque chose qui est dans la file
+Back	Retour
+Back to the current line	Revenir à la ligne actuelle
+Back to the default look	Revenir à l'apparence par défaut
+Back to the playing song	Revenir au titre en cours
+Back to the queue	Revenir à la file
+Bar to the bottom	Barre en bas
+Bar to the top	Barre en haut
+Biographies are switched off.	Les biographies sont désactivées.
+Biographies are switched off. Turn a source on in Settings > Online.	Les biographies sont désactivées. Activez une source dans Réglages > En ligne.
+Biography from Wikipedia	Biographie depuis Wikipédia
+Biography from your server	Biographie depuis votre serveur
+Bit depth	Profondeur de bits
+Bit rate	Débit
+Bold	Gras
+Boost on (+3.5 dB). Click to mute, hold to turn the boost off	Boost activé (+3,5 dB). Cliquer pour couper le son, maintenir pour désactiver le boost
+CANCEL	ANNULER
+CHECK AGAIN	VÉRIFIER À NOUVEAU
+CHECK FOR UPDATES	RECHERCHER LES MISES À JOUR
+CHOOSE FILE…	CHOISIR UN FICHIER…
+CLEAR CACHE	VIDER LE CACHE
+CLEAR LYRICS	EFFACER LES PAROLES
+CREATE	CRÉER
+Careful: this address is http, not https. Everything, including the login's token, can be read on the way. Use https unless the server is on your own network.	Attention : cette adresse est en http, pas en https. Tout, y compris le jeton de connexion, peut être lu en chemin. Utilisez https, sauf si le serveur est sur votre propre réseau.
+Change how the sound is drawn	Changer la façon dont le son est dessiné
+Change them, or add more, in Settings > Shortcuts.	Changez-les, ou ajoutez-en, dans Réglages > Raccourcis.
+Changelog	Journal des modifications
+Channels	Canaux
+Choose a picture	Choisir une image
+Choose a playlist picture	Choisir une image de playlist
+Clear search	Effacer la recherche
+Clear the rating	Effacer la note
+Click a shortcut to change it, + adds another. A key that already means something is refused, and you can go to it.	Cliquez sur un raccourci pour le changer, + en ajoute un autre. Une touche qui a déjà un sens est refusée, et vous pouvez y aller.
+Click, then press the new keys (Esc cancels)	Cliquez, puis appuyez sur les nouvelles touches (Échap annule)
+Close	Fermer
+Close search	Fermer la recherche
+Coming later.	Bientôt disponible.
+Connect to a server first	Connectez-vous d'abord à un serveur
+Connecting…	Connexion…
+Could not add the song.	Impossible d'ajouter le titre.
+Could not bring the playlist back.	Impossible de rétablir la playlist.
+Could not create the playlist.	Impossible de créer la playlist.
+Could not delete the playlist.	Impossible de supprimer la playlist.
+Could not follow the singing in this song.	Impossible de suivre le chant dans ce titre.
+Could not listen to this song.	Impossible d'analyser ce titre.
+Could not reach LRCLIB	Impossible de joindre LRCLIB
+Could not remove the duplicates.	Impossible de retirer les doublons.
+Could not remove the song.	Impossible de retirer le titre.
+DELETE	SUPPRIMER
+DISMISS	FERMER
+DONE	TERMINÉ
+Defaults	Par défaut
+Delete	Supprimer
+Delete playlist	Supprimer la playlist
+Delete this profile	Supprimer ce profil
+Delete this widget	Supprimer ce widget
+Disconnected.	Déconnecté.
+Download updates automatically	Télécharger les mises à jour automatiquement
+Downloading for offline…	Téléchargement pour l'écoute hors ligne…
+Drag	Glisser
+Drag a widget to move it, drag an edge to resize it. Esc or Enter when you are done.	Faites glisser un widget pour le déplacer, faites glisser un bord pour le redimensionner. Échap ou Entrée quand vous avez fini.
+Drag to move. The lock keeps a place. X removes a widget.	Glissez pour déplacer. Le cadenas maintient une place. X retire un widget.
+Drop a side widget on the top or bottom of another to stack them. Drag the line between them to resize.	Déposez un widget latéral en haut ou en bas d'un autre pour les empiler. Faites glisser la ligne entre eux pour redimensionner.
+EAT DOWN	MANGER VERS LE BAS
+EAT UP	MANGER VERS LE HAUT
+EATING DOWN	MANGE VERS LE BAS
+EATING UP	MANGE VERS LE HAUT
+EDIT	MODIFIER
+EDIT LAYOUT	MODIFIER LA MISE EN PAGE
+EDIT MODE	MODE ÉDITION
+Eat down	Manger vers le bas
+Eat left	Manger vers la gauche
+Eat right	Manger vers la droite
+Eat up	Manger vers le haut
+Edit Mode	Mode édition
+Edit mode shortcuts	Raccourcis du mode édition
+Edit the biography	Modifier la biographie
+Edited by you	Modifié par vous
+Equalizer	Égaliseur
+Equalizer off	Égaliseur désactivé
+Equalizer on	Égaliseur activé
+Esc or DONE leaves focus mode.	Échap ou TERMINÉ quitte le mode focus.
+Every widget is already on screen.	Tous les widgets sont déjà à l'écran.
+Every widget is hidden.	Tous les widgets sont masqués.
+Everything in it is avoided, so nothing was played.	Tout y est évité, donc rien n'a été lu.
+Favourites	Favoris
+File size	Taille du fichier
+Fill in the address, user name and password.	Renseignez l'adresse, le nom d'utilisateur et le mot de passe.
+Focus in	Mettre en focus
+Focus mode	Mode focus
+Focus out	Quitter le focus
+Following the singing in this song.	Suivi du chant dans ce titre.
+Found a version of these lyrics with times (from LRCLIB).	Une version de ces paroles avec synchronisation a été trouvée (depuis LRCLIB).
+GET A PICTURE	OBTENIR UNE IMAGE
+GET THE BIOGRAPHY	OBTENIR LA BIOGRAPHIE
+Get one from Wikipedia: Settings > Online	En obtenir une depuis Wikipédia : Réglages > En ligne
+Getting ready to listen to this song…	Préparation de l'analyse de ce titre…
+Give the playlist a name.	Donnez un nom à la playlist.
+Go to the album	Aller à l'album
+Go to the artist	Aller à l'artiste
+Hide avoided things in search	Masquer ce qui est évité dans la recherche
+History: the songs played last	Historique : les derniers titres écoutés
+How the lyrics look	Apparence des paroles
+INFO	INFOS
+In playlists	Dans des playlists
+Info	Infos
+It is kept offline with its album: let the album go to change that.	Il est conservé hors ligne avec son album : libérez l'album pour changer cela.
+Jumping to a line plays	Sauter à une ligne lance la lecture
+KEEP	GARDER
+Keep them	Les garder
+Karaoke	Karaoké
+Keep offline	Conserver hors ligne
+Keeping a song offline needs a server.	Garder un titre hors ligne nécessite un serveur.
+Keeps a widget in its place; the others move around it.	Garde un widget à sa place ; les autres se déplacent autour.
+Kept offline with its album	Conservé hors ligne avec son album
+Kept offline. Click to let it go	Conservé hors ligne. Cliquer pour le libérer
+LATER	PLUS TARD
+Leave them out	Les laisser de côté
+LEAVE THEM OUT	LES LAISSER DE CÔTÉ
+Length	Durée
+Line height	Hauteur de ligne
+Line spacing	Espacement des lignes
+Listening to this song…	Analyse de ce titre…
+Listens to the song to time each word.	Analyse le titre pour caler chaque mot.
+Loading lyrics…	Chargement des paroles…
+Loading the library…	Chargement de la bibliothèque…
+Local file	Fichier local
+Lock	Verrouiller
+Looking for a newer version…	Recherche d'une version plus récente…
+Looking for lyrics…	Recherche des paroles…
+Looking…	Recherche…
+Lyric options are back as they were.	Les options des paroles sont revenues à l'état précédent.
+Lyric options are back to the default.	Les options des paroles sont revenues à leurs valeurs par défaut.
+Lyrics kept from LRCLIB	Paroles conservées de LRCLIB
+Lyrics need the server	Les paroles nécessitent le serveur
+Makes everything bigger or smaller. Ctrl and plus or minus do the same from anywhere, Ctrl and 0 goes back to 100%.	Agrandit ou réduit tout. Ctrl et plus ou moins font de même de partout, Ctrl et 0 revient à 100 %.
+Move a widget up or down; the others make room.	Déplacez un widget vers le haut ou le bas ; les autres lui font de la place.
+Move here	Déplacer ici
+Move here, after	Déplacer ici, après
+Move here, before	Déplacer ici, avant
+MusicBrainz, Wikidata and Wikipedia	MusicBrainz, Wikidata et Wikipédia
+Muted. Click to unmute	Son coupé. Cliquer pour le rétablir
+NEW PLAYLIST	NOUVELLE PLAYLIST
+NEW PLAYLIST WITH THIS SONG	NOUVELLE PLAYLIST AVEC CE TITRE
+New playlist	Nouvelle playlist
+New widget	Nouveau widget
+Newest version	Dernière version
+No file chosen	Aucun fichier choisi
+No lyrics for this song	Pas de paroles pour ce titre
+No lyrics for this song. Settings > Online can look them up.	Pas de paroles pour ce titre. Réglages > En ligne peut les chercher.
+No playlists yet.	Aucune playlist pour l'instant.
+None	Aucune
+Not connected to a server.	Non connecté à un serveur.
+Nothing further in the queue can be played now.	Rien d'autre dans la file ne peut être lu maintenant.
+Nothing is playing	Rien n'est en lecture
+Nothing is playing.	Rien n'est en lecture.
+Nothing is sent unless its switch is on. Whatever is asked, the service sees your IP address.	Rien n'est envoyé tant que l'interrupteur correspondant n'est pas activé. Quelle que soit la demande, le service voit votre adresse IP.
+Nothing of this artist is in the local library yet.	Rien de cet artiste n'est encore dans la bibliothèque locale.
+Nothing playing	Rien en lecture
+OPEN IN SETTINGS	OUVRIR LES RÉGLAGES
+On the list	Dans la liste
+Only a widget at the left or right edge can eat the bar's row	Seul un widget au bord gauche ou droit peut manger la ligne de la barre
+Opens the same actions as a menu, and Reset widgets to default.	Ouvre les mêmes actions sous forme de menu, et Réinitialiser les widgets.
+Play them	Les lire
+PLAY THEM TOO	LES LIRE AUSSI
+Pictures	Images
+Pin position	Fixer la position
+Pin to the sidebar	Épingler à la barre latérale
+Pinned	Épinglé
+Pinned: keeps its place	Fixé : garde sa place
+Play album	Lire l'album
+Play all songs	Lire tous les titres
+Play favourites	Lire les favoris
+Play from here	Lire à partir d'ici
+Play next	Lire ensuite
+Play now	Lire maintenant
+Play playlist	Lire la playlist
+Play these songs	Lire ces titres
+Played here	Lu ici
+Playing	En lecture
+Playing an album or playlist with avoided songs	Lire un album ou une playlist avec des titres évités
+Playing the album	Lecture de l'album
+Playing the artist	Lecture de l'artiste
+Playing the playlist	Lecture de la playlist
+Playlist deleted.	Playlist supprimée.
+Playlist name	Nom de la playlist
+Playlist picture	Image de la playlist
+Playlist picture saved on this computer.	Image de la playlist enregistrée sur cet ordinateur.
+Press a key…	Appuyez sur une touche…
+Profile name	Nom du profil
+REFRESH	ACTUALISER
+REMOVE	RETIRER
+REMOVE MY PICTURE	RETIRER MON IMAGE
+Remove them	Les retirer
+RESET	RÉINITIALISER
+RESET ALL	TOUT RÉINITIALISER
+RESET TO DEFAULT	RÉTABLIR PAR DÉFAUT
+RESTART TO UPDATE	REDÉMARRER POUR METTRE À JOUR
+Rating	Note
+Rating a song needs a server.	Noter un titre nécessite un serveur.
+Recently added albums show up here.	Les albums récemment ajoutés apparaissent ici.
+Remove from favourites	Retirer des favoris
+Remove from the queue	Retirer de la file
+Remove this shortcut	Retirer ce raccourci
+Remove widget (you can add it back)	Retirer le widget (vous pouvez le rajouter)
+Removed Vizamba from your application menu.	Vizamba a été retiré de votre menu d'applications.
+Removed from your favourites.	Retiré de vos favoris.
+Removed the lyrics kept from LRCLIB.	Paroles conservées de LRCLIB supprimées.
+Removed the lyrics kept from LRCLIB. They are looked up again as songs play while the switch is on.	Paroles conservées de LRCLIB supprimées. Elles sont de nouveau cherchées pendant la lecture tant que l'interrupteur est activé.
+Removed: click + to add back	Retiré : cliquez sur + pour rajouter
+Removes a widget. It stays in the list below, to add back.	Retire un widget. Il reste dans la liste ci-dessous, pour le rajouter.
+Removes them from this computer.	Les retire de cet ordinateur.
+Reset layout to default	Rétablir la mise en page par défaut
+Reset widgets to default	Rétablir les widgets par défaut
+Right click	Clic droit
+SAVE	ENREGISTRER
+SHORTCUTS	RACCOURCIS
+SHOW ALL	TOUT AFFICHER
+SHOW IT	L'AFFICHER
+SHOW LESS	AFFICHER MOINS
+SHRINK	RÉDUIRE
+SYNCING…	SYNCHRONISATION…
+Sample rate	Fréquence d'échantillonnage
+Save the equalizer profile	Enregistrer le profil d'égaliseur
+Save these settings as a profile	Enregistrer ces réglages comme profil
+Saved your changes to the biography.	Vos modifications de la biographie ont été enregistrées.
+Search	Rechercher
+Search albums	Rechercher des albums
+Search artists, albums, songs	Rechercher artistes, albums, titres
+Search avoided	Rechercher les évités
+Search results leave out what is avoided.	Les résultats de recherche laissent de côté ce qui est évité.
+Search this album	Rechercher dans cet album
+Search this playlist	Rechercher dans cette playlist
+Server, saved on this computer	Serveur, enregistré sur cet ordinateur
+Server, streamed	Serveur, en streaming
+Settings > Avoided	Réglages > Évités
+Settings > Avoided can answer this for you.	Réglages > Évités peut répondre à cela pour vous.
+Settings > Online	Réglages > En ligne
+Shrink toward the left	Réduire vers la gauche
+Shrink toward the right	Réduire vers la droite
+Shuffle album	Lecture aléatoire de l'album
+Shuffle all songs	Tout lire en aléatoire
+Shuffle favourites	Lecture aléatoire des favoris
+Shuffle playlist	Lecture aléatoire de la playlist
+Shuffle these songs	Lecture aléatoire de ces titres
+Sing along now	Chantez avec moi
+Size on the server	Taille sur le serveur
+Song info	Infos du titre
+Songs on this computer	Titres sur cet ordinateur
+Songs you play will be ranked here.	Les titres que vous écoutez seront classés ici.
+Vizamba draws its own title bar and window buttons instead of the system's. Takes effect at once.	Vizamba dessine sa propre barre de titre et ses boutons de fenêtre au lieu de ceux du système. Effet immédiat.
+Vizamba lyrics	Paroles Vizamba
+Stack above	Empiler au-dessus
+Stack below	Empiler en dessous
+Star a song in the player bar, or in its menu, to add it here.	Mettez une étoile à un titre dans la barre du lecteur, ou dans son menu, pour l'ajouter ici.
+Stays here	Reste ici
+Stereo	Stéréo
+Stop avoiding it	Ne plus l'éviter
+Stop avoiding this album	Ne plus éviter cet album
+Stop avoiding this artist	Ne plus éviter cet artiste
+Stop avoiding this song	Ne plus éviter ce titre
+Stop eating	Arrêter de manger
+Stop keeping it offline	Ne plus conserver hors ligne
+Surprise me	Surprenez-moi
+Swap places in the stack	Échanger les places dans la pile
+Swap with	Échanger avec
+Switch Karaoke on to use it.	Activez Karaoké pour l'utiliser.
+Syncing…	Synchronisation…
+TRY AGAIN	RÉESSAYER
+Tell me when search hides something	Me prévenir quand la recherche masque quelque chose
+Text size	Taille du texte
+That album is not in the local library and there is no server.	Cet album n'est pas dans la bibliothèque locale et il n'y a pas de serveur.
+That playlist is not in the local library and there is no server.	Cette playlist n'est pas dans la bibliothèque locale et il n'y a pas de serveur.
+The accent colour follows the cover of the song that is playing.	La couleur d'accent suit la pochette du titre en cours.
+The albums you play most will show up here.	Les albums que vous écoutez le plus apparaîtront ici.
+The bar cannot grow or shrink this way (it is pinned, or needs room for its controls)	La barre ne peut pas grandir ni rétrécir ainsi (elle est fixée, ou a besoin de place pour ses commandes)
+The bar needs room for its controls	La barre a besoin de place pour ses commandes
+The bar or this widget is pinned in place	La barre ou ce widget est fixé en place
+The biography cannot be empty.	La biographie ne peut pas être vide.
+The desktop did not keep the window above the others.	Le bureau n'a pas gardé la fenêtre au-dessus des autres.
+The library has no songs yet.	La bibliothèque n'a pas encore de titres.
+The library has not loaded yet.	La bibliothèque n'est pas encore chargée.
+The library is empty	La bibliothèque est vide
+The logo's plate and name take the accent colour.	Le fond et le nom du logo prennent la couleur d'accent.
+The password is kept in your system keyring (for example KDE Wallet), not in a file.	Le mot de passe est conservé dans le trousseau de votre système (par exemple KDE Wallet), pas dans un fichier.
+The picture is kept here and uploaded to your server.	L'image est gardée ici et envoyée à votre serveur.
+The picture stays on this computer only.	L'image reste uniquement sur cet ordinateur.
+The server accepted the change but its favourites list does not show it.	Le serveur a accepté le changement mais sa liste de favoris ne le montre pas.
+The server changed while the library was being fetched.	Le serveur a changé pendant la récupération de la bibliothèque.
+The server sent no songs, so the library was kept as it was.	Le serveur n'a envoyé aucun titre, la bibliothèque a donc été conservée telle quelle.
+The songs on your server have no genre information.	Les titres de votre serveur n'ont pas d'information de genre.
+There are no favourites to play.	Il n'y a aucun favori à lire.
+There are no favourites to shuffle.	Il n'y a aucun favori à mélanger.
+There is no biography for this artist yet.	Il n'y a pas encore de biographie pour cet artiste.
+There is no room for it. Make the window wider, or delete or narrow another widget first.	Il n'y a pas de place. Élargissez la fenêtre, ou supprimez ou rétrécissez d'abord un autre widget.
+There is nothing to shuffle.	Il n'y a rien à mélanger.
+This address is not encrypted (http): use https if the server is not on your own network.	Cette adresse n'est pas chiffrée (http) : utilisez https si le serveur n'est pas sur votre propre réseau.
+This artist isn't in your library yet.	Cet artiste n'est pas encore dans votre bibliothèque.
+This playlist is empty.	Cette playlist est vide.
+This song has no lyrics.	Ce titre n'a pas de paroles.
+This song's lyrics already have word times.	Les paroles de ce titre ont déjà les temps des mots.
+This song's lyrics have no times.	Les paroles de ce titre n'ont pas de synchronisation.
+Time	Heure
+Title	Titre
+Turning a switch off stops new lookups. Biographies, pictures and lyrics that are already saved stay on this computer.	Désactiver un interrupteur arrête les nouvelles requêtes. Les biographies, images et paroles déjà enregistrées restent sur cet ordinateur.
+UNDO	ANNULER
+Unknown	Inconnu
+Unpin	Désépingler
+Unpin position	Libérer la position
+Unstack	Dépiler
+Unstack it first (right-click it), then move it.	Dépilez-le d'abord (clic droit), puis déplacez-le.
+Unstack, after	Dépiler, après
+Unstack, before	Dépiler, avant
+Updates are not available on this system.	Les mises à jour ne sont pas disponibles sur ce système.
+Visualizer	Visualiseur
+Volume on. Click to mute, hold to boost	Son activé. Cliquer pour couper, maintenir pour amplifier
+Waiting for the lyrics…	En attente des paroles…
+Wayland does not let a program keep its own window on top. Use your desktop's own "keep above" (for example the window's right-click menu).	Wayland ne permet pas à un programme de garder sa propre fenêtre au premier plan. Utilisez la fonction « toujours au-dessus » de votre bureau (par exemple dans le menu clic droit de la fenêtre).
+What is avoided is never suggested: it is left out of Home, of the shuffles and of Surprise me. You can still open and play it yourself.	Ce qui est évité n'est jamais suggéré : ni sur l'accueil, ni en lecture aléatoire, ni avec Surprenez-moi. Vous pouvez toujours l'ouvrir et le lire vous-même.
+When you ask for a biography: sends the artist's name (and its MusicBrainz id) to MusicBrainz, Wikidata and Wikipedia, which gives the article in your language.	Quand vous demandez une biographie : envoie le nom de l'artiste (et son identifiant MusicBrainz) à MusicBrainz, Wikidata et Wikipédia, qui fournissent l'article dans votre langue.
+When you ask for a biography: sends the artist's name to TheAudioDB for a picture, if the artist has none.	Quand vous demandez une biographie : envoie le nom de l'artiste à TheAudioDB pour une image, si l'artiste n'en a pas.
+You have the newest version.	Vous avez la dernière version.
+Your picture was removed from this computer (a copy sent to the server stays there)	Votre image a été retirée de cet ordinateur (une copie envoyée au serveur y reste)
+Your server has no biography for this artist.	Votre serveur n'a pas de biographie pour cet artiste.
+duplicate song	titre en double
+its album	son album
+its artist	son artiste
+that file is not a picture the program can read	ce fichier n'est pas une image que le programme peut lire
+the installer of the update failed	l'installateur de la mise à jour a échoué
+the playlist has changed meanwhile; open it again	la playlist a changé entre-temps ; rouvrez-la
+the song	le titre
+the update could not be unpacked	la mise à jour n'a pas pu être décompressée
+the update has no file name	la mise à jour n'a pas de nom de fichier
+the update has no installer in it	la mise à jour ne contient pas d'installateur
+this copy was not installed by Vizamba's installer or started from its AppImage, so it cannot replace itself: download the new version	cette copie n'a pas été installée par l'installateur de Vizamba ni lancée depuis son AppImage, elle ne peut donc pas se remplacer elle-même : téléchargez la nouvelle version
+this song	ce titre
+updates are not available on this system	les mises à jour ne sont pas disponibles sur ce système
+your server	votre serveur
+1 album	1 album
+1 artist	1 artiste
+1 duplicate song	1 titre en double
+1 result	1 résultat
+1 song	1 titre
+Add “{}” to a playlist	Ajouter « {} » à une playlist
+Added the biography. {}	Biographie ajoutée. {}
+Added “{}” to the queue.	« {} » ajouté à la file.
+Avoiding “{}”: it will not be suggested.	Éviter « {} » : il ne sera pas suggéré.
+Cache cleared: {} freed.	Cache vidé : {} libérés.
+Cache folder: {}	Dossier du cache : {}
+Choose a picture for “{}”. Without one, the playlist shows a cover made from its songs.	Choisissez une image pour « {} ». Sans image, la playlist affiche une pochette faite de ses titres.
+Could not change the application menu entry: {}	Impossible de modifier l'entrée du menu d'applications : {}
+Could not change the favourite: {}	Impossible de modifier le favori : {}
+Could not check for updates: {}	Impossible de rechercher les mises à jour : {}
+Could not get the biography: {}.{}	Impossible d'obtenir la biographie : {}.{}
+Could not keep the album offline: {}	Impossible de garder l'album hors ligne : {}
+Could not open it: {}	Impossible de l'ouvrir : {}
+Could not open the album: {}	Impossible d'ouvrir l'album : {}
+Could not open the playlist: {}	Impossible d'ouvrir la playlist : {}
+Could not save the biography: {}	Impossible d'enregistrer la biographie : {}
+Could not save the picture: {}	Impossible d'enregistrer l'image : {}
+Could not save the pin: {}	Impossible d'enregistrer l'épingle : {}
+Could not save the rating: {}	Impossible d'enregistrer la note : {}
+Could not shuffle: {}	Impossible de mélanger : {}
+Could not update: {}	Impossible de mettre à jour : {}
+Could not use that picture: {}	Impossible d'utiliser cette image : {}
+Delete “{}”? The songs stay in your library; the playlist cannot be brought back.	Supprimer « {} » ? Les titres restent dans votre bibliothèque ; la playlist ne pourra pas être rétablie.
+Deleted the profile “{}”. The sliders stay where they are.	Profil « {} » supprimé. Les curseurs restent où ils sont.
+Download failed: {}	Échec du téléchargement : {}
+Downloading Vizamba {}…	Téléchargement de Vizamba {}…
+Downloading for offline: {}/{}	Téléchargement hors ligne : {}/{}
+Downloading version {}…	Téléchargement de la version {}…
+Installing Vizamba {}…	Installation de Vizamba {}…
+Installing version {}…	Installation de la version {}…
+Keeping {} offline…	Conservation hors ligne de {}…
+Keeping “{}” offline…	Conservation hors ligne de « {} »…
+Library error: {}	Erreur de bibliothèque : {}
+Library error: {}. Will try again in a few minutes.	Erreur de bibliothèque : {}. Nouvel essai dans quelques minutes.
+Library synced: {}.	Bibliothèque synchronisée : {}.
+Library: {}  ·  last synced {}	Bibliothèque : {}  ·  dernière synchronisation {}
+No longer avoiding “{}”.	« {} » n'est plus évité.
+No songs match “{}”.	Aucun titre ne correspond à « {} ».
+Nothing avoided matches “{}”.	Aucun élément évité ne correspond à « {} ».
+Nothing found for “{}”.	Rien trouvé pour « {} ».
+Now playing failed: {}	Échec de « lecture en cours » : {}
+Playlist picture saved here; the server did not take it: {}	Image de la playlist enregistrée ici ; le serveur ne l'a pas acceptée : {}
+REMOVE 1 DUPLICATE	RETIRER 1 DOUBLON
+REMOVE {} DUPLICATES	RETIRER {} DOUBLONS
+Rating removed from “{}”.	Note retirée de « {} ».
+Remove from “{}”	Retirer de « {} »
+Removed from “{}”.	Retiré de « {} ».
+Removed {} from the queue.	{} retirés de la file.
+SHOW MORE ({} of {})	AFFICHER PLUS ({} sur {})
+Saved the equalizer profile “{}”.	Profil d'égaliseur « {} » enregistré.
+Searching for “{}”…	Recherche de « {} »…
+Vizamba {} is ready to install.	Vizamba {} est prêt à être installé.
+The library could not be synced, so your saved library is shown: {}	La bibliothèque n'a pas pu être synchronisée, votre bibliothèque enregistrée est affichée : {}
+The password could not be kept in the system keyring ({}). You will be asked for it again next time.	Le mot de passe n'a pas pu être conservé dans le trousseau du système ({}). Il vous sera redemandé la prochaine fois.
+The playlist “{}” is back.	La playlist « {} » est de retour.
+The profile “{}” is back.	Le profil « {} » est de retour.
+The update could not be downloaded: {}	La mise à jour n'a pas pu être téléchargée : {}
+The update was not installed: {}	La mise à jour n'a pas été installée : {}
+This is Vizamba {}	Voici Vizamba {}
+Version {} is available.	La version {} est disponible.
+Version {} is available. This copy cannot update itself: download it from the releases page.	La version {} est disponible. Cette copie ne peut pas se mettre à jour : téléchargez-la depuis la page des versions.
+Version {} is downloaded and checked.	La version {} est téléchargée et vérifiée.
+What is new in {}	Nouveautés de {}
+could not keep the picture: {}	impossible de garder l'image : {}
+not available. {}	indisponible. {}
+{} albums	{} albums
+{} artists	{} artistes
+{} duplicate songs	{} titres en double
+{} results	{} résultats
+{} songs	{} titres
+“{}” has no duplicates.	« {} » n'a aucun doublon.
+“{}” is no longer kept offline.	« {} » n'est plus conservé hors ligne.
+“{}” is no longer pinned.	« {} » n'est plus épinglé.
+“{}” is not on this computer, and it cannot be fetched now.	« {} » n'est pas sur cet ordinateur et ne peut pas être récupéré maintenant.
+“{}” is pinned to the sidebar.	« {} » est épinglé à la barre latérale.
+“{}” plays next.	« {} » sera lu ensuite.
+Show / hide Vizamba	Afficher / masquer Vizamba
+Most played albums	Albums les plus écoutés
+Most played songs	Titres les plus écoutés
+Recently added	Ajoutés récemment
+Navigation	Navigation
+Page	Page
+Player bar	Barre du lecteur
+just now	à l'instant
+Shuffle	Aléatoire
+reviewed	relue
+not reviewed	non relue
+Local music	Musique locale
+Choose the folder with your music	Choisissez le dossier de votre musique
+Found {} in this folder.	{} trouvés dans ce dossier.
+I'LL ADD A SERVER LATER	J'AJOUTERAI UN SERVEUR PLUS TARD
+Your own music files work without a server. Connect any time in Settings > Server.	Vos propres fichiers de musique fonctionnent sans serveur. Connectez-vous quand vous voulez dans Réglages > Serveur.
+Play the music on this computer	Lire la musique de cet ordinateur
+Choose the folder where your music files are. Everything in it is added here, and plays straight from the disk.	Choisissez le dossier où se trouvent vos fichiers de musique. Tout ce qu'il contient est ajouté ici et lu directement depuis le disque.
+CHOOSE FOLDER	CHOISIR UN DOSSIER
+CHANGE FOLDER	CHANGER DE DOSSIER
+SCAN AGAIN	ANALYSER À NOUVEAU
+Looking for music in this folder…	Recherche de musique dans ce dossier…
+Downloaded	Téléchargés
+Songs you downloaded from your server. They play without it.	Les titres téléchargés depuis votre serveur. Ils se lisent sans lui.
+On this computer	Sur cet ordinateur
+More controls	Plus de commandes
+Showing the time left. Click to show the length	Temps restant affiché. Cliquer pour afficher la durée
+Showing the length. Click to show the time left	Durée affichée. Cliquer pour afficher le temps restant
+Lyrics search: {} of {} songs looked at	Recherche dans les paroles : {} titres sur {} examinés
+Lyrics search needs your server to look at the lyrics once.	La recherche dans les paroles a besoin de votre serveur pour examiner les paroles une fois.
+Playing “{}” from {}.	Lecture de « {} » à partir de {}.
+Lyrics are still being gathered: {} of {} songs looked at so far.	Les paroles sont encore en cours de collecte : {} titres sur {} examinés pour l'instant.
+There is no next song	Aucun titre ne suit
+Scroll to change the volume	Faites défiler pour changer le volume
+Gather lyrics for search	Rassembler les paroles pour la recherche
+Asks your own server for the lyrics of your songs, one at a time in the background, and keeps them on this computer so lyrics can be searched instantly.	Demande à votre propre serveur les paroles de vos titres, une à une en arrière-plan, et les garde sur cet ordinateur pour que les paroles se cherchent instantanément.
+{} widened so the player bar keeps its controls.	{} a été élargi pour que la barre du lecteur garde ses commandes.
+Go to the search	Aller à la recherche
+SHOW ALL ({} of {})	TOUT AFFICHER ({} sur {})
+Albums by {}	Albums de {}
+Songs by {}	Titres de {}
+{} matches	{} correspondances
+COPY ERROR LOG	COPIER LE JOURNAL D'ERREUR
+COPIED	COPIÉ
+Sync the library to see your songs, albums and artists here.	Synchronisez la bibliothèque pour voir ici vos titres, albums et artistes.
+No genres	Aucun genre
+Nothing is avoided	Rien n'est évité
+Colour and motion	Couleur et mouvement
+Size	Taille
+This computer	Cet ordinateur
+Profile	Profil
+Online activity	Activité en ligne
+Online activity needs a server	L'activité en ligne a besoin d'un serveur
+Online activity is off	L'activité en ligne est désactivée
+Online activity is off.	L'activité en ligne est désactivée.
+Switch it on to share what you listen to and to see what the others on this server listen to.	Activez-la pour partager ce que vous écoutez et voir ce que les autres écoutent sur ce serveur.
+SWITCH ON	ACTIVER
+Could not ask the server	Impossible d'interroger le serveur
+Nobody else is listening	Personne d'autre n'écoute
+When someone on your server plays a song, you will see it here.	Quand quelqu'un sur votre serveur écoute un titre, vous le voyez ici.
+Profile needs a server	Le profil a besoin d'un serveur
+You	Vous
+Top artists	Artistes les plus écoutés
+Tells your own server what you are playing now, so the other people on it can see it, and shows you what they play. Switch it off and nothing is sent or asked.	Indique à votre propre serveur ce que vous écoutez, pour que les autres puissent le voir, et vous montre ce qu'ils écoutent. Désactivé, rien n'est envoyé ni demandé.
+now	maintenant
+{} min ago	il y a {} min
+{} h ago	il y a {} h
+{} d ago	il y a {} j
+{} plays	{} lectures
+1 liked song	1 titre aimé
+{} liked songs	{} titres aimés
+1 playlist	1 playlist
+{} playlists	{} playlists
+Nothing played yet.	Rien n'a encore été écouté.
+Play liked songs	Lire les titres aimés
+Shuffle liked songs	Lecture aléatoire des titres aimés
+Online activity is on: click to switch it off	L'activité en ligne est activée : cliquez pour la désactiver
+Online activity is off: click to switch it on	L'activité en ligne est désactivée : cliquez pour l'activer
+Most played artists	Artistes les plus écoutés
+Most played genres	Genres les plus écoutés
+Liked songs	Titres aimés
+Press the star on a song and it shows up here.	Appuyez sur l'étoile d'un titre et il apparaît ici.
+On this server	Sur ce serveur
+Now playing	En lecture
+Add to “{}”	Ajouter à « {} »
+It is already in “{}”.	C'est déjà dans « {} ».
+Added to “{}”.	Ajouté à « {} ».
+“{}” is already pinned.	« {} » est déjà épinglé.
+This song has no album to pin.	Ce titre n'a pas d'album à épingler.
+Pin its album	Épingler son album
+New playlist with this song	Nouvelle playlist avec ce titre
+Open the playlist	Ouvrir la playlist
+“{}” could not be played, so it was skipped.	« {} » n'a pas pu être lu et a été passé.
+“{}” could not be played. Nothing after it can be played now.	« {} » n'a pas pu être lu. Rien après ne peut être lu pour l'instant.
+{} songs could not be played, so they were skipped.	{} titres n'ont pas pu être lus et ont été passés.
+{} songs could not be played. Nothing after them can be played now.	{} titres n'ont pas pu être lus. Rien après ne peut être lu pour l'instant.
+Nothing after it can be played now.	Rien après ne peut être lu pour l'instant.
+The sound device was disconnected. Vizamba goes on when one is available.	Le périphérique audio a été déconnecté. Vizamba reprendra dès qu'un périphérique sera disponible.
+Playing on the sound device in use now.	Lecture sur le périphérique audio utilisé maintenant.
+The picture for this artist is too large to show.	L'image de cet artiste est trop grande pour être affichée.
+The sound device was disconnected, so playback was paused.	Le périphérique audio a été déconnecté, la lecture a donc été mise en pause.
+This song could not be played. Try it again	Ce titre n'a pas pu être lu. Réessayer
+GitHub allows only a few update checks an hour from one network. Try again in {} minutes.	GitHub n'autorise que quelques vérifications de mise à jour par heure depuis un même réseau. Réessayez dans {} minutes.
+LRCLIB is made by one developer. You can support them:	LRCLIB est développé par une seule personne. Vous pouvez la soutenir :
+Activity service	Service d'activité
+Optional: the address of a Vizamba Activity service that runs next to your server and carries live presence. It sees your login's token (not your password) and what you play. Leave it empty to use the server only.	Facultatif : l'adresse d'un service Vizamba Activity qui tourne à côté de votre serveur et transmet la présence en direct. Il voit le jeton de votre connexion (pas votre mot de passe) et ce que vous écoutez. Laissez vide pour n'utiliser que le serveur.
+Connected to the activity service.	Connecté au service d'activité.
+The activity service could not be used: {}	Le service d'activité n'a pas pu être utilisé : {}
+That address is not valid.	Cette adresse n'est pas valide.
+Use https for the activity service unless it is on your own network.	Utilisez https pour le service d'activité, sauf s'il est sur votre propre réseau.
+FOLLOWING	ABONNEMENTS
+Blocked people	Personnes bloquées
+UNBLOCK	DÉBLOQUER
+Blocked {}.	{} bloqué.
+Unblocked {}.	{} débloqué.
+Block {}	Bloquer {}
+Unblock {}	Débloquer {}
+Follow {}	Suivre {}
+Stop following {}	Ne plus suivre {}
+React to {}	Réagir à {}
+Like	J'aime
+Fire	Feu
+Sad	Triste
+Laugh	Rire
+Set its address in Settings > Online.	Indiquez son adresse dans Réglages > En ligne.
+Nobody you follow is listening	Personne parmi vos abonnements n'écoute
+Follow people with the button on their row, or switch FOLLOWING off to see everyone.	Suivez des gens avec le bouton de leur ligne, ou désactivez ABONNEMENTS pour voir tout le monde.
+your song	votre titre
+The activity service is switched off. Only your server is used.	Le service d'activité est désactivé. Seul votre serveur est utilisé.
+Using https. Checking the activity service…	Utilisation de https. Vérification du service d'activité…
+Checking the activity service…	Vérification du service d'activité…
+Connected to the activity service. Nobody else is listening right now.	Connecté au service d'activité. Personne d'autre n'écoute pour l'instant.
+Connected to the activity service. {} listening right now.	Connecté au service d'activité. {} écoutent en ce moment.
+Set the address of the activity service in Settings > Online to see profiles.	Indiquez l'adresse du service d'activité dans Réglages > En ligne pour voir les profils.
+Paused	En pause
+They share these numbers. Their liked songs and playlists stay private.	Ces chiffres sont partagés. Ses titres aimés et ses playlists restent privés.
+This person shares no profile (or the activity service cannot be reached).	Cette personne ne partage aucun profil (ou le service d'activité est injoignable).
+Loading…	Chargement…
+{} reacted with {} to “{}”.	{} a réagi avec {} à « {} ».
+Cut all	Tout couper
+Copy all	Tout copier
+Paste	Coller
+Select all	Tout sélectionner
+Change your picture	Changer votre image
+Remove your picture	Supprimer votre image
+Choose your picture	Choisissez votre image
+Your picture was saved. Everyone using the activity service sees it.	Votre image est enregistrée. Tous ceux qui utilisent le service d'activité la voient.
+Your picture was removed from the activity service.	Votre image a été supprimée du service d'activité.
+Set the address of the activity service in Settings > Online to change your picture.	Indiquez l'adresse du service d'activité dans Réglages > En ligne pour changer votre image.
+Today	Aujourd'hui
+ACCEPT	ACCEPTER
+DECLINE	REFUSER
+Notifications	Notifications
+Invite people you follow to listen together.	Invitez des personnes que vous suivez pour écouter ensemble.
+Invite someone you follow	Inviter quelqu'un que vous suivez
+Invite to party	Inviter à la soirée
+Invite to the party	Inviter à la soirée
+Invite {} to your party	Inviter {} à votre soirée
+Invited {} to the party.	{} a été invité à la soirée.
+Leave the party	Quitter la soirée
+Make {} the DJ	Faire de {} le DJ
+Nobody to invite. Follow someone first.	Personne à inviter. Suivez d'abord quelqu'un.
+Open {}'s profile	Ouvrir le profil de {}
+Party	Soirée
+Remove {} from the party	Retirer {} de la soirée
+The party has ended.	La soirée est terminée.
+The party is full.	La soirée est complète.
+You are the DJ now.	Vous êtes maintenant le DJ.
+You are the DJ: what you play, everyone hears.	Vous êtes le DJ : tout le monde entend ce que vous écoutez.
+{} (DJ)	{} (DJ)
+{} invited you to a party	{} vous a invité à une soirée
+{} invited you to a party.	{} vous a invité à une soirée.
+{} is the DJ now.	{} est maintenant le DJ.
+{} is the DJ: you hear what they play.	{} est le DJ : vous entendez ce que joue le DJ.
+{} joined the party.	{} a rejoint la soirée.
+{} left the party.	{} a quitté la soirée.
+Sent {} to {}.	{} envoyé à {}.
+More emojis	Plus d'emojis
+You can't block yourself.	Vous ne pouvez pas vous bloquer vous-même.
+Suggestions need the activity service.	Les suggestions nécessitent le service d'activité.
+Suggested “{}” to {}.	« {} » a été suggéré à {}.
+{} suggests “{}”.	{} suggère « {} ».
+Suggest to someone	Suggérer à quelqu'un
+Suggest to	Suggérer à
+Nobody else is in the party.	Il n'y a personne d'autre dans la soirée.
+Nobody to suggest it to. Follow someone first.	Personne à qui le suggérer. Suivez d'abord quelqu'un.
+PLAY	LIRE
+OPEN	OUVRIR
+It was not sent: {}	Non envoyé : {}
+Play	Lire
+No emoji found.	Aucun emoji trouvé.
+Search emoji	Chercher un emoji
+Nothing new.	Rien de nouveau.
+Faces	Visages
+People and hands	Personnes et mains
+Hearts and signs	Cœurs et signes
+Animals and nature	Animaux et nature
+Food and drink	Nourriture et boissons
+Music and things	Musique et objets
+EAT	MANGER
+More	Plus
+Eat the widget on the left	Manger le widget de gauche
+Eat the widget on the right	Manger le widget de droite
+Shrink the bar toward the left, giving room back to the widget on the right	Réduire la barre vers la gauche et rendre de la place au widget de droite
+Shrink the bar toward the right, giving room back to the widget on the left	Réduire la barre vers la droite et rendre de la place au widget de gauche
+under {} and {}	sous {} et {}
+Open the party widget	Ouvrir le widget de la soirée
+Close the party widget	Fermer le widget de la soirée
+There is no room for the party widget. Make the window wider, or narrow another widget first.	Il n'y a pas de place pour le widget de la soirée. Élargissez la fenêtre, ou rétrécissez d'abord un autre widget.
+Play “{}”	Lire « {} »
+Open {}	Ouvrir {}
+Add the {} widget	Ajouter le widget {}
+Click to switch it on or off	Cliquez pour activer ou désactiver
+Click to dismiss	Cliquez pour fermer
+Play from the matching line	Lire à partir de la ligne trouvée
+Jump to this line	Aller à cette ligne
+These lyrics have no times	Ces paroles n'ont pas de repères de temps
+Seek: click or drag	Position : cliquer ou glisser
+Hide the queue	Masquer la file
+Show the queue	Afficher la file
+Move the queue to the right	Déplacer la file à droite
+Move the queue to the left	Déplacer la file à gauche
+Clear all notifications	Effacer toutes les notifications
+Open your profile	Ouvrir votre profil
+Open your profile (right-click: leave the party)	Ouvrir votre profil (clic droit : quitter la soirée)
+Album	Album
+Codec	Codec
+Format	Format
+Genre	Genre
+Playlist	Playlist
+Source	Source
+Works with Navidrome, other OpenSubsonic servers and Jellyfin. The password is kept in your system keyring, not in a file.	Fonctionne avec Navidrome, d'autres serveurs OpenSubsonic et Jellyfin. Le mot de passe est conservé dans le trousseau de votre système, pas dans un fichier.
+This folder cannot be read.	Impossible de lire ce dossier.
+1 genre	1 genre
+{} genres	{} genres
+Plays	Lectures
+You are already on this page.	Vous êtes déjà sur cette page.
+The shortcut is hidden. Switch it on again in Settings > Appearance.	Le raccourci est masqué. Réactivez-le dans Réglages > Apparence.
+Shrink to the shortcut	Réduire au raccourci
+{} is already on screen	{} est déjà à l'écran
+Shortcut options	Options du raccourci
+Widget shortcut	Raccourci de widget
+Popup size	Taille de la fenêtre
+Small	Petite
+Medium	Moyenne
+Large	Grande
+HIDE THE SHORTCUT	MASQUER LE RACCOURCI
+Background	Arrière-plan
+Default	Par défaut
+Accent	Accent
+Hide while open	Masquer quand c'est ouvert
+A button at the bottom right of the page that opens a widget (the equalizer, the lyrics...) in a popup.	Un bouton en bas à droite de la page qui ouvre un widget (l'égaliseur, les paroles…) dans une petite fenêtre.
+Close on page click	Fermer en cliquant sur la page
+QR CODE FOR YOUR PHONE	CODE QR POUR VOTRE TÉLÉPHONE
+The password is not in the keyring, so there is nothing to put in a code. Press RECONNECT first.	Le mot de passe n'est pas dans le trousseau, il n'y a donc rien à mettre dans un code. Appuyez d'abord sur SE RECONNECTER.
+The code could not be made.	Impossible de créer le code.
+Include the Activity service	Inclure le service d'activité
+The code holds your password. Anyone who sees it can sign in to your server: close this window when you are done and do not share a picture of it.	Le code contient votre mot de passe. Toute personne qui le voit peut se connecter à votre serveur : fermez cette fenêtre quand vous avez fini et n'en partagez pas d'image.
+SIGN IN WITH YOUR PHONE	SE CONNECTER AVEC LE TÉLÉPHONE
+Sign in with your phone	Se connecter avec le téléphone
+Waiting for your phone…	En attente de votre téléphone…
+The login goes through {} sealed with a key that is only in this code: the service cannot read it.	Les identifiants passent par {}, scellés avec une clé qui n'existe que dans ce code : le service ne peut pas les lire.
+Your phone sent a login. Connect with it?	Votre téléphone a envoyé des identifiants. Se connecter avec ?
+{} as {}	{} en tant que {}
+Activity service: {}	Service d'activité : {}
+What the phone sent could not be opened. Try again.	Impossible d'ouvrir ce que le téléphone a envoyé. Réessayez.
+The Activity service is too old to carry a sign-in. It needs version 0.3.1 or newer.	Le service d'activité est trop ancien pour transmettre une connexion. Il faut la version 0.3.1 ou plus récente.
+The phone did not answer in five minutes. Close this window and try again.	Le téléphone n'a pas répondu en cinq minutes. Fermez cette fenêtre et réessayez.
+CLOSE	FERMER
+Pause between songs	Pause entre les titres
+Silence after a song ends by itself, before the next one starts; up to 5 minutes, 0 is off. Play or Next skips it.	Un silence après la fin naturelle d'un titre, avant le début du suivant ; jusqu'à 5 minutes, 0 le désactive. Lire ou Suivant le saute.
+Fade out and in	Fondu en sortie et en entrée
+Overlap	Chevauchement
+The end of a song plays over the start of the next. Choosing it turns fading off.	La fin d'un titre se joue par-dessus le début du suivant. Ce choix désactive le fondu.
+Songs cannot overlap across a pause. Set the pause to 0 to use it.	Les titres ne peuvent pas se chevaucher à travers une pause. Mettez la pause à 0 pour l'utiliser.
+Next song in {}	Titre suivant dans {}
+Click to type the volume	Cliquez pour saisir le volume
+Paused · next song in {}	En pause · titre suivant dans {}
+Repeats in {}	Reprise dans {}
+Paused · repeats in {}	En pause · reprise dans {}
+Sign in with a code	Se connecter avec un code
+Set up your phone	Configurer votre téléphone
+Shows a code your phone scans: the address, user name and password are typed in for it.	Affiche un code que votre téléphone scanne : l'adresse, le nom d'utilisateur et le mot de passe y sont saisis pour vous.
+Connect to a server first.	Connectez-vous d'abord à un serveur.
+Shows a code your phone scans to send its login here; nothing is typed on this computer.	Affiche un code que votre téléphone scanne pour envoyer ses identifiants ici ; rien n'est saisi sur cet ordinateur.
+Press “Sign in a computer” and point the camera at this code.	Appuyez sur « Connecter un ordinateur » et pointez l'appareil photo vers ce code.
+Open Vizamba on your phone.	Ouvrez Vizamba sur votre téléphone.
+On its first screen press “Scan a code from your computer” and point the camera here.	Sur son premier écran, appuyez sur « Scanner un code de votre ordinateur » et pointez l'appareil photo ici.
+The login is typed in for you: press Connect on the phone.	Les identifiants sont saisis pour vous : appuyez sur Se connecter sur le téléphone.
+Computer	Ordinateur
+Phone	Téléphone
+Your other device	Votre autre appareil
+Nothing is playing here.	Rien n'est en lecture ici.
+Music files on this computer cannot move to another device.	Les fichiers musicaux de cet ordinateur ne peuvent pas passer sur un autre appareil.
+{} sent its music here.	{} a envoyé sa musique ici.
+{} is not there any more.	{} n'est plus là.
+Could not reach your other device: {}	Impossible de joindre votre autre appareil : {}
+Asked {} for its music.	Musique demandée à {}.
+Play on another device	Lire sur un autre appareil
+Play “{}” on	Lire « {} » sur
+The Activity service needs version 0.4.0 or newer for this.	Le service d'activité doit être en version 0.4.0 ou plus récente pour cela.
+No other device is here. Open Vizamba on your phone, signed in as you.	Aucun autre appareil ici. Ouvrez Vizamba sur votre téléphone, connecté à votre compte.
+Paused: {}	En pause : {}
+PLAY THERE	LIRE LÀ-BAS
+PLAY HERE	LIRE ICI
+Move the music between your computer and your phone. Sends this device’s name and the song it plays to your Activity service, also with Online activity off; only your account sees it.	Faites passer la musique entre votre ordinateur et votre téléphone. Envoie le nom de cet appareil et le titre en cours à votre service d'activité, même si l'activité en ligne est désactivée ; seul votre compte le voit.
+Show this device to my other devices	Montrer cet appareil à mes autres appareils
+Name of this device	Nom de cet appareil
+What your other devices call it.	Le nom que lui donnent vos autres appareils.
+Play on…	Lire sur…
+Your devices	Vos appareils
+Nothing came from {}.	Rien n'est arrivé de {}.
+Sent your music to {}.	Votre musique a été envoyée à {}.
+If it does not start, open Vizamba there.	Si elle ne démarre pas, ouvrez Vizamba là-bas.
+{} songs stayed here (music files, or over 200).	{} titres sont restés ici (fichiers musicaux, ou plus de 200).
+Looking for your devices…	Recherche de vos appareils…
+Needs a server and the Activity service: set its address in Settings > Online.	Nécessite un serveur et le service d'activité : indiquez son adresse dans Réglages > En ligne.
+On your phone open Vizamba: Profile, the gear, Sign in with a code.	Sur votre téléphone, ouvrez Vizamba : Profil, l'engrenage, Se connecter avec un code.
+Press Send on the phone, then Connect here.	Appuyez sur Envoyer sur le téléphone, puis sur Se connecter ici.
+Puts {} in the code too.	Met aussi {} dans le code.
+Sent “{}” to {}.	« {} » a été envoyé à {}.
+This replaces {} as {} on this computer.	Cela remplace {} en tant que {} sur cet ordinateur.
+Song menu	Menu du titre
+Put away until the window is wider: {}	Rangé jusqu'à ce que la fenêtre soit plus large : {}
+Player bar animation	Animation de la barre du lecteur
+How the colour behind the player bar moves.	La façon dont la couleur bouge derrière la barre du lecteur.
+Aurora	Aurore
+Orbit	Orbite
+Waves	Vagues
+Breathe	Respiration
+Accent, moving colour and the player bar	Accent, couleur mouvante et barre du lecteur
+Activity	Activité
+Automatic actions	Actions automatiques
+Biographies, pictures and lyrics from the internet	Biographies, images et paroles depuis Internet
+Colour behind the player bar, the full-screen lyrics and the small window.	La couleur derrière la barre du lecteur, les paroles en plein écran et la petite fenêtre.
+Connection	Connexion
+Defaults restored.	Valeurs par défaut rétablies.
+Folder	Dossier
+Glow strength	Intensité de la lueur
+How big everything is drawn	La taille de tout ce qui s'affiche
+How often Vizamba fetches new songs, albums and artists from your server. An empty library is always filled when you start Vizamba.	La fréquence à laquelle Vizamba récupère les nouveaux titres, albums et artistes de votre serveur. Une bibliothèque vide est toujours remplie au démarrage de Vizamba.
+How strong the player bar's colour is.	L'intensité de la couleur de la barre du lecteur.
+Information lookups	Recherches d'informations
+Library sync	Synchro de la bibliothèque
+Loudness levelling	Égalisation du volume
+Move music between your own devices	Faire passer la musique entre vos appareils
+Moving colour	Couleur mouvante
+Animations	Animations
+Things move to their new place instead of jumping.	Les éléments glissent vers leur nouvelle place au lieu de sauter.
+Pointer light	Lumière du pointeur
+The edges of buttons light up near the pointer.	Les bords des boutons s'éclairent près du pointeur.
+Pets	Animaux
+Show a pet	Afficher un animal
+A cat or a dog follows your pointer.	Un chat ou un chien suit votre pointeur.
+Which pet	Quel animal
+Cats	Chats
+Dogs	Chiens
+Ginger cat	Chat roux
+Black cat	Chat noir
+Brown and cream cat	Chat brun et crème
+Grey and pink cat	Chat gris et rose
+White cat	Chat blanc
+Silver tabby cat	Chat tigré argenté
+Golden retriever	Golden retriever
+Akita	Akita
+Great Dane	Dogue allemand
+Schnauzer	Schnauzer
+Saint Bernard	Saint-bernard
+Siberian husky	Husky sibérien
+Speed	Vitesse
+Slow	Lente
+Normal	Normale
+Fast	Rapide
+Distance from the pointer	Distance au pointeur
+Near	Proche
+Far	Éloignée
+Switch Show a pet on to choose.	Activez « Afficher un animal » pour choisir.
+Music files on this computer	Fichiers musicaux sur cet ordinateur
+Music sources	Sources de musique
+Next release	Prochaine version
+No folder is chosen.	Aucun dossier choisi.
+Offline files	Fichiers hors ligne
+Pass a login between your computer and phone	Transmettre une connexion entre votre ordinateur et votre téléphone
+Pause when the output goes away	Mettre en pause quand la sortie disparaît
+Pauses, fades and overlaps between songs	Pauses, fondus et chevauchements entre les titres
+Player bar glow	Lueur de la barre du lecteur
+Previous versions	Versions précédentes
+ReplayGain: evens out the loudness between songs, by track or by album.	ReplayGain : égalise le volume entre les titres, par piste ou par album.
+Restore defaults	Rétablir les valeurs par défaut
+Sound quality	Qualité du son
+Storage	Stockage
+Switch Moving colour on to choose one.	Activez « Couleur mouvante » pour en choisir une.
+Switch Player bar glow on to choose one.	Activez « Lueur de la barre du lecteur » pour en choisir une.
+Switch Player bar glow on to set it.	Activez « Lueur de la barre du lecteur » pour la régler.
+The colour behind covers, headers and the player bar keeps moving.	La couleur derrière les pochettes, les en-têtes et la barre du lecteur reste en mouvement.
+The language of every word	La langue de tous les textes
+The room songs may take on this computer	La place que les titres peuvent occuper sur cet ordinateur
+Transitions	Transitions
+Unplugging the headphones, or losing the sound device, pauses the music. Off: it goes on through the device in use then.	Débrancher le casque, ou perdre le périphérique audio, met la musique en pause. Désactivé : elle continue sur le périphérique alors utilisé.
+What Vizamba does by itself	Ce que Vizamba fait tout seul
+What is kept to play without the server	Ce qui est conservé pour être lu sans le serveur
+What others see, and the Activity service	Ce que voient les autres, et le service d'activité
+When your library is fetched from the server	Quand votre bibliothèque est récupérée du serveur
+Your server, user name and password	Votre serveur, nom d'utilisateur et mot de passe
+A "stop" from a headset, a car or another program does nothing; pause still pauses.	Un « stop » venant d'un casque, d'une voiture ou d'un autre programme ne fait rien ; la pause met toujours en pause.
+A song fades out at its end and the next one fades in. Choosing it turns overlap and Smart fade off.	Un titre s'éteint en fondu à sa fin et le suivant entre en fondu. Ce choix désactive le chevauchement et le fondu intelligent.
+By album	Par album
+By track	Par piste
+Converted format	Format converti
+Custom	Personnalisé
+Custom bit rate	Débit personnalisé
+Ignore remote stop	Ignorer l'arrêt à distance
+Keep Repeat One	Garder « Répéter un titre »
+Levelling preamp	Préampli de l'égalisation
+Longest smart fade	Fondu intelligent le plus long
+Loudness levelling and streaming quality	Égalisation du volume et qualité du streaming
+Makes levelled songs louder or quieter.	Rend les titres égalisés plus forts ou plus doux.
+Next and Previous while paused stay paused.	Suivant et Précédent gardent la pause si la lecture est en pause.
+Off	Désactivé
+On	Activé
+Original (no limit)	Original (sans limite)
+Picks each overlap from how loudly one song ends and the next begins. Until a song has been measured, Overlap applies; albums that run on are left alone.	Choisit chaque chevauchement selon le volume auquel un titre finit et le suivant commence. Tant qu'un titre n'a pas été mesuré, « Chevauchement » s'applique ; les albums enchaînés ne sont pas touchés.
+Remember it	S'en souvenir
+Repeat One after closing	« Répéter un titre » après la fermeture
+Repeat all	Tout répéter
+Skipping keeps the pause	Garder la pause en changeant de titre
+Skipping with Repeat One	Passer un titre avec « Répéter un titre »
+Smart fade	Fondu intelligent
+Stop after this song	Arrêter après ce titre
+Streaming quality	Qualité du streaming
+Switch Smart fade on to set it.	Activez « Fondu intelligent » pour le régler.
+The format the server converts to when a limit applies.	Le format vers lequel le serveur convertit quand une limite s'applique.
+The highest bit rate asked of the server. Original sends your files as they are.	Le débit maximal demandé au serveur. « Original » envoie vos fichiers tels quels.
+Turn it off	Le désactiver
+What Next or Previous does to Repeat One.	Ce que Suivant ou Précédent fait à « Répéter un titre ».
+Whether it is still on the next time Vizamba starts.	S'il est encore activé au prochain démarrage de Vizamba.
+Outputs	Sorties
+Own settings for headphones, speakers and other outputs	Réglages propres au casque, aux enceintes et aux autres sorties
+An output without its own settings uses the ones on the Transitions and Sound quality pages and the equalizer.	Une sortie sans réglages propres utilise ceux des pages Transitions et Qualité du son, ainsi que l'égaliseur.
+Looking for your outputs…	Recherche de vos sorties…
+Own settings	Réglages propres
+Uses the default settings	Utilise les réglages par défaut
+In use	Utilisée
+Use the default settings	Utiliser les réglages par défaut
+Off: this output has its own transitions, levelling and equalizer.	Désactivé : cette sortie a ses propres transitions, sa propre égalisation du volume et son propre égaliseur.
+Equalizer bands	Bandes de l'égaliseur
+Gives this output the bands the equalizer shows now.	Donne à cette sortie les bandes affichées en ce moment par l'égaliseur.
+USE THE CURRENT ONES	UTILISER LES ACTUELLES
+Advanced	Avancé
+All offline files	Tous les fichiers hors ligne
+All settings are back to their defaults.	Tous les réglages sont revenus à leur valeur par défaut.
+Artist details	Détails des artistes
+CANCEL WAITING	ANNULER L'ATTENTE
+CLEAR	VIDER
+Choose where songs are kept	Choisissez où conserver les titres
+Clean-up	Nettoyage
+Covers on this computer	Pochettes sur cet ordinateur
+Detailed logging	Journal détaillé
+Diagnostics	Diagnostic
+Download queue	File de téléchargement
+Downloads	Téléchargements
+Downloads at once	Téléchargements simultanés
+Draws a line around every box.	Trace une ligne autour de chaque zone.
+Esc cancels.	Échap annule.
+Esc keeps the folder as it is.	Échap laisse le dossier tel quel.
+Fetched as soon as you open an album or playlist, so it starts at once.	Récupéré dès que vous ouvrez un album ou une playlist, pour un démarrage immédiat.
+Files nothing refers to: {}	Fichiers que rien n'utilise : {}
+Finished songs you may play again; the ones played longest ago go first. Songs kept offline and the queue are never removed.	Titres terminés que vous pourriez réécouter ; les plus anciennement écoutés partent en premier. Les titres conservés hors ligne et la file ne sont jamais supprimés.
+First song of a list you open	Premier titre d'une liste ouverte
+For songs kept offline, apart from the streaming quality. Changing it fetches them again.	Pour les titres conservés hors ligne, indépendamment de la qualité du streaming. La modifier les récupère de nouveau.
+Free the room taken by pictures and details	Libérer la place prise par les images et les détails
+Full-size covers	Pochettes en taille réelle
+GO ON	CONTINUER
+How many of the coming songs are fetched while one plays.	Combien des titres suivants sont récupérés pendant la lecture.
+Image cache	Cache des images
+Images	Images
+Keep chosen playlists	Conserver les playlists choisies
+Keep covers on this computer	Conserver les pochettes sur cet ordinateur
+Keep favourites offline	Conserver les favoris hors ligne
+Keep newest albums	Conserver les derniers albums
+Keep songs in {}? Move everything that is downloaded, or only the songs you keep offline (the rest is fetched again when wanted).	Conserver les titres dans {} ? Déplacez tout ce qui est téléchargé, ou seulement les titres conservés hors ligne (le reste sera récupéré au besoin).
+Kept by rule	Conservé par règle
+Kept by you {} · by rules {} · recently played {} · covers {}	Conservé par vous {} · par règles {} · écoutés récemment {} · pochettes {}
+Layout outlines	Contours de la mise en page
+Loading ahead	Chargement anticipé
+Logs and figures for finding problems	Journaux et mesures pour trouver les problèmes
+MOVE EVERYTHING	TOUT DÉPLACER
+Most space for automatic files	Place maximale pour les fichiers automatiques
+Moving the songs…	Déplacement des titres…
+Never	Jamais
+New favourites are downloaded.	Les nouveaux favoris sont téléchargés.
+Next songs	Titres suivants
+No limit	Sans limite
+ONLY KEPT SONGS	SEULEMENT LES CONSERVÉS
+Off: covers are fetched again after Vizamba has been closed.	Désactivé : les pochettes sont récupérées de nouveau après la fermeture de Vizamba.
+Only recently played songs; what you keep offline stays.	Seulement les titres écoutés récemment ; ce que vous gardez hors ligne reste.
+PAUSE ALL	TOUT METTRE EN PAUSE
+Playback figures	Mesures de lecture
+Put every setting back to its default?	Remettre tous les réglages à leur valeur par défaut ?
+Quality of kept songs and how many download at once	Qualité des titres conservés et nombre de téléchargements simultanés
+Quality of saved files	Qualité des fichiers enregistrés
+REMOVE ALL	TOUT SUPPRIMER
+RETRY FAILED	RÉESSAYER LES ÉCHECS
+Recently played songs	Titres écoutés récemment
+Remove every offline file ({})? This cannot be undone.	Supprimer tous les fichiers hors ligne ({}) ? Cette action est irréversible.
+Remove files not played for	Supprimer les fichiers non écoutés depuis
+Reset	Réinitialiser
+Reset all settings	Réinitialiser tous les réglages
+SAVE THE LOG	ENREGISTRER LE JOURNAL
+Save the log	Enregistrer le journal
+Saves a file without passwords, tokens or addresses. Nothing is sent.	Enregistre un fichier sans mots de passe, jetons ni adresses. Rien n'est envoyé.
+Share a log	Partager un journal
+Sharper covers that take more room and data.	Des pochettes plus nettes, qui prennent plus de place et de données.
+Shows the engine's figures in a corner.	Affiche les mesures du moteur dans un coin.
+Song details from the internet	Détails des titres depuis Internet
+Space for playback	Place pour la lecture
+Space for recently played	Place pour les écoutes récentes
+Space used	Place utilisée
+Start over with the defaults	Repartir des valeurs par défaut
+The albums added to your server last.	Les derniers albums ajoutés à votre serveur.
+The log could not be saved.	Impossible d'enregistrer le journal.
+The log is saved. Send it to the developer if you want to; nothing was sent.	Le journal est enregistré. Envoyez-le au développeur si vous le souhaitez ; rien n'a été envoyé.
+The playing song and those loaded ahead: nothing more is loaded ahead once it is full.	Le titre en cours et ceux chargés d'avance : une fois la place remplie, plus rien n'est chargé d'avance.
+The songs are in their new place.	Les titres sont à leur nouvelle place.
+The songs could not be moved; the folder is unchanged.	Impossible de déplacer les titres ; le dossier reste inchangé.
+USE THE USUAL ONE	UTILISER L'HABITUEL
+Unused files	Fichiers inutilisés
+Unused images	Images inutilisées
+What is fetched before it is needed	Ce qui est récupéré avant d'être nécessaire
+Where songs are kept	Où sont conservés les titres
+Writes much more to the log, to find a problem.	Écrit beaucoup plus dans le journal, pour trouver un problème.
+{} downloading, {} waiting, {} failed	{} en téléchargement, {} en attente, {} en échec
+{} freed.	{} libérés.
+{} months	{} mois
+{} on this computer	{} sur cet ordinateur
+{} that cannot be brought back without downloading again.	{} qui ne reviendront qu'en les téléchargeant de nouveau.
+No setting matches “{}”.	Aucun réglage ne correspond à « {} ».
+Not applied yet	Pas encore appliqué
+Not connected	Non connectée
+Reset to default	Rétablir la valeur par défaut
+Search settings	Rechercher dans les réglages
+available offline	disponible hors ligne
+Downloading: {} of {}	Téléchargement : {} sur {}
+Increase	Augmenter
+Decrease	Diminuer
+Example song	Titre d'exemple
+Example artist	Artiste d'exemple
+DISCARD	ABANDONNER
+Playlist picture saved and sent to the server. Your phone shows it after its next library sync.	Image de la playlist enregistrée et envoyée au serveur. Votre téléphone l'affichera après sa prochaine synchronisation de la bibliothèque.
+Your picture was removed from this computer and from your server.	Votre image a été retirée de cet ordinateur et de votre serveur.
+Removed here; the server kept its copy: {}	Retirée ici ; le serveur a gardé sa copie : {}
+Themes	Thèmes
+Colours, fonts and your own themes	Couleurs, polices et vos propres thèmes
+Elegant	Élégant
+Playful	Ludique
+Minimalist	Minimaliste
+Brutalist	Brutaliste
+My theme	Mon thème
+Brightness	Luminosité
+Dark	Sombre
+Light	Clair
+Your own theme is as bright as the background you pick.	Votre thème est aussi clair que l'arrière-plan que vous choisissez.
+With Accent from the cover on (Appearance > Colour and motion), the accent follows the song; off, it is the theme's.	Avec « Couleur d'accent de la pochette » activé (Apparence > Couleur et mouvement), l'accent suit le titre ; sinon, c'est celui du thème.
+Text	Texte
+Corners	Coins
+Sharp	Droits
+Soft	Adoucis
+Round	Arrondis
+Thick borders	Bordures épaisses
+The text would be too hard to read on this background.	Le texte serait trop difficile à lire sur cet arrière-plan.
+The accent would hardly show on this background.	L'accent se verrait à peine sur cet arrière-plan.
+Removed those lyrics from this song.	Ces paroles ont été retirées de ce titre.
+Lyrics are allowed on this song again.	Les paroles sont de nouveau autorisées pour ce titre.
+Could not remove the lyrics: {}	Impossible de retirer les paroles : {}
+Could not bring the lyrics back: {}	Impossible de récupérer les paroles : {}
+Lyrics from LRCLIB. If they belong to another song, take them off this one.	Paroles de LRCLIB. Si elles appartiennent à un autre titre, retirez-les de celui-ci.
+Lyrics from your server. Taking them off hides them on this computer; the server keeps them.	Paroles de votre serveur. Les retirer les masque sur cet ordinateur ; le serveur les garde.
+You took the lyrics off this song.	Vous avez retiré les paroles de ce titre.
+You took the lyrics off this song. Song info brings them back.	Vous avez retiré les paroles de ce titre. Les infos du titre permettent de les récupérer.
+REMOVE THESE LYRICS	RETIRER CES PAROLES
+BRING LYRICS BACK	RÉCUPÉRER LES PAROLES
+Apply or discard your changes before leaving this page.	Appliquez ou abandonnez vos modifications avant de quitter cette page.
+Change it or discard it before leaving this page.	Modifiez-le ou abandonnez-le avant de quitter cette page.
+The DJ controls the music	Le DJ contrôle la musique
+The DJ controls the music. Leave the party to play your own.	Le DJ contrôle la musique. Quittez la soirée pour lire la vôtre.
+Followers	Abonnés
+Following	Abonnements
+Nobody follows you yet.	Personne ne vous suit pour l'instant.
+You follow nobody yet.	Vous ne suivez personne pour l'instant.
+Nobody yet.	Personne pour l'instant.
+Set the address of the activity service in Settings > Online.	Indiquez l'adresse du service d'activité dans Réglages > En ligne.
+The activity service has to be version 0.5.0 or newer to list another person's followers.	Le service d'activité doit être en version 0.5.0 ou plus récente pour lister les abonnés d'une autre personne.
+1 artist has no biography saved here. Get it from your server?	1 artiste n'a pas de biographie enregistrée ici. La récupérer de votre serveur ?
+{} artists have no biography saved here. Get them from your server?	{} artistes n'ont pas de biographie enregistrée ici. Les récupérer de votre serveur ?
+Also save your server's lyrics for all songs	Enregistrer aussi les paroles de votre serveur pour tous les titres
+Artists still empty: {}.	Artistes encore vides : {}.
+Songs without timed lyrics: {}.	Titres sans paroles synchronisées : {}.
+Ask Wikipedia and TheAudioDB	Demander à Wikipedia et TheAudioDB
+Sends artists' names and switches these lookups on.	Envoie les noms des artistes et active ces recherches.
+Ask LRCLIB	Demander à LRCLIB
+Sends titles and artists and switches this lookup on.	Envoie les titres et les artistes et active cette recherche.
+Don't ask again	Ne plus demander
+Settings > Online > Information lookups changes this.	Cela se change dans Réglages > En ligne > Recherches d'informations.
+Ask	Demander
+Always	Toujours
+Filling in	Complétion en cours
+Fill artists from your server	Compléter les artistes depuis votre serveur
+Then from the internet	Puis depuis Internet
+Save lyrics for all songs ahead	Enregistrer d'avance les paroles de tous les titres
+{} of {}	{} sur {}
+Stop	Arrêter
+Empty artists	Artistes vides
+Artists missing a biography or a picture: {}	Artistes sans biographie ou sans image : {}
+Get now	Récupérer
+Filling in stopped: the other side could not be reached. It goes on at the next start.	La complétion s'est arrêtée : l'autre côté est injoignable. Elle reprendra au prochain démarrage.
+Finished filling in what was missing.	Tout ce qui manquait a été complété.
+After a sync, for artists with nothing saved here.	Après une synchronisation, pour les artistes sans rien d'enregistré ici.
+For what the server leaves empty, from the lookups that are switched on.	Pour ce que le serveur laisse vide, avec les recherches activées.
+Your server's lyrics are saved on this computer, so they show at once. LRCLIB is asked as chosen above.	Les paroles de votre serveur sont enregistrées sur cet ordinateur et s'affichent donc aussitôt. LRCLIB est interrogé selon le choix ci-dessus.
+GET	RÉCUPÉRER
+NOT NOW	PAS MAINTENANT
+STOP	ARRÊTER
+GET NOW	RÉCUPÉRER
+Filling now	Complétion en cours
+Nothing is missing.	Il ne manque rien.
+Disconnect	Se déconnecter
+Disconnect from {}?	Se déconnecter de {} ?
+Esc keeps you in your party. The invitation waits in the Party widget.	Échap vous garde dans votre soirée. L'invitation attend dans le widget Soirée.
+JOIN	REJOINDRE
+Keep playing	Continuer la lecture
+Keep songs kept offline	Garder les titres conservés hors ligne
+LEAVE AND JOIN	QUITTER ET REJOINDRE
+Leave the party you are in to join {}'s?	Quitter votre soirée pour rejoindre celle de {} ?
+Library synced, but “{}” isn't on your server.	Bibliothèque synchronisée, mais « {} » n'est pas sur votre serveur.
+Library synced. “{}” is in it now.	Bibliothèque synchronisée. « {} » en fait maintenant partie.
+Music from this server stops, and its songs leave the queue.	La musique de ce serveur s'arrête et ses titres quittent la file.
+STAY	RESTER
+Syncing your library…	Synchronisation de votre bibliothèque…
+Syncing your library… {}	Synchronisation de votre bibliothèque… {}
+The library can't be synced without a server.	La bibliothèque ne peut pas être synchronisée sans serveur.
+The library could not be synced: {}	Impossible de synchroniser la bibliothèque : {}
+The sound moved to another output, so playback was paused.	Le son est passé sur une autre sortie, la lecture a donc été mise en pause.
+The sound moves to another output that is there: you chose it, the system's default changed, or a new device took over.	Le son passe sur une autre sortie disponible : vous l'avez choisie, la sortie par défaut du système a changé ou un nouvel appareil a pris le relais.
+They stay on this computer for when you connect again. Off: they are deleted.	Ils restent sur cet ordinateur pour votre prochaine connexion. Désactivé : ils sont supprimés.
+This computer's copy of the library is removed.	La copie de la bibliothèque sur cet ordinateur est supprimée.
+When the output device changes	Quand le périphérique de sortie change
+You leave the party.	Vous quittez la soirée.
+Your saved password is deleted from the keyring.	Votre mot de passe enregistré est supprimé du trousseau.
+{} suggests “{}”, but it isn't on your server.	{} suggère « {} », mais ce titre n'est pas sur votre serveur.
+“{}” isn't on your server.	« {} » n'est pas sur votre serveur.
+Pause	Pause
+That invitation is no longer open.	Cette invitation n'est plus valable.
+Add from your library	Ajouter depuis votre bibliothèque
+Add to the end of the queue	Ajouter à la fin de la file
+Everyone	Tout le monde
+Like everyone	Comme tout le monde
+Nothing	Rien
+Open the Party widget	Ouvrir le widget Soirée
+Party · {} listening · DJ: {}	Soirée · {} à l'écoute · DJ : {}
+Suggest only	Suggérer seulement
+Suggested · {}	Suggestions · {}
+Suggestions wait in your queue for you to take or turn down; songs added go straight to its end.	Les suggestions attendent dans votre file que vous les acceptiez ou les refusiez ; les titres ajoutés vont directement à la fin.
+Take it back	La retirer
+The DJ isn't taking songs from the party now.	Le DJ n'accepte pas de titres de la soirée pour le moment.
+Took back “{}”.	« {} » retiré.
+Turn it down	Refuser
+Waiting for the DJ	En attente du DJ
+Who may add	Qui peut ajouter
+Who may add to your queue	Qui peut ajouter à votre file
+You have {} open suggestions. Wait for the DJ, or take one back in the queue.	Vous avez {} suggestions en attente. Attendez le DJ, ou retirez-en une dans la file.
+You're the DJ · {} listening	Vous êtes le DJ · {} à l'écoute
+Your suggestions · {} of {}	Vos suggestions · {} sur {}
+{} added “{}” to the queue.	{} a ajouté « {} » à la file.
+{} and {} others	{} et {} autres
+Add to the DJ's queue	Ajouter à la file du DJ
+Suggest to the DJ	Suggérer au DJ
+{}'s queue	File de {}
+Cleared {} suggestions.	{} suggestions effacées.
+Paused here · Play rejoins {}	En pause ici · Lire vous ramène à {}
+SHOW ALL ({})	TOUT AFFICHER ({})
+That song couldn't be added. It stays in the list.	Impossible d'ajouter ce titre. Il reste dans la liste.
+The party is over. Your own queue is back.	La soirée est terminée. Votre propre file est de retour.
+{} and 1 other	{} et 1 autre
+{} isn't taking songs from you now.	{} n'accepte plus vos titres.
+{} lets you add songs to the queue now.	{} vous laisse maintenant ajouter des titres à la file.
+{} lets you suggest songs now.	{} vous laisse maintenant suggérer des titres.
+{} turned down “{}”.	{} a refusé « {} ».
+Leave the party? {} becomes the DJ.	Quitter la soirée ? {} devient le DJ.
+LEAVE	QUITTER
+Esc keeps you in the party.	Échap vous garde dans la soirée.
+A new body font takes over when Vizamba starts again; titles change at once.	Une nouvelle police de texte s'applique au redémarrage de Vizamba ; les titres changent aussitôt.
+A new theme of your own, starting from the one shown	Un nouveau thème à vous, à partir de celui affiché
+A notice on a floating surface	Un avis sur une surface flottante
+Body font	Police du texte
+Borders	Bordures
+Built-in themes keep their own fonts and colours. To change them, press New theme: it starts as a copy of the one shown.	Les thèmes intégrés gardent leurs polices et leurs couleurs. Pour les modifier, appuyez sur Nouveau thème : il commence comme une copie de celui affiché.
+Close the picker	Fermer le sélecteur
+Colours	Couleurs
+Delete this theme	Supprimer ce thème
+Deleted the theme “{}”.	Thème « {} » supprimé.
+Effects	Effets
+Everything else: lists, buttons, settings.	Tout le reste : listes, boutons, réglages.
+Faint text	Texte pâle
+Floating surfaces	Surfaces flottantes
+Fonts: Inter, Fraunces, Baloo 2, Space Grotesk and IBM Plex Sans, all free (SIL Open Font License).	Polices : Inter, Fraunces, Baloo 2, Space Grotesk et IBM Plex Sans, toutes libres (SIL Open Font License).
+Frames and outlines twice as thick, as Brutalist has them.	Cadres et contours deux fois plus épais, comme dans le thème Brutaliste.
+Gradients	Dégradés
+How strongly they glow and whether they move is in Appearance > Colour and motion.	Leur intensité et leur mouvement se règlent dans Apparence > Couleur et mouvement.
+Midnight Radio	Radio de minuit
+Name of the theme	Nom du thème
+New theme	Nouveau thème
+Page names and the names of albums, artists and playlists.	Noms des pages, des albums, des artistes et des playlists.
+Panels	Panneaux
+Pick a colour	Choisir une couleur
+Readable: at least {} : 1 is needed here.	Lisible : il faut au moins {} : 1 ici.
+Shape	Forme
+Supporting text	Texte secondaire
+The glow behind page headers and the colours drifting over the player bar. Off: flat surfaces and a quiet wash on the bar.	La lueur derrière les en-têtes de page et les couleurs qui dérivent sur la barre du lecteur. Désactivé : des surfaces unies et une teinte discrète sur la barre.
+Theme {}	Thème {}
+Title font	Police des titres
+Too faint: at least {} : 1 is needed here.	Trop pâle : il faut au moins {} : 1 ici.
+Type	Texte
+Use {}	Utiliser {}
+Worked out from them	Déduites de celles-ci
+Your theme	Votre thème
+PRIMARY	PRINCIPAL
+SECONDARY	SECONDAIRE
+QUIET	DISCRET
+Apply or discard the changes to “{}” first.	Appliquez ou abandonnez d'abord les modifications de « {} ».
+Added “{}”. Press APPLY to use it.	« {} » ajouté. Appuyez sur APPLIQUER pour l'utiliser.
+Ocean	Océan
+Forest	Forêt
+Sunset	Coucher de soleil
+Neon	Néon
+Rounded	Arrondis
+Soft corners	Coins adoucis
+Serif titles	Titres à empattements
+Yours	Les vôtres
+No theme has that yet.	Aucun thème ne correspond pour l'instant.
+All	Tous
+Your picture	Votre image
+Needs a server and the Activity service.	Nécessite un serveur et le service d'activité.
+The sign-in goes through your Activity service. Type its address; your phone has to use the same one.	La connexion passe par votre service d'activité. Saisissez son adresse ; votre téléphone doit utiliser le même.
+SHOW CODE	AFFICHER LE CODE
+CHANGE ADDRESS	CHANGER L'ADRESSE
+Set the activity service's address in Settings first.	Indiquez d'abord l'adresse du service d'activité dans les Réglages.
+The Activity service could not be used: {}	Impossible d'utiliser le service d'activité : {}
+Choose the folder with your music to see your songs, albums and artists here.	Choisissez le dossier contenant votre musique pour voir ici vos titres, albums et artistes.
+Could not save the playlist.	Impossible d'enregistrer la playlist.
+Its files are no longer in your music folder.	Ses fichiers ne sont plus dans votre dossier de musique.
+The server cannot hold files from this device.	Le serveur ne peut pas accueillir les fichiers de cet appareil.
+Only songs in your library can go into a playlist.	Seuls les titres de votre bibliothèque peuvent aller dans une playlist.
+Created “{}”.	« {} » créée.
+Removed {} from “{}”.	Retiré : {} de « {} ».
+The DJ is playing a file only they have	Le DJ lit un fichier que lui seul possède
+LOCAL	LOCAL
+CHOOSE MUSIC FOLDER	CHOISIR LE DOSSIER DE MUSIQUE
+INCLUDE	INCLURE
+KEEP SEPARATE	GARDER À PART
+Include these songs in your library?	Inclure ces titres dans votre bibliothèque ?
+Settings > Music sources > Local music can change this. Esc asks again later.	Vous pourrez le changer dans Réglages > Sources de musique > Musique locale. Avec Échap, la question reviendra plus tard.
+Include local music in your library	Inclure la musique locale dans votre bibliothèque
+Its songs show beside the server's in Home, Artists, Albums, Songs, Genres and search.	Ses titres apparaissent à côté de ceux du serveur dans Accueil, Artistes, Albums, Titres, Genres et la recherche.
+Without a server your local music is your library.	Sans serveur, votre musique locale est votre bibliothèque.
+Show the Local label	Afficher l'étiquette Local
+Marks what is only on this computer.	Signale ce qui n'existe que sur cet ordinateur.
+The label shows only beside a server's library.	L'étiquette n'apparaît qu'à côté de la bibliothèque d'un serveur.
+Your local music stays.	Votre musique locale reste.
+From your server	De votre serveur
+From Wikipedia, CC BY-SA	De Wikipedia, CC BY-SA
+From Wikipedia ({}), CC BY-SA	De Wikipedia ({}), CC BY-SA
+Info: {}	Infos : {}
+Sound output	Sortie audio
+System’s choice	Choix du système
+Only Vizamba’s sound moves. The system keeps its own choice.	Seul le son de Vizamba change de sortie. Le système garde son propre choix.
+Playing on {}.	Lecture sur {}.
+That output could not be used, so Vizamba uses the system's.	Cette sortie n'a pas pu être utilisée, Vizamba utilise donc celle du système.
+Send Vizamba’s sound here. The system keeps its own choice, and Vizamba follows it again the next time it starts.	Envoie le son de Vizamba ici. Le système garde son propre choix, et Vizamba le suivra de nouveau à son prochain démarrage.
+USE THIS OUTPUT	UTILISER CETTE SORTIE
+IN USE	UTILISÉE
+{} is gone, so Vizamba uses the system's output.	{} n'est plus là, Vizamba utilise donc la sortie du système.
+Connect this output to use it.	Connectez cette sortie pour l'utiliser.
+Share my listening for mixes	Partager mes écoutes pour les mix
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks.	Envoie vos favoris et vos nombres d'écoutes au service d'activité. Les autres ne voient que les titres choisis par un mix.
+Make mixes from your listening?	Créer des mix à partir de vos écoutes ?
+Today's playlist	Playlist du jour
+Renews every day.	Se renouvelle chaque jour.
+The Activity service is too old for mixes.	Le service d'activité est trop ancien pour les mix.
+Mixes need a Navidrome server.	Les mix nécessitent un serveur Navidrome.
+Mixes only pick songs from them, if they share.	Les mix ne prennent que des titres chez cette personne, si elle partage.
+Deleted “{}”.	« {} » supprimé.
+The layout is back to its default.	La mise en page est revenue à sa valeur par défaut.
+The queue was replaced.	La file a été remplacée.
+The rules for keeping songs are switched off too.	Les règles de conservation des titres sont désactivées aussi.
+Every setting goes back to its default. Your login, kept files, playlists, avoided list, own themes, equalizer profiles and window layout stay.	Chaque réglage revient à sa valeur par défaut. Vos identifiants, fichiers conservés, playlists, éléments évités, thèmes, profils d'égaliseur et la mise en page restent.
+“{}” stopped early: its file is damaged or incomplete.	« {} » s'est arrêté trop tôt : son fichier est abîmé ou incomplet.
+“{}” stopped early. Its copy was incomplete and will be downloaded again.	« {} » s'est arrêté trop tôt. Sa copie était incomplète et sera téléchargée de nouveau.
+1 minute ago	il y a 1 minute
+{} minutes ago	il y a {} minutes
+1 hour ago	il y a 1 heure
+{} hours ago	il y a {} heures
+1 day ago	il y a 1 jour
+{} days ago	il y a {} jours
+Headset buttons	Boutons du casque
+What presses of the headset's button do	Ce que font les pressions sur le bouton du casque
+Play / pause	Lire / pause
+Favourite	Favori
+Repeat	Répéter
+One press	Une pression
+Two presses	Deux pressions
+Three presses	Trois pressions
+The computer cannot tell a headset's button from a keyboard's play/pause key or the system's media controls, so this is for all of them. With two and three presses set to Nothing, one press acts at once.	L'ordinateur ne distingue pas le bouton d'un casque de la touche lecture/pause d'un clavier ni des commandes multimédias du système ; ce réglage vaut donc pour tous. Si deux et trois pressions sont réglées sur « Rien », une pression agit aussitôt.
+Pet pixel art by	Animaux en pixel art par
+Home albums	Albums de l'accueil
+Cards	Cartes
+Classic	Classique
+How the most played albums look on Home.	L'apparence des albums les plus écoutés sur l'accueil.
+Show fewer pinned items	Afficher moins d'éléments épinglés
+Show all {} pinned items	Afficher les {} éléments épinglés
+WAVE	ONDE
+{} files named like music were skipped: they are not music inside.	{} fichiers au nom de musique ont été ignorés : leur contenu n'est pas de la musique.
+Zoom	Zoom
+-90°	-90°
++90°	+90°
+Turn: {}°	Rotation : {}°
+Reading the picture…	Lecture de l'image…
+Saving…	Enregistrement…
+Drag the picture to move it. Scroll to zoom.	Faites glisser l'image pour la déplacer. Utilisez la molette pour zoomer.
+That file could not be read.	Impossible de lire ce fichier.
+That is not an ordinary file.	Ce n'est pas un fichier ordinaire.
+That picture is larger than 10 MB.	Cette image dépasse 10 Mo.
+That file is not a PNG, JPEG, GIF or WebP picture.	Ce fichier n'est pas une image PNG, JPEG, GIF ou WebP.
+That picture has too many pixels (most 8192 a side).	Cette image a trop de pixels (8192 par côté au maximum).
+That file is not a music file.	Ce fichier n'est pas un fichier musical.
+could not keep the picture	impossible de conserver l'image
+Pointer light in the accent	Lumière du pointeur dans la couleur d'accent
+Shuffle cards	Cartes de lecture aléatoire
+How the All songs, Favourites and Surprise me cards look on Home.	L'apparence des cartes Tous les titres, Favoris et Surprenez-moi sur l'accueil.
+Covers in a corner	Pochettes dans un coin
+Covers all over	Pochettes partout
+Nothing by {} is in your library yet.	Rien de {} n'est encore dans votre bibliothèque.
+That is not on your server.	Ce n'est pas sur votre serveur.
+Added {} to the queue.	{} : ajouté à la file.
+There is nothing in it to add.	Il n'y a rien à ajouter.
+Could not get the songs: {}	Impossible d'obtenir les titres : {}
+Open a link	Ouvrir un lien
+You are going to leave Vizamba and open this address in your browser.	Vous allez quitter Vizamba et ouvrir cette adresse dans votre navigateur.
+Checking…	Vérification…
+DOWNLOAD UPDATE	TÉLÉCHARGER LA MISE À JOUR
+Downloading…	Téléchargement…
+Installing…	Installation…
+Vizamba {} is available.	Vizamba {} est disponible.
+Your own pet	Votre propre animal
+Your own	Le vôtre
+Add your own pet	Ajouter votre propre animal
+Choose your pet's picture	Choisissez l'image de votre animal
+Frames: {}	Images : {}
+Fewer frames	Moins d'images
+More frames	Plus d'images
+Only a PNG strip of frames or an animated GIF can be a pet.	Seule une bande PNG d'images ou un GIF animé peut servir d'animal.
+That picture is too big.	Cette image est trop grande.
+That file could not be read as a picture.	Impossible de lire ce fichier comme une image.
+The picture's width does not divide into that many frames.	La largeur de l'image ne se divise pas en autant d'images.
+A pet can have at most {} frames.	Un animal peut avoir au plus {} images.
+A frame can be at most {} pixels a side.	Une image peut mesurer au plus {} pixels de côté.
+A frame must be at least {} pixels a side.	Une image doit mesurer au moins {} pixels de côté.
+Nothing is drawn in that picture.	Rien n'est dessiné sur cette image.
+Your own pet could not be saved, so it stays only until Vizamba closes.	Votre animal n'a pas pu être enregistré ; il reste donc seulement jusqu'à la fermeture de Vizamba.
+Your own pet is ready.	Votre animal est prêt.
+Your own pet was removed.	Votre animal a été retiré.
+A PNG strip with the frames side by side, or an animated GIF: up to {} frames, each up to {} pixels a side. It walks, runs and calls with all of them and rests on the first.	Une bande PNG avec les images côte à côte, ou un GIF animé : jusqu'à {} images, chacune jusqu'à {} pixels de côté. Il marche, court et appelle avec toutes, et se repose sur la première.
+Reading artists…	Lecture des artistes…
+Reading albums… {} of about {}	Lecture des albums… {} sur environ {}
+Reading albums… {}	Lecture des albums… {}
+Reading songs… {} of about {}	Lecture des titres… {} sur environ {}
+Reading songs… {}	Lecture des titres… {}
+Reading playlists and favourites…	Lecture des playlists et des favoris…
+{} (going on where it stopped)	{} (reprise là où elle s'était arrêtée)
+Syncing the library…	Synchronisation de la bibliothèque…
+Syncing: {} of about {} albums	Synchronisation : {} albums sur environ {}
+Syncing: {} albums	Synchronisation : {} albums
+Syncing: {} of about {} songs	Synchronisation : {} titres sur environ {}
+Syncing: {} songs	Synchronisation : {} titres
+Start radio	Lancer une radio
+Share link	Partager un lien
+Made for you	Conçu pour vous
+A radio needs a server.	Une radio nécessite un serveur.
+A radio cannot start from a file on this computer.	Une radio ne peut pas partir d'un fichier de cet ordinateur.
+Looking for songs like “{}”…	Recherche de titres proches de « {} »…
+Could not start a radio: {}	Impossible de lancer la radio : {}
+Your server found no songs like “{}”.	Votre serveur n'a trouvé aucun titre proche de « {} ».
+Share links need a server.	Les liens de partage nécessitent un serveur.
+A file on this computer cannot be shared as a link.	Un fichier de cet ordinateur ne peut pas être partagé par un lien.
+Making a link…	Création du lien…
+Link to “{}” copied: {}	Lien vers « {} » copié : {}
+Your server does not offer share links. Switch sharing on in its settings.	Votre serveur ne propose pas de liens de partage. Activez le partage dans ses réglages.
+Your server does not let you make share links.	Votre serveur ne vous autorise pas à créer des liens de partage.
+Could not make a link: {}	Impossible de créer le lien : {}
+The link no longer works.	Le lien ne fonctionne plus.
+Could not take the link back: {}	Impossible de retirer le lien : {}
+Radio	Radio
+1 station	1 station
+{} stations	{} stations
+Radio needs a server	La radio nécessite un serveur
+Your radio stations are kept on your music server.	Vos stations de radio sont conservées sur votre serveur de musique.
+Could not read the stations	Impossible de lire les stations
+Your server did not give the stations: {}	Votre serveur n'a pas fourni les stations : {}
+RELOAD	RECHARGER
+Looking for your stations…	Recherche de vos stations…
+No radio stations	Aucune station de radio
+Add stations on your server (in Navidrome, under Radios), then reload this page.	Ajoutez des stations sur votre serveur (dans Navidrome, sous Radios), puis rechargez cette page.
+Reload the stations	Recharger les stations
+On air	À l'antenne
+Internet radio	Radio Internet
+LIVE	DIRECT
+Live: a station cannot be sought	En direct : impossible d'avancer ou de reculer dans une station
+“{}” stopped: {}	« {} » s'est arrêtée : {}
+“{}” stopped sending.	« {} » n'émet plus.
+Leave the party to listen to the radio.	Quittez la soirée pour écouter la radio.
+This address only works at home. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Cette adresse ne fonctionne que chez vous. Pour écouter ailleurs, utilisez un VPN comme Tailscale, ou accédez à votre serveur en HTTPS.
+This address only works at home, and it is not encrypted. To listen away from home, use a VPN such as Tailscale, or reach your server over HTTPS.	Cette adresse ne fonctionne que chez vous et n'est pas chiffrée. Pour écouter ailleurs, utilisez un VPN comme Tailscale, ou accédez à votre serveur en HTTPS.
+Reached {} in {} ms, and the login works.	{} joint en {} ms, et la connexion fonctionne.
+Reached the server, but it does not accept this user name and password.	Le serveur répond, mais il refuse ce nom d'utilisateur et ce mot de passe.
+The server answered, but said: {}	Le serveur a répondu, mais a dit : {}
+Something answered, but it is not a music server. Check the address: it may need a path such as /navidrome.	Quelque chose a répondu, mais ce n'est pas un serveur de musique. Vérifiez l'adresse : il lui faut peut-être un chemin comme /navidrome.
+The web server answered with the error {}. Check the address: it may need a path such as /navidrome.	Le serveur web a répondu avec l'erreur {}. Vérifiez l'adresse : il lui faut peut-être un chemin comme /navidrome.
+Nothing answered at this address. It only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	Rien n'a répondu à cette adresse. Elle ne fonctionne que sur votre réseau domestique : y êtes-vous connecté ? Ailleurs, il vous faut un VPN comme Tailscale.
+Nothing answered at this address. Check the address, and that the server is running.	Rien n'a répondu à cette adresse. Vérifiez l'adresse et que le serveur est en marche.
+The server did not answer in time. This address only works on your home network: are you on it? Away from home you need a VPN such as Tailscale.	Le serveur n'a pas répondu à temps. Cette adresse ne fonctionne que sur votre réseau domestique : y êtes-vous connecté ? Ailleurs, il vous faut un VPN comme Tailscale.
+The server did not answer in time. Check the address, and that the server is running.	Le serveur n'a pas répondu à temps. Vérifiez l'adresse et que le serveur est en marche.
+The server answered, but its certificate is not trusted (it may be expired, self-signed or for another name).	Le serveur a répondu, mais son certificat n'est pas fiable (il est peut-être expiré, autosigné ou établi pour un autre nom).
+This address cannot be used: {}	Cette adresse ne peut pas être utilisée : {}
+Could not reach the server: {}	Impossible de joindre le serveur : {}
+TESTING…	TEST EN COURS…
+TEST	TESTER
+NEW SMART PLAYLIST	NOUVELLE PLAYLIST INTELLIGENTE
+EDIT RULES	MODIFIER LES RÈGLES
+Smart playlist	Playlist intelligente
+Updates itself.	Se met à jour toute seule.
+This server cannot change smart playlists.	Ce serveur ne peut pas modifier les playlists intelligentes.
+The server does not let you do that to this playlist.	Le serveur ne vous autorise pas à faire cela sur cette playlist.
+This playlist is not on the server any more.	Cette playlist n'est plus sur le serveur.
+The server did not accept these rules.	Le serveur n'a pas accepté ces règles.
+Smart playlists need an https address: the server's own login sends your password.	Les playlists intelligentes nécessitent une adresse https : la connexion propre au serveur envoie votre mot de passe.
+The server said: {}	Le serveur a dit : {}
+Album artist	Artiste de l'album
+Comment	Commentaire
+File path	Chemin du fichier
+File type	Type de fichier
+Year	Année
+Track number	Numéro de piste
+Disc number	Numéro de disque
+Play count	Nombre d'écoutes
+Length (seconds)	Durée (secondes)
+Bitrate (kbps)	Débit (kbps)
+Beats per minute	Battements par minute
+Date added	Date d'ajout
+Date changed	Date de modification
+Last played	Dernière écoute
+Date favourited	Date de mise en favori
+Compilation	Compilation
+Has a cover	A une pochette
+Random	Aléatoire
+is	est
+is not	n'est pas
+contains	contient
+does not contain	ne contient pas
+starts with	commence par
+ends with	finit par
+is more than	est supérieur à
+is less than	est inférieur à
+is between	est compris entre
+is before	est avant le
+is after	est après le
+was in the last	dans les derniers
+was not in the last	pas dans les derniers
+{} is yes	{} : oui
+{} is no	{} : non
+{} is {}	{} est {}
+{} is not {}	{} n'est pas {}
+{} does not contain {}	{} ne contient pas {}
+{} starts with {}	{} commence par {}
+{} ends with {}	{} finit par {}
+{} contains {}	{} contient {}
+{} is more than {}	{} supérieur à {}
+{} is less than {}	{} inférieur à {}
+{} is between {} and {}	{} entre {} et {}
+{} is before {}	{} avant le {}
+{} is after {}	{} après le {}
+{} was not in the last {} days	{} : pas dans les {} derniers jours
+{} was in the last {} days	{} : dans les {} derniers jours
+ and 	 et 
+ or 	 ou 
+Songs where {}.	Titres où {}.
+Add a rule to say which songs belong.	Ajoutez une règle pour dire quels titres en font partie.
+random order	ordre aléatoire
+{}, lowest first	{}, ordre croissant
+{}, highest first	{}, ordre décroissant
+Sorted by {}.	Tri : {}.
+At most {} songs.	Au plus {} titres.
+Add at least one rule.	Ajoutez au moins une règle.
+That is more rules than the editor holds.	C'est plus de règles que l'éditeur ne peut en contenir.
+needs a value.	il manque une valeur.
+is too long.	c'est trop long.
+needs a number.	il faut un nombre.
+starts after it ends.	le début vient après la fin.
+needs a date like 2024-03-31.	il faut une date comme 2024-03-31.
+needs a whole number of days, one or more.	il faut un nombre entier de jours, au moins un.
+The limit is a whole number, at least one.	La limite est un nombre entier, au moins un.
+Rule {}: {}	Règle {} : {}
+Days	Jours
+YYYY-MM-DD	AAAA-MM-JJ
+From	De
+To	À
+A number	Un nombre
+Value	Valeur
+Yes	Oui
+No	Non
+This rule is not finished.	Cette règle n'est pas terminée.
+Remove this rule	Supprimer cette règle
+HIGHEST FIRST	DÉCROISSANT
+LOWEST FIRST	CROISSANT
+Reverse the order	Inverser l'ordre
+Remove this sorting	Supprimer ce tri
+Rules of “{}”	Règles de « {} »
+Rules	Règles
+New smart playlist	Nouvelle playlist intelligente
+Reading the rules…	Lecture des règles…
+Only the person who made this playlist can change its rules.	Seule la personne qui a créé cette playlist peut en modifier les règles.
+These rules have a group inside a group, or more than the editor shows. They are left as they are.	Ces règles contiennent un groupe dans un groupe, ou plus que ce que l'éditeur affiche. Elles restent telles quelles.
+These rules use “{}”, which the editor does not have yet. They are left as they are.	Ces règles utilisent « {} », que l'éditeur ne connaît pas encore. Elles restent telles quelles.
+The rules of this playlist could not be read. They are left as they are.	Impossible de lire les règles de cette playlist. Elles restent telles quelles.
+Songs must follow	Les titres doivent respecter
+ALL RULES	TOUTES LES RÈGLES
+ANY RULE	UNE DES RÈGLES
+Add a rule	Ajouter une règle
+Sorted by	Trié par
+Add a sorting	Ajouter un tri
+Limit	Limite
+SAVING…	ENREGISTREMENT…
+Saved the rules of “{}”.	Règles de « {} » enregistrées.
+{} stopped answering, so the music plays here again.	{} ne répond plus, la musique reprend donc ici.
+Casting a song of your server needs the server.	Diffuser un titre de votre serveur nécessite le serveur.
+{} cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	{} ne peut pas joindre votre serveur à « {} ». Utilisez l'adresse du serveur sur votre réseau dans Réglages > Serveur.
+The speaker cannot reach your server at “{}”. Use the server’s address on your network in Settings > Server.	L'enceinte ne peut pas joindre votre serveur à « {} ». Utilisez l'adresse du serveur sur votre réseau dans Réglages > Serveur.
+Look for speakers and screens on your network (Chromecast and UPnP/DLNA)? This sends searches to your local network, and nothing to the internet.	Rechercher des enceintes et des écrans sur votre réseau (Chromecast et UPnP/DLNA) ? Des requêtes sont envoyées sur votre réseau local, et rien sur Internet.
+LOOK FOR SPEAKERS	RECHERCHER DES ENCEINTES
+Looking for speakers and screens…	Recherche d'enceintes et d'écrans…
+No speakers or screens found. They must be on the same network as this computer.	Aucune enceinte ni aucun écran trouvé. Ils doivent être sur le même réseau que cet ordinateur.
+Playing there	Lecture là-bas
+Paused there	En pause là-bas
+Starting…	Démarrage…
+Connected	Connecté
+Songs are sent one after another. There is no gapless or crossfade on a speaker.	Les titres sont envoyés l'un après l'autre. Sur une enceinte, il n'y a ni enchaînement sans blanc ni fondu.
+Playing on {}	Lecture sur {}
+UPnP speaker	Enceinte UPnP
+Speakers and screens	Enceintes et écrans
+Play on speakers and screens on your network	Lire sur les enceintes et les écrans de votre réseau
+Look for speakers on the network	Rechercher des enceintes sur le réseau
+Looks for speakers and screens that Vizamba can play to (Chromecast and UPnP/DLNA) while the list of devices is open. It sends searches to your local network and nothing to the internet.	Recherche les enceintes et les écrans sur lesquels Vizamba peut lire (Chromecast et UPnP/DLNA) tant que la liste des appareils est ouverte. Envoie des requêtes sur votre réseau local et rien sur Internet.
+A speaker fetches the song itself, from your server’s address (not “localhost”) or, for a file of this computer, from a small web server that runs only while that song is cast.	Une enceinte récupère le titre elle-même, à l'adresse de votre serveur (pas « localhost ») ou, pour un fichier de cet ordinateur, depuis un petit serveur web actif seulement pendant la diffusion de ce titre.
+The server’s address, your user name and a login token are in the address the speaker is given; on a UPnP speaker they travel over your network unencrypted.	L'adresse donnée à l'enceinte contient celle du serveur, votre nom d'utilisateur et un jeton de connexion ; avec une enceinte UPnP, ils circulent sans chiffrement sur votre réseau.
+Songs are sent one after another: no gapless, crossfade or equalizer while casting.	Les titres sont envoyés l'un après l'autre : ni enchaînement sans blanc, ni fondu, ni égaliseur pendant la diffusion.
+No random numbers to make an address.	Pas de nombres aléatoires pour créer une adresse.
+That is not a file.	Ce n'est pas un fichier.
+The device closed the connection.	L'appareil a fermé la connexion.
+The device could not be reached.	Impossible de joindre l'appareil.
+The device could not play the song.	L'appareil n'a pas pu lire le titre.
+The device could not start its player.	L'appareil n'a pas pu démarrer son lecteur.
+The device did not answer.	L'appareil n'a pas répondu.
+The device did not start its player.	L'appareil n'a pas démarré son lecteur.
+The device is still starting the song.	L'appareil démarre encore le titre.
+The device refused the connection.	L'appareil a refusé la connexion.
+The device sent something that is not Cast.	L'appareil a envoyé quelque chose qui n'est pas du Cast.
+The device stopped answering.	L'appareil ne répond plus.
+The file is not there any more.	Le fichier n'est plus là.
+The speaker cannot do that right now.	L'enceinte ne peut pas faire cela pour l'instant.
+The speaker cannot play this kind of file.	L'enceinte ne peut pas lire ce type de fichier.
+The speaker could not be reached.	Impossible de joindre l'enceinte.
+The speaker could not find the song at its address.	L'enceinte n'a pas trouvé le titre à son adresse.
+The speaker could not play the song.	L'enceinte n'a pas pu lire le titre.
+The speaker could not reach the address of the song.	L'enceinte n'a pas pu joindre l'adresse du titre.
+The speaker did not answer.	L'enceinte n'a pas répondu.
+The speaker is busy with something else.	L'enceinte est occupée à autre chose.
+The speaker refused the request.	L'enceinte a refusé la demande.
+The speaker's address is not usable.	L'adresse de l'enceinte n'est pas utilisable.
+The speaker's answer could not be read.	Impossible de lire la réponse de l'enceinte.
+The speaker's answer was not what was expected.	La réponse de l'enceinte n'est pas celle attendue.
+The speaker's answer was too long.	La réponse de l'enceinte était trop longue.
+This speaker has no volume control to use.	Cette enceinte n'a pas de réglage du volume utilisable.
+This computer has no network connection to the speaker.	Cet ordinateur n'a pas de connexion réseau avec l'enceinte.
+Animated covers	Pochettes animées
+An album's large cover moves when its file is animated (a GIF or WebP). Lists and small covers always stay still.	La grande pochette d'un album bouge si son fichier est animé (GIF ou WebP). Les listes et les petites pochettes restent toujours fixes.
+Server type	Type de serveur
+Find out when connecting	Détecter à la connexion
+Navidrome or another Subsonic server	Navidrome ou un autre serveur Subsonic
+The Activity service works with Navidrome and other Subsonic servers only.	Le service d'activité fonctionne seulement avec Navidrome et les autres serveurs Subsonic.
+Your Jellyfin server does not work with the Activity service: it needs a Navidrome or another Subsonic server.	Votre serveur Jellyfin ne fonctionne pas avec le service d'activité : il faut Navidrome ou un autre serveur Subsonic.
+Tells your own server what you are playing now. Switch it off and nothing is sent.	Indique à votre propre serveur ce que vous écoutez. Désactivé, rien n'est envoyé.
+A speaker cannot play songs from a Jellyfin server yet.	Une enceinte ne peut pas encore lire les titres d'un serveur Jellyfin.
+Bars	Barres
+Wave	Onde
+Circle	Cercle
+Mirror	Miroir
+Ripples	Ondulations
+Spectrogram	Spectrogramme
+Dots	Points
+Terrain	Relief
+Particles	Particules
+Horizon	Horizon
+Pool	Bassin
+Layers	Couches
+Vortex	Vortex
+Show the visualizer	Afficher le visualiseur
+Show the lyrics	Afficher les paroles
+Full screen visualizer	Visualiseur plein écran
+Vizamba was updated to version {}.	Vizamba a été mis à jour vers la version {}.
+Open Settings	Ouvrir les Réglages
+Scroll up a page	Défiler d'une page vers le haut
+Scroll down a page	Défiler d'une page vers le bas
+Go to the top	Aller en haut
+Go to the bottom	Aller en bas
+Quit Vizamba	Quitter Vizamba
+Forward	Suivant
+Pages	Pages
+move around outside Edit Mode	se déplacer hors du Mode édition
+CONNECTING…	CONNEXION…
+Using {} as {}	{} utilisé en tant que {}
+Motion	Mouvement
+Colour	Couleur
+Select widget to the left	Sélectionner le widget de gauche
+Select widget to the right	Sélectionner le widget de droite
+Select widget above	Sélectionner le widget du dessus
+Select widget below	Sélectionner le widget du dessous
+Move widget left	Déplacer le widget vers la gauche
+Move widget right	Déplacer le widget vers la droite
+Move widget up	Déplacer le widget vers le haut
+Move widget down	Déplacer le widget vers le bas
+Eat bar row (panel)	Manger la ligne de la barre (panneau)
+Eat left (bar) / eat bar row (panel)	Manger à gauche (barre) / manger la ligne de la barre (panneau)
+Eat right (bar) / eat bar row (panel)	Manger à droite (barre) / manger la ligne de la barre (panneau)
+Pull the left edge in (bar) / stop eating	Rentrer le bord gauche (barre) / arrêter de manger
+Pull the right edge in (bar) / stop eating	Rentrer le bord droit (barre) / arrêter de manger
+Stop eating the bar row	Ne plus manger la ligne de la barre
+Cancel drag / close popup / leave	Annuler le glissement / fermer la fenêtre / quitter
+Apply layout and leave Edit Mode	Appliquer la mise en page et quitter le Mode édition
+Delete selected widget	Supprimer le widget sélectionné
+Enter / leave Edit Mode	Ouvrir / quitter le Mode édition
+Undo the last layout change	Annuler la dernière modification de la mise en page
+Redo it	La rétablir
+Play / pause (hold: 2x speed)	Lire / pause (maintenir : vitesse 2x)
+Rewind 5 s	Reculer de 5 s
+Forward 5 s	Avancer de 5 s
+Next song	Titre suivant
+Previous song	Titre précédent
+Volume up	Augmenter le volume
+Volume down	Baisser le volume
+Show / hide lyrics	Afficher / masquer les paroles
+Zoom in	Agrandir
+Zoom out	Réduire
+Zoom: back to 100%	Zoom : revenir à 100 %
+Select	Sélectionner
+pick a widget	choisir un widget
+Move	Déplacer
+move the selected widget	déplacer le widget sélectionné
+Eat	Manger
+eat the widget next to it, in the direction you press	manger le widget voisin, dans la direction pressée
+Eat itself	Se rétracter
+the widget retreats the way you press (→ pulls its left edge in)	le widget se retire dans la direction pressée (→ rentre son bord gauche)
+outside Edit Mode: Space taps play/pause, holds 2x	hors du Mode édition : Espace bascule lecture/pause, maintenue passe à 2x
+View	Affichage
+everything on screen, bigger or smaller	tout l'écran, plus grand ou plus petit
+Other	Autres
+finish, delete, undo and redo, enter Edit Mode	terminer, supprimer, annuler et rétablir, ouvrir le Mode édition
+{} is already used by “{}”, so “{}” did not get it.	{} est déjà utilisé par « {} », « {} » ne l'a donc pas reçu.
+{} is already used by “{}”.	{} est déjà utilisé par « {} ».
+The activity service cannot be reached.	Le service d'activité est injoignable.
+No matches	Aucun résultat
+Browse albums	Parcourir les albums
+Browse songs	Parcourir les titres
+No most played albums yet	Pas encore d'albums les plus écoutés
+Make one to keep songs together.	Créez-en une pour réunir des titres.
+Nothing added yet	Rien d'ajouté pour l'instant
+No artists yet	Pas encore d'artistes
+Nothing ranked yet	Pas encore de classement
+Add them back to fill your Home page.	Rajoutez-les pour remplir votre page d'accueil.
+No favourites yet	Pas encore de favoris
+Add songs from any song’s menu.	Ajoutez des titres depuis le menu de n'importe quel titre.
+Nothing here yet	Rien ici pour l'instant
+CONNECT A SERVER	CONNECTER UN SERVEUR
+SHOW EVERYONE	AFFICHER TOUT LE MONDE
+People who follow you show up here.	Les personnes qui vous suivent apparaissent ici.
+Follow people from the list of who is listening.	Suivez des personnes depuis la liste de ceux qui écoutent.
+They show up here.	Elles apparaissent ici.
+What you play most shows up here.	Ce que vous écoutez le plus apparaît ici.
+Your library shows here once you connect.	Votre bibliothèque apparaît ici une fois connecté.
+A song shows up here once you have listened to half of it.	Un titre apparaît ici quand vous en avez écouté la moitié.
+The queue is empty	La file est vide
+Play a song, or add one with Add to queue.	Lisez un titre, ou ajoutez-en un avec Ajouter à la file.
+SET ITS ADDRESS	INDIQUER SON ADRESSE
+Updates and invitations show up here.	Les mises à jour et les invitations apparaissent ici.
+Nothing kept offline yet	Rien de conservé hors ligne pour l'instant
+The download icon on an album keeps it.	L'icône de téléchargement d'un album le conserve.
+Choose another filter, or show them all.	Choisissez un autre filtre, ou affichez-les tous.
+artist	artiste
+album	album
+song	titre
+Stop avoiding this {}	Ne plus éviter : {}
+Avoid this {}: it is never suggested	Éviter ({}) : jamais suggéré
+Version {} is available. This copy cannot update itself.	La version {} est disponible. Cette copie ne peut pas se mettre à jour elle-même.
+RELEASES PAGE	PAGE DES VERSIONS
+under {}	sous {}
+Library: {}	Bibliothèque : {}
+{} at a time	{} à la fois
+A random album	Un album au hasard
+Keep these songs offline	Conserver ces titres hors ligne
+{} min	{} min
+by {}	par {}
+Songs you add are replaced. KEEP saves a copy.	Les titres que vous ajoutez sont remplacés. CONSERVER en garde une copie.
+Disc {}	Disque {}
+All genres	Tous les genres
+From {}	De {}
+Try again	Réessayer
+{} times	{} fois
+{} of 5	{} sur 5
+Go to {}	Aller à {}
+Avoid {}	Éviter {}
+“{}” is already kept.	« {} » est déjà conservée.
+Making today's playlist…	Création de la playlist du jour…
+There is nothing to make today's playlist from yet.	Il n'y a pas encore de quoi créer la playlist du jour.
+NO THANKS	NON MERCI
+Stop sharing your listening for mixes?	Ne plus partager vos écoutes pour les mix ?
+SWITCH OFF	DÉSACTIVER
+Today's playlist is deleted, and the Activity service forgets what you shared.	La playlist du jour est supprimée, et le service d'activité oublie ce que vous avez partagé.
+{} back in the queue.	{} de retour dans la file.
+Connected: {}	Connecté : {}
+No music files were found in {}.	Aucun fichier musical trouvé dans {}.
+Playing “{}”.	Lecture de « {} ».
+Rated “{}” {} of 5.	« {} » noté {} sur 5.
+The equalizer is set to “{}”.	L'égaliseur est réglé sur « {} ».
+Notifications cleared.	Notifications effacées.
+{} songs in it are avoided. Play them too, or leave them out?	{} titres y sont évités. Les lire aussi, ou les laisser de côté ?
+1 song of “{}” is in the queue. Remove it from the queue?	1 titre de « {} » est dans la file. Le retirer de la file ?
+{} songs of “{}” are in the queue. Remove them from the queue?	{} titres de « {} » sont dans la file. Les retirer de la file ?
+Your login, kept files, playlists, avoided list, own themes, equalizer profiles, Activity address, music folder and window layout stay.	Vos identifiants, fichiers conservés, playlists, éléments évités, thèmes, profils d'égaliseur, l'adresse d'activité, le dossier de musique et la mise en page restent.
+Restarting stops the music.	Le redémarrage arrête la musique.
+Forgot “{}”.	« {} » oubliée.
+FORGET	OUBLIER
+Forget this output	Oublier cette sortie
+Takes it out of the list, with its own settings.	La retire de la liste, avec ses propres réglages.
+This session is logged in through the VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS environment variables. Connect or Disconnect here makes the app ignore them from now on.	Cette session est connectée par les variables d'environnement VIZAMBA_URL / VIZAMBA_USER / VIZAMBA_PASS. Se connecter ou se déconnecter ici fait que l'application les ignore désormais.
+1 result left out because you avoid it. You can also check the avoided list:	1 résultat masqué parce que vous l'évitez. Vous pouvez aussi consulter la liste des éléments évités :
+{} results left out because you avoid them. You can also check the avoided list:	{} résultats masqués parce que vous les évitez. Vous pouvez aussi consulter la liste des éléments évités :
+Zoom {}%	Zoom {} %
+The last theme cannot be deleted.	Le dernier thème ne peut pas être supprimé.
+1 month	1 mois
+Tight	Serré
+Loose	Large
+Flat	Neutre
+Bass boost	Plus de basses
+Treble boost	Plus d'aigus
+Vocal	Voix
+Rock	Rock
+Electronic	Électronique
+Acoustic	Acoustique
+Loudness	Loudness
+Sends your favourites and play counts to the Activity service. Others only see the songs a mix picks. Settings > Online can change this.	Envoie vos favoris et vos nombres d'écoutes au service d'activité. Les autres ne voient que les titres choisis par un mix. Réglages > En ligne permet de le changer.
+Clear the queue	Vider la file
+Shortcut {} removed from “{}”.	Raccourci {} retiré de « {} ».
+Others do not see you: your Activity service has this switched off, from another device. Switch it off and on here to share again.	Les autres ne vous voient pas : ceci est désactivé dans votre service d'activité, depuis un autre appareil. Désactivez puis réactivez ici pour partager de nouveau.
+Until the light	Jusqu'à la lumière
+Avoided: you avoid {}	Évité : vous évitez {}
+FOCUS MODE > {}	MODE FOCUS > {}
+Keys: {} select, Shift + key moves. More under Info and Shortcuts in the bar above.	Touches : {} sélectionnent, Maj + touche déplace. Plus de détails sous Infos et Raccourcis dans la barre ci-dessus.
+Sends the artist's name (and its MusicBrainz id, if the server has one) to {}	Envoie le nom de l'artiste (et son identifiant MusicBrainz, si le serveur en a un) à {}
+Stop avoiding {}	Ne plus éviter {}
+Nothing is playing. Type a song, album or artist to play one.	Aucune lecture en cours. Saisissez un titre, un album ou un artiste pour l'écouter.
+The prohibit icon on an artist or an album page, and Avoid in a song's menu, add to this list.	L'icône d'interdiction sur la page d'un artiste ou d'un album, et Éviter dans le menu d'un titre, complètent cette liste.
+Suggested to you	Suggéré pour vous
+Parties need the activity service	Les soirées nécessitent le service d'activité
+Open “{}”	Ouvrir « {} »
+Listening	À l'écoute
+Vizamba {} is ready. Restarting stops the music.	Vizamba {} est prêt. Le redémarrage arrête la musique.
+QUIT	QUITTER
+Vizamba cannot open its database, so it cannot start. Details are in the log file: {}	Vizamba ne peut pas ouvrir sa base de données et ne peut donc pas démarrer. Les détails sont dans le journal : {}
+arrows	flèches
+{} (installed)	{} (installée)
+working	fonctionne
+System media controls and media keys: {}	Commandes multimédias du système et touches multimédias : {}
+KRunner (KDE's search, Alt+Space): {}	KRunner (la recherche de KDE, Alt+Espace) : {}
+Mono	Mono
+Genres	Genres
+Ctrl	Ctrl
+Shift	Maj
+Alt	Alt
+Esc	Échap
+Space	Espace
+Page Up	Page préc.
+Page Down	Page suiv.
+Home (key)	Début
+End	Fin
+Enter (key)	Entrée
+Delete (key)	Suppr
+Give the profile a name.	Donnez un nom au profil.
+That name belongs to a built-in profile. Choose another name.	Ce nom est celui d'un profil intégré. Choisissez-en un autre.
+{} and {}	{} et {}
+Settings were unreadable ({}); the old file was kept as {}	Les réglages étaient illisibles ({}) ; l'ancien fichier a été conservé sous {}
+Settings were unreadable ({}); {} is left as it is and nothing is saved until Vizamba starts again	Les réglages étaient illisibles ({}) ; {} reste tel quel et rien n'est enregistré avant le prochain démarrage de Vizamba
+Shuffle on or off	Activer ou désactiver la lecture aléatoire
+Set the volume	Régler le volume
+Search Vizamba: type a song, an album or an artist	Rechercher dans Vizamba : tapez un titre, un album ou un artiste
+Search Vizamba for “{}”	Rechercher « {} » dans Vizamba
+Search Vizamba for :q:	Rechercher :q: dans Vizamba
+Control Vizamba and play songs, albums and artists from your library	Contrôler Vizamba et lire des titres, des albums et des artistes de votre bibliothèque
+KRunner is for KDE on Linux	KRunner est destiné à KDE sous Linux
+Open in Vizamba	Ouvrir dans Vizamba
+Music player for your OpenSubsonic server	Lecteur de musique pour votre serveur OpenSubsonic
+there is no home folder	il n'y a pas de dossier personnel
+could not write to {}: {}	impossible d'écrire dans {} : {}
+not available on this system	indisponible sur ce système
+could not create the helper window	impossible de créer la fenêtre auxiliaire
+Windows refused the media session ({})	Windows a refusé la session multimédia ({})
+could not enable the buttons ({})	impossible d'activer les boutons ({})
+no answer from the media thread	aucune réponse du thread multimédia
+paused	en pause
+playing	en lecture
+{} · {} / {} s · queue {} · downloading {} · waiting {} · output {}	{} · {} / {} s · file {} · téléchargements {} · en attente {} · sortie {}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_now_playing_description">What is playing, with previous, play and pause, and next. When nothing plays: surprise me, shuffle and liked songs. Shows the cover when there is room.</string>
+    <string name="widget_quick_description">Start music in one tap: a random album, a shuffle of everything, or your liked songs</string>
+    <string name="widget_eq_description">The equalizer: its curve, the preset, and a switch</string>
+    <string name="widget_viz_description">The visualizer: the music as bars, while it plays</string>
+    <string name="widget_party_description">Your party and who is listening, from the Activity service</string>
+    <string name="widget_now_playing_label">Vizamba · Now playing</string>
+    <string name="widget_quick_label">Vizamba · Quick play</string>
+    <string name="widget_eq_label">Vizamba · Equalizer</string>
+    <string name="widget_viz_label">Vizamba · Visualizer</string>
+    <string name="widget_party_label">Vizamba · Party</string>
+</resources>

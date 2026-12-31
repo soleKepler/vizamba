@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.45.8"
+edition = "2021"
+license = "GPL-3.0-only"
+publish = false
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+# What users get: small, no symbol names, no debug info, one optimised unit (slower to build, harder to read back).
+[profile.release]
+strip = "symbols"
+debug = false
+lto = "thin"
+codegen-units = 1
+panic = "abort"

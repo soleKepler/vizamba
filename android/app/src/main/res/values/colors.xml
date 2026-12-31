@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The brand's ink (the desktop's `INK`): the icon's background. -->
+    <color name="ic_launcher_background">#0a0a0a</color>
+    <color name="widget_ground">#FF0A0A0A</color>
+    <color name="widget_primary">#FFF2F2F2</color>
+    <color name="widget_secondary">#FF8C8C8C</color>
+    <color name="widget_accent">#FFFF7A1A</color>
+</resources>

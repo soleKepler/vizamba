@@ -1,0 +1,25 @@
+[licenses]
+allow = [
+    "MIT", "MIT-0", "Apache-2.0", "Apache-2.0 WITH LLVM-exception", "BSD-2-Clause", "BSD-3-Clause",
+    "ISC", "Zlib", "Unicode-3.0", "Unlicense", "CC0-1.0", "BSL-1.0", "CDLA-Permissive-2.0",
+    "NCSA", "MPL-2.0",
+]
+confidence-threshold = 0.9
+
+[licenses.private]
+ignore = true
+
+[advisories]
+version = 2
+unmaintained = "workspace"
+# Known "unsound" advisories in dependencies of dependencies, with no fixed version reachable from here (AUDIT.md S7).
+# Look again with `cargo audit` when iced or postcard update:
+# - lru 0.16.4 (RUSTSEC-2026-0253), through iced_wgpu > cryoglyph; fixed in lru 0.18.2, but iced pins 0.16.
+# - heapless 0.7.17 (RUSTSEC-2026-0574 to 0582), through postcard; Vizamba uses postcard's std API, not these types.
+
+[bans]
+multiple-versions = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
