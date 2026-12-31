@@ -47,8 +47,8 @@ follows the cover of what is playing, or stays with the theme if you prefer.
 **Listening together needs Vizamba Activity**, a free service that you (or whoever runs your server) set up beside a
 Navidrome server. Other Subsonic servers are meant to work too, but I have only tried Navidrome. Without it there are
 no parties, and it does not work with Jellyfin. Get it from
-[its repository](https://github.com/ennuiLife/SoundEra-Activity), which still carries the earlier name, SoundEra
-Activity.
+[its repository](https://github.com/soleKepler/vizamba-activity), where the program is still called by its earlier
+name, `soundera-activity`.
 
 With it, start a party of up to five people. One is the DJ and everyone hears what they play. Listeners can suggest
 songs, and the DJ decides who may add to the queue. The same service lets you follow people, see what they are playing
